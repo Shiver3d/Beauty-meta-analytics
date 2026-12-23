@@ -1,0 +1,461 @@
+﻿date,keyword,interest,patch_status,variation_pct
+2026-09-23,acido hialuronico,33,STABLE (Estável),-0.97
+2026-09-23,niacinamida,46,STABLE (Estável),-4.02
+2026-09-23,protetor solar com cor,35,NERF (Em queda),-11.94
+2026-09-23,retinol,80,NERF (Em queda),-10.55
+2026-09-23,vitamina c rosto,10,STABLE (Estável),2.0
+2026-09-24,acido hialuronico,34,STABLE (Estável),-0.97
+2026-09-24,niacinamida,53,STABLE (Estável),-4.02
+2026-09-24,protetor solar com cor,36,NERF (Em queda),-11.94
+2026-09-24,retinol,73,NERF (Em queda),-10.55
+2026-09-24,vitamina c rosto,15,STABLE (Estável),2.0
+2026-09-25,acido hialuronico,34,STABLE (Estável),-0.97
+2026-09-25,niacinamida,47,STABLE (Estável),-4.02
+2026-09-25,protetor solar com cor,38,NERF (Em queda),-11.94
+2026-09-25,retinol,73,NERF (Em queda),-10.55
+2026-09-25,vitamina c rosto,9,STABLE (Estável),2.0
+2026-09-26,acido hialuronico,35,STABLE (Estável),-0.97
+2026-09-26,niacinamida,43,STABLE (Estável),-4.02
+2026-09-26,protetor solar com cor,36,NERF (Em queda),-11.94
+2026-09-26,retinol,74,NERF (Em queda),-10.55
+2026-09-26,vitamina c rosto,6,STABLE (Estável),2.0
+2026-09-27,acido hialuronico,29,STABLE (Estável),-0.97
+2026-09-27,niacinamida,57,STABLE (Estável),-4.02
+2026-09-27,protetor solar com cor,39,NERF (Em queda),-11.94
+2026-09-27,retinol,82,NERF (Em queda),-10.55
+2026-09-27,vitamina c rosto,10,STABLE (Estável),2.0
+2026-09-28,acido hialuronico,28,STABLE (Estável),-0.97
+2026-09-28,niacinamida,56,STABLE (Estável),-4.02
+2026-09-28,protetor solar com cor,38,NERF (Em queda),-11.94
+2026-09-28,retinol,70,NERF (Em queda),-10.55
+2026-09-28,vitamina c rosto,8,STABLE (Estável),2.0
+2026-09-29,acido hialuronico,33,STABLE (Estável),-0.97
+2026-09-29,niacinamida,46,STABLE (Estável),-4.02
+2026-09-29,protetor solar com cor,32,NERF (Em queda),-11.94
+2026-09-29,retinol,76,NERF (Em queda),-10.55
+2026-09-29,vitamina c rosto,9,STABLE (Estável),2.0
+2026-09-30,acido hialuronico,33,STABLE (Estável),-0.97
+2026-09-30,niacinamida,45,STABLE (Estável),-4.02
+2026-09-30,protetor solar com cor,37,NERF (Em queda),-11.94
+2026-09-30,retinol,73,NERF (Em queda),-10.55
+2026-09-30,vitamina c rosto,8,STABLE (Estável),2.0
+2026-10-01,acido hialuronico,26,STABLE (Estável),-0.97
+2026-10-01,niacinamida,44,STABLE (Estável),-4.02
+2026-10-01,protetor solar com cor,37,NERF (Em queda),-11.94
+2026-10-01,retinol,76,NERF (Em queda),-10.55
+2026-10-01,vitamina c rosto,12,STABLE (Estável),2.0
+2026-10-02,acido hialuronico,33,STABLE (Estável),-0.97
+2026-10-02,niacinamida,38,STABLE (Estável),-4.02
+2026-10-02,protetor solar com cor,31,NERF (Em queda),-11.94
+2026-10-02,retinol,72,NERF (Em queda),-10.55
+2026-10-02,vitamina c rosto,7,STABLE (Estável),2.0
+2026-10-03,acido hialuronico,33,STABLE (Estável),-0.97
+2026-10-03,niacinamida,42,STABLE (Estável),-4.02
+2026-10-03,protetor solar com cor,41,NERF (Em queda),-11.94
+2026-10-03,retinol,68,NERF (Em queda),-10.55
+2026-10-03,vitamina c rosto,6,STABLE (Estável),2.0
+2026-10-04,acido hialuronico,20,STABLE (Estável),-0.97
+2026-10-04,niacinamida,24,STABLE (Estável),-4.02
+2026-10-04,protetor solar com cor,22,NERF (Em queda),-11.94
+2026-10-04,retinol,48,NERF (Em queda),-10.55
+2026-10-04,vitamina c rosto,7,STABLE (Estável),2.0
+2026-10-05,acido hialuronico,22,STABLE (Estável),-0.97
+2026-10-05,niacinamida,34,STABLE (Estável),-4.02
+2026-10-05,protetor solar com cor,25,NERF (Em queda),-11.94
+2026-10-05,retinol,52,NERF (Em queda),-10.55
+2026-10-05,vitamina c rosto,6,STABLE (Estável),2.0
+2026-10-06,acido hialuronico,31,STABLE (Estável),-0.97
+2026-10-06,niacinamida,37,STABLE (Estável),-4.02
+2026-10-06,protetor solar com cor,37,NERF (Em queda),-11.94
+2026-10-06,retinol,61,NERF (Em queda),-10.55
+2026-10-06,vitamina c rosto,8,STABLE (Estável),2.0
+2026-10-07,acido hialuronico,32,STABLE (Estável),-0.97
+2026-10-07,niacinamida,40,STABLE (Estável),-4.02
+2026-10-07,protetor solar com cor,39,NERF (Em queda),-11.94
+2026-10-07,retinol,68,NERF (Em queda),-10.55
+2026-10-07,vitamina c rosto,6,STABLE (Estável),2.0
+2026-10-08,acido hialuronico,28,STABLE (Estável),-0.97
+2026-10-08,niacinamida,43,STABLE (Estável),-4.02
+2026-10-08,protetor solar com cor,37,NERF (Em queda),-11.94
+2026-10-08,retinol,74,NERF (Em queda),-10.55
+2026-10-08,vitamina c rosto,10,STABLE (Estável),2.0
+2026-10-09,acido hialuronico,27,STABLE (Estável),-0.97
+2026-10-09,niacinamida,43,STABLE (Estável),-4.02
+2026-10-09,protetor solar com cor,35,NERF (Em queda),-11.94
+2026-10-09,retinol,61,NERF (Em queda),-10.55
+2026-10-09,vitamina c rosto,5,STABLE (Estável),2.0
+2026-10-10,acido hialuronico,24,STABLE (Estável),-0.97
+2026-10-10,niacinamida,43,STABLE (Estável),-4.02
+2026-10-10,protetor solar com cor,37,NERF (Em queda),-11.94
+2026-10-10,retinol,70,NERF (Em queda),-10.55
+2026-10-10,vitamina c rosto,9,STABLE (Estável),2.0
+2026-10-11,acido hialuronico,20,STABLE (Estável),-0.97
+2026-10-11,niacinamida,40,STABLE (Estável),-4.02
+2026-10-11,protetor solar com cor,37,NERF (Em queda),-11.94
+2026-10-11,retinol,65,NERF (Em queda),-10.55
+2026-10-11,vitamina c rosto,14,STABLE (Estável),2.0
+2026-10-12,acido hialuronico,24,STABLE (Estável),-0.97
+2026-10-12,niacinamida,44,STABLE (Estável),-4.02
+2026-10-12,protetor solar com cor,34,NERF (Em queda),-11.94
+2026-10-12,retinol,72,NERF (Em queda),-10.55
+2026-10-12,vitamina c rosto,8,STABLE (Estável),2.0
+2026-10-13,acido hialuronico,34,STABLE (Estável),-0.97
+2026-10-13,niacinamida,37,STABLE (Estável),-4.02
+2026-10-13,protetor solar com cor,33,NERF (Em queda),-11.94
+2026-10-13,retinol,70,NERF (Em queda),-10.55
+2026-10-13,vitamina c rosto,8,STABLE (Estável),2.0
+2026-10-14,acido hialuronico,33,STABLE (Estável),-0.97
+2026-10-14,niacinamida,46,STABLE (Estável),-4.02
+2026-10-14,protetor solar com cor,30,NERF (Em queda),-11.94
+2026-10-14,retinol,73,NERF (Em queda),-10.55
+2026-10-14,vitamina c rosto,7,STABLE (Estável),2.0
+2026-10-15,acido hialuronico,27,STABLE (Estável),-0.97
+2026-10-15,niacinamida,48,STABLE (Estável),-4.02
+2026-10-15,protetor solar com cor,35,NERF (Em queda),-11.94
+2026-10-15,retinol,71,NERF (Em queda),-10.55
+2026-10-15,vitamina c rosto,0,STABLE (Estável),2.0
+2026-10-16,acido hialuronico,29,STABLE (Estável),-0.97
+2026-10-16,niacinamida,40,STABLE (Estável),-4.02
+2026-10-16,protetor solar com cor,32,NERF (Em queda),-11.94
+2026-10-16,retinol,66,NERF (Em queda),-10.55
+2026-10-16,vitamina c rosto,8,STABLE (Estável),2.0
+2026-10-17,acido hialuronico,29,STABLE (Estável),-0.97
+2026-10-17,niacinamida,40,STABLE (Estável),-4.02
+2026-10-17,protetor solar com cor,34,NERF (Em queda),-11.94
+2026-10-17,retinol,78,NERF (Em queda),-10.55
+2026-10-17,vitamina c rosto,12,STABLE (Estável),2.0
+2026-10-18,acido hialuronico,22,STABLE (Estável),-0.97
+2026-10-18,niacinamida,40,STABLE (Estável),-4.02
+2026-10-18,protetor solar com cor,35,NERF (Em queda),-11.94
+2026-10-18,retinol,68,NERF (Em queda),-10.55
+2026-10-18,vitamina c rosto,11,STABLE (Estável),2.0
+2026-10-19,acido hialuronico,29,STABLE (Estável),-0.97
+2026-10-19,niacinamida,34,STABLE (Estável),-4.02
+2026-10-19,protetor solar com cor,33,NERF (Em queda),-11.94
+2026-10-19,retinol,65,NERF (Em queda),-10.55
+2026-10-19,vitamina c rosto,9,STABLE (Estável),2.0
+2026-10-20,acido hialuronico,35,STABLE (Estável),-0.97
+2026-10-20,niacinamida,42,STABLE (Estável),-4.02
+2026-10-20,protetor solar com cor,28,NERF (Em queda),-11.94
+2026-10-20,retinol,78,NERF (Em queda),-10.55
+2026-10-20,vitamina c rosto,14,STABLE (Estável),2.0
+2026-10-21,acido hialuronico,26,STABLE (Estável),-0.97
+2026-10-21,niacinamida,40,STABLE (Estável),-4.02
+2026-10-21,protetor solar com cor,34,NERF (Em queda),-11.94
+2026-10-21,retinol,71,NERF (Em queda),-10.55
+2026-10-21,vitamina c rosto,7,STABLE (Estável),2.0
+2026-10-22,acido hialuronico,36,STABLE (Estável),-0.97
+2026-10-22,niacinamida,44,STABLE (Estável),-4.02
+2026-10-22,protetor solar com cor,29,NERF (Em queda),-11.94
+2026-10-22,retinol,66,NERF (Em queda),-10.55
+2026-10-22,vitamina c rosto,9,STABLE (Estável),2.0
+2026-10-23,acido hialuronico,26,STABLE (Estável),-0.97
+2026-10-23,niacinamida,37,STABLE (Estável),-4.02
+2026-10-23,protetor solar com cor,34,NERF (Em queda),-11.94
+2026-10-23,retinol,61,NERF (Em queda),-10.55
+2026-10-23,vitamina c rosto,5,STABLE (Estável),2.0
+2026-10-24,acido hialuronico,23,STABLE (Estável),-0.97
+2026-10-24,niacinamida,34,STABLE (Estável),-4.02
+2026-10-24,protetor solar com cor,23,NERF (Em queda),-11.94
+2026-10-24,retinol,52,NERF (Em queda),-10.55
+2026-10-24,vitamina c rosto,0,STABLE (Estável),2.0
+2026-10-25,acido hialuronico,15,STABLE (Estável),-0.97
+2026-10-25,niacinamida,20,STABLE (Estável),-4.02
+2026-10-25,protetor solar com cor,15,NERF (Em queda),-11.94
+2026-10-25,retinol,45,NERF (Em queda),-10.55
+2026-10-25,vitamina c rosto,5,STABLE (Estável),2.0
+2026-10-26,acido hialuronico,19,STABLE (Estável),-0.97
+2026-10-26,niacinamida,23,STABLE (Estável),-4.02
+2026-10-26,protetor solar com cor,19,NERF (Em queda),-11.94
+2026-10-26,retinol,50,NERF (Em queda),-10.55
+2026-10-26,vitamina c rosto,6,STABLE (Estável),2.0
+2026-10-27,acido hialuronico,29,STABLE (Estável),-0.97
+2026-10-27,niacinamida,40,STABLE (Estável),-4.02
+2026-10-27,protetor solar com cor,31,NERF (Em queda),-11.94
+2026-10-27,retinol,51,NERF (Em queda),-10.55
+2026-10-27,vitamina c rosto,5,STABLE (Estável),2.0
+2026-10-28,acido hialuronico,30,STABLE (Estável),-0.97
+2026-10-28,niacinamida,35,STABLE (Estável),-4.02
+2026-10-28,protetor solar com cor,30,NERF (Em queda),-11.94
+2026-10-28,retinol,63,NERF (Em queda),-10.55
+2026-10-28,vitamina c rosto,7,STABLE (Estável),2.0
+2026-10-29,acido hialuronico,39,STABLE (Estável),-0.97
+2026-10-29,niacinamida,39,STABLE (Estável),-4.02
+2026-10-29,protetor solar com cor,29,NERF (Em queda),-11.94
+2026-10-29,retinol,60,NERF (Em queda),-10.55
+2026-10-29,vitamina c rosto,6,STABLE (Estável),2.0
+2026-10-30,acido hialuronico,29,STABLE (Estável),-0.97
+2026-10-30,niacinamida,38,STABLE (Estável),-4.02
+2026-10-30,protetor solar com cor,28,NERF (Em queda),-11.94
+2026-10-30,retinol,73,NERF (Em queda),-10.55
+2026-10-30,vitamina c rosto,7,STABLE (Estável),2.0
+2026-10-31,acido hialuronico,24,STABLE (Estável),-0.97
+2026-10-31,niacinamida,38,STABLE (Estável),-4.02
+2026-10-31,protetor solar com cor,33,NERF (Em queda),-11.94
+2026-10-31,retinol,76,NERF (Em queda),-10.55
+2026-10-31,vitamina c rosto,0,STABLE (Estável),2.0
+2026-11-01,acido hialuronico,25,STABLE (Estável),-0.97
+2026-11-01,niacinamida,44,STABLE (Estável),-4.02
+2026-11-01,protetor solar com cor,36,NERF (Em queda),-11.94
+2026-11-01,retinol,58,NERF (Em queda),-10.55
+2026-11-01,vitamina c rosto,8,STABLE (Estável),2.0
+2026-11-02,acido hialuronico,28,STABLE (Estável),-0.97
+2026-11-02,niacinamida,45,STABLE (Estável),-4.02
+2026-11-02,protetor solar com cor,33,NERF (Em queda),-11.94
+2026-11-02,retinol,81,NERF (Em queda),-10.55
+2026-11-02,vitamina c rosto,7,STABLE (Estável),2.0
+2026-11-03,acido hialuronico,30,STABLE (Estável),-0.97
+2026-11-03,niacinamida,43,STABLE (Estável),-4.02
+2026-11-03,protetor solar com cor,37,NERF (Em queda),-11.94
+2026-11-03,retinol,67,NERF (Em queda),-10.55
+2026-11-03,vitamina c rosto,0,STABLE (Estável),2.0
+2026-11-04,acido hialuronico,31,STABLE (Estável),-0.97
+2026-11-04,niacinamida,47,STABLE (Estável),-4.02
+2026-11-04,protetor solar com cor,37,NERF (Em queda),-11.94
+2026-11-04,retinol,66,NERF (Em queda),-10.55
+2026-11-04,vitamina c rosto,8,STABLE (Estável),2.0
+2026-11-05,acido hialuronico,34,STABLE (Estável),-0.97
+2026-11-05,niacinamida,50,STABLE (Estável),-4.02
+2026-11-05,protetor solar com cor,38,NERF (Em queda),-11.94
+2026-11-05,retinol,69,NERF (Em queda),-10.55
+2026-11-05,vitamina c rosto,11,STABLE (Estável),2.0
+2026-11-06,acido hialuronico,33,STABLE (Estável),-0.97
+2026-11-06,niacinamida,45,STABLE (Estável),-4.02
+2026-11-06,protetor solar com cor,42,NERF (Em queda),-11.94
+2026-11-06,retinol,75,NERF (Em queda),-10.55
+2026-11-06,vitamina c rosto,9,STABLE (Estável),2.0
+2026-11-07,acido hialuronico,33,STABLE (Estável),-0.97
+2026-11-07,niacinamida,44,STABLE (Estável),-4.02
+2026-11-07,protetor solar com cor,38,NERF (Em queda),-11.94
+2026-11-07,retinol,81,NERF (Em queda),-10.55
+2026-11-07,vitamina c rosto,0,STABLE (Estável),2.0
+2026-11-08,acido hialuronico,31,STABLE (Estável),-0.97
+2026-11-08,niacinamida,38,STABLE (Estável),-4.02
+2026-11-08,protetor solar com cor,42,NERF (Em queda),-11.94
+2026-11-08,retinol,92,NERF (Em queda),-10.55
+2026-11-08,vitamina c rosto,0,STABLE (Estável),2.0
+2026-11-09,acido hialuronico,28,STABLE (Estável),-0.97
+2026-11-09,niacinamida,42,STABLE (Estável),-4.02
+2026-11-09,protetor solar com cor,37,NERF (Em queda),-11.94
+2026-11-09,retinol,100,NERF (Em queda),-10.55
+2026-11-09,vitamina c rosto,11,STABLE (Estável),2.0
+2026-11-10,acido hialuronico,39,STABLE (Estável),-0.97
+2026-11-10,niacinamida,52,STABLE (Estável),-4.02
+2026-11-10,protetor solar com cor,41,NERF (Em queda),-11.94
+2026-11-10,retinol,82,NERF (Em queda),-10.55
+2026-11-10,vitamina c rosto,6,STABLE (Estável),2.0
+2026-11-11,acido hialuronico,39,STABLE (Estável),-0.97
+2026-11-11,niacinamida,49,STABLE (Estável),-4.02
+2026-11-11,protetor solar com cor,61,NERF (Em queda),-11.94
+2026-11-11,retinol,98,NERF (Em queda),-10.55
+2026-11-11,vitamina c rosto,10,STABLE (Estável),2.0
+2026-11-12,acido hialuronico,35,STABLE (Estável),-0.97
+2026-11-12,niacinamida,47,STABLE (Estável),-4.02
+2026-11-12,protetor solar com cor,50,NERF (Em queda),-11.94
+2026-11-12,retinol,84,NERF (Em queda),-10.55
+2026-11-12,vitamina c rosto,10,STABLE (Estável),2.0
+2026-11-13,acido hialuronico,38,STABLE (Estável),-0.97
+2026-11-13,niacinamida,50,STABLE (Estável),-4.02
+2026-11-13,protetor solar com cor,52,NERF (Em queda),-11.94
+2026-11-13,retinol,72,NERF (Em queda),-10.55
+2026-11-13,vitamina c rosto,8,STABLE (Estável),2.0
+2026-11-14,acido hialuronico,35,STABLE (Estável),-0.97
+2026-11-14,niacinamida,52,STABLE (Estável),-4.02
+2026-11-14,protetor solar com cor,48,NERF (Em queda),-11.94
+2026-11-14,retinol,78,NERF (Em queda),-10.55
+2026-11-14,vitamina c rosto,9,STABLE (Estável),2.0
+2026-11-15,acido hialuronico,33,STABLE (Estável),-0.97
+2026-11-15,niacinamida,38,STABLE (Estável),-4.02
+2026-11-15,protetor solar com cor,41,NERF (Em queda),-11.94
+2026-11-15,retinol,82,NERF (Em queda),-10.55
+2026-11-15,vitamina c rosto,0,STABLE (Estável),2.0
+2026-11-16,acido hialuronico,38,STABLE (Estável),-0.97
+2026-11-16,niacinamida,47,STABLE (Estável),-4.02
+2026-11-16,protetor solar com cor,37,NERF (Em queda),-11.94
+2026-11-16,retinol,87,NERF (Em queda),-10.55
+2026-11-16,vitamina c rosto,7,STABLE (Estável),2.0
+2026-11-17,acido hialuronico,35,STABLE (Estável),-0.97
+2026-11-17,niacinamida,36,STABLE (Estável),-4.02
+2026-11-17,protetor solar com cor,46,NERF (Em queda),-11.94
+2026-11-17,retinol,85,NERF (Em queda),-10.55
+2026-11-17,vitamina c rosto,6,STABLE (Estável),2.0
+2026-11-18,acido hialuronico,47,STABLE (Estável),-0.97
+2026-11-18,niacinamida,48,STABLE (Estável),-4.02
+2026-11-18,protetor solar com cor,45,NERF (Em queda),-11.94
+2026-11-18,retinol,75,NERF (Em queda),-10.55
+2026-11-18,vitamina c rosto,12,STABLE (Estável),2.0
+2026-11-19,acido hialuronico,39,STABLE (Estável),-0.97
+2026-11-19,niacinamida,45,STABLE (Estável),-4.02
+2026-11-19,protetor solar com cor,41,NERF (Em queda),-11.94
+2026-11-19,retinol,65,NERF (Em queda),-10.55
+2026-11-19,vitamina c rosto,6,STABLE (Estável),2.0
+2026-11-20,acido hialuronico,35,STABLE (Estável),-0.97
+2026-11-20,niacinamida,72,STABLE (Estável),-4.02
+2026-11-20,protetor solar com cor,39,NERF (Em queda),-11.94
+2026-11-20,retinol,71,NERF (Em queda),-10.55
+2026-11-20,vitamina c rosto,8,STABLE (Estável),2.0
+2026-11-21,acido hialuronico,31,STABLE (Estável),-0.97
+2026-11-21,niacinamida,66,STABLE (Estável),-4.02
+2026-11-21,protetor solar com cor,26,NERF (Em queda),-11.94
+2026-11-21,retinol,77,NERF (Em queda),-10.55
+2026-11-21,vitamina c rosto,10,STABLE (Estável),2.0
+2026-11-22,acido hialuronico,32,STABLE (Estável),-0.97
+2026-11-22,niacinamida,81,STABLE (Estável),-4.02
+2026-11-22,protetor solar com cor,39,NERF (Em queda),-11.94
+2026-11-22,retinol,83,NERF (Em queda),-10.55
+2026-11-22,vitamina c rosto,8,STABLE (Estável),2.0
+2026-11-23,acido hialuronico,34,STABLE (Estável),-0.97
+2026-11-23,niacinamida,66,STABLE (Estável),-4.02
+2026-11-23,protetor solar com cor,47,NERF (Em queda),-11.94
+2026-11-23,retinol,75,NERF (Em queda),-10.55
+2026-11-23,vitamina c rosto,6,STABLE (Estável),2.0
+2026-11-24,acido hialuronico,37,STABLE (Estável),-0.97
+2026-11-24,niacinamida,51,STABLE (Estável),-4.02
+2026-11-24,protetor solar com cor,44,NERF (Em queda),-11.94
+2026-11-24,retinol,73,NERF (Em queda),-10.55
+2026-11-24,vitamina c rosto,8,STABLE (Estável),2.0
+2026-11-25,acido hialuronico,47,STABLE (Estável),-0.97
+2026-11-25,niacinamida,56,STABLE (Estável),-4.02
+2026-11-25,protetor solar com cor,53,NERF (Em queda),-11.94
+2026-11-25,retinol,81,NERF (Em queda),-10.55
+2026-11-25,vitamina c rosto,14,STABLE (Estável),2.0
+2026-11-26,acido hialuronico,38,STABLE (Estável),-0.97
+2026-11-26,niacinamida,56,STABLE (Estável),-4.02
+2026-11-26,protetor solar com cor,54,NERF (Em queda),-11.94
+2026-11-26,retinol,83,NERF (Em queda),-10.55
+2026-11-26,vitamina c rosto,14,STABLE (Estável),2.0
+2026-11-27,acido hialuronico,39,STABLE (Estável),-0.97
+2026-11-27,niacinamida,65,STABLE (Estável),-4.02
+2026-11-27,protetor solar com cor,68,NERF (Em queda),-11.94
+2026-11-27,retinol,99,NERF (Em queda),-10.55
+2026-11-27,vitamina c rosto,7,STABLE (Estável),2.0
+2026-11-28,acido hialuronico,35,STABLE (Estável),-0.97
+2026-11-28,niacinamida,56,STABLE (Estável),-4.02
+2026-11-28,protetor solar com cor,50,NERF (Em queda),-11.94
+2026-11-28,retinol,94,NERF (Em queda),-10.55
+2026-11-28,vitamina c rosto,0,STABLE (Estável),2.0
+2026-11-29,acido hialuronico,27,STABLE (Estável),-0.97
+2026-11-29,niacinamida,43,STABLE (Estável),-4.02
+2026-11-29,protetor solar com cor,45,NERF (Em queda),-11.94
+2026-11-29,retinol,75,NERF (Em queda),-10.55
+2026-11-29,vitamina c rosto,10,STABLE (Estável),2.0
+2026-11-30,acido hialuronico,41,STABLE (Estável),-0.97
+2026-11-30,niacinamida,56,STABLE (Estável),-4.02
+2026-11-30,protetor solar com cor,42,NERF (Em queda),-11.94
+2026-11-30,retinol,80,NERF (Em queda),-10.55
+2026-11-30,vitamina c rosto,12,STABLE (Estável),2.0
+2026-12-01,acido hialuronico,38,STABLE (Estável),-0.97
+2026-12-01,niacinamida,56,STABLE (Estável),-4.02
+2026-12-01,protetor solar com cor,35,NERF (Em queda),-11.94
+2026-12-01,retinol,76,NERF (Em queda),-10.55
+2026-12-01,vitamina c rosto,9,STABLE (Estável),2.0
+2026-12-02,acido hialuronico,41,STABLE (Estável),-0.97
+2026-12-02,niacinamida,49,STABLE (Estável),-4.02
+2026-12-02,protetor solar com cor,36,NERF (Em queda),-11.94
+2026-12-02,retinol,72,NERF (Em queda),-10.55
+2026-12-02,vitamina c rosto,0,STABLE (Estável),2.0
+2026-12-03,acido hialuronico,33,STABLE (Estável),-0.97
+2026-12-03,niacinamida,50,STABLE (Estável),-4.02
+2026-12-03,protetor solar com cor,36,NERF (Em queda),-11.94
+2026-12-03,retinol,68,NERF (Em queda),-10.55
+2026-12-03,vitamina c rosto,6,STABLE (Estável),2.0
+2026-12-04,acido hialuronico,39,STABLE (Estável),-0.97
+2026-12-04,niacinamida,48,STABLE (Estável),-4.02
+2026-12-04,protetor solar com cor,43,NERF (Em queda),-11.94
+2026-12-04,retinol,81,NERF (Em queda),-10.55
+2026-12-04,vitamina c rosto,10,STABLE (Estável),2.0
+2026-12-05,acido hialuronico,42,STABLE (Estável),-0.97
+2026-12-05,niacinamida,54,STABLE (Estável),-4.02
+2026-12-05,protetor solar com cor,43,NERF (Em queda),-11.94
+2026-12-05,retinol,84,NERF (Em queda),-10.55
+2026-12-05,vitamina c rosto,0,STABLE (Estável),2.0
+2026-12-06,acido hialuronico,31,STABLE (Estável),-0.97
+2026-12-06,niacinamida,52,STABLE (Estável),-4.02
+2026-12-06,protetor solar com cor,26,NERF (Em queda),-11.94
+2026-12-06,retinol,83,NERF (Em queda),-10.55
+2026-12-06,vitamina c rosto,8,STABLE (Estável),2.0
+2026-12-07,acido hialuronico,37,STABLE (Estável),-0.97
+2026-12-07,niacinamida,45,STABLE (Estável),-4.02
+2026-12-07,protetor solar com cor,35,NERF (Em queda),-11.94
+2026-12-07,retinol,78,NERF (Em queda),-10.55
+2026-12-07,vitamina c rosto,8,STABLE (Estável),2.0
+2026-12-08,acido hialuronico,38,STABLE (Estável),-0.97
+2026-12-08,niacinamida,46,STABLE (Estável),-4.02
+2026-12-08,protetor solar com cor,31,NERF (Em queda),-11.94
+2026-12-08,retinol,74,NERF (Em queda),-10.55
+2026-12-08,vitamina c rosto,9,STABLE (Estável),2.0
+2026-12-09,acido hialuronico,36,STABLE (Estável),-0.97
+2026-12-09,niacinamida,45,STABLE (Estável),-4.02
+2026-12-09,protetor solar com cor,34,NERF (Em queda),-11.94
+2026-12-09,retinol,72,NERF (Em queda),-10.55
+2026-12-09,vitamina c rosto,7,STABLE (Estável),2.0
+2026-12-10,acido hialuronico,39,STABLE (Estável),-0.97
+2026-12-10,niacinamida,49,STABLE (Estável),-4.02
+2026-12-10,protetor solar com cor,35,NERF (Em queda),-11.94
+2026-12-10,retinol,72,NERF (Em queda),-10.55
+2026-12-10,vitamina c rosto,7,STABLE (Estável),2.0
+2026-12-11,acido hialuronico,37,STABLE (Estável),-0.97
+2026-12-11,niacinamida,59,STABLE (Estável),-4.02
+2026-12-11,protetor solar com cor,33,NERF (Em queda),-11.94
+2026-12-11,retinol,72,NERF (Em queda),-10.55
+2026-12-11,vitamina c rosto,7,STABLE (Estável),2.0
+2026-12-12,acido hialuronico,34,STABLE (Estável),-0.97
+2026-12-12,niacinamida,49,STABLE (Estável),-4.02
+2026-12-12,protetor solar com cor,34,NERF (Em queda),-11.94
+2026-12-12,retinol,71,NERF (Em queda),-10.55
+2026-12-12,vitamina c rosto,7,STABLE (Estável),2.0
+2026-12-13,acido hialuronico,32,STABLE (Estável),-0.97
+2026-12-13,niacinamida,49,STABLE (Estável),-4.02
+2026-12-13,protetor solar com cor,36,NERF (Em queda),-11.94
+2026-12-13,retinol,75,NERF (Em queda),-10.55
+2026-12-13,vitamina c rosto,8,STABLE (Estável),2.0
+2026-12-14,acido hialuronico,37,STABLE (Estável),-0.97
+2026-12-14,niacinamida,49,STABLE (Estável),-4.02
+2026-12-14,protetor solar com cor,35,NERF (Em queda),-11.94
+2026-12-14,retinol,72,NERF (Em queda),-10.55
+2026-12-14,vitamina c rosto,7,STABLE (Estável),2.0
+2026-12-15,acido hialuronico,39,STABLE (Estável),-0.97
+2026-12-15,niacinamida,48,STABLE (Estável),-4.02
+2026-12-15,protetor solar com cor,37,NERF (Em queda),-11.94
+2026-12-15,retinol,71,NERF (Em queda),-10.55
+2026-12-15,vitamina c rosto,8,STABLE (Estável),2.0
+2026-12-16,acido hialuronico,37,STABLE (Estável),-0.97
+2026-12-16,niacinamida,50,STABLE (Estável),-4.02
+2026-12-16,protetor solar com cor,36,NERF (Em queda),-11.94
+2026-12-16,retinol,71,NERF (Em queda),-10.55
+2026-12-16,vitamina c rosto,7,STABLE (Estável),2.0
+2026-12-17,acido hialuronico,41,STABLE (Estável),-0.97
+2026-12-17,niacinamida,51,STABLE (Estável),-4.02
+2026-12-17,protetor solar com cor,38,NERF (Em queda),-11.94
+2026-12-17,retinol,71,NERF (Em queda),-10.55
+2026-12-17,vitamina c rosto,7,STABLE (Estável),2.0
+2026-12-18,acido hialuronico,38,STABLE (Estável),-0.97
+2026-12-18,niacinamida,45,STABLE (Estável),-4.02
+2026-12-18,protetor solar com cor,36,NERF (Em queda),-11.94
+2026-12-18,retinol,69,NERF (Em queda),-10.55
+2026-12-18,vitamina c rosto,7,STABLE (Estável),2.0
+2026-12-19,acido hialuronico,37,STABLE (Estável),-0.97
+2026-12-19,niacinamida,46,STABLE (Estável),-4.02
+2026-12-19,protetor solar com cor,36,NERF (Em queda),-11.94
+2026-12-19,retinol,68,NERF (Em queda),-10.55
+2026-12-19,vitamina c rosto,8,STABLE (Estável),2.0
+2026-12-20,acido hialuronico,33,STABLE (Estável),-0.97
+2026-12-20,niacinamida,49,STABLE (Estável),-4.02
+2026-12-20,protetor solar com cor,37,NERF (Em queda),-11.94
+2026-12-20,retinol,77,NERF (Em queda),-10.55
+2026-12-20,vitamina c rosto,7,STABLE (Estável),2.0
+2026-12-21,acido hialuronico,35,STABLE (Estável),-0.97
+2026-12-21,niacinamida,48,STABLE (Estável),-4.02
+2026-12-21,protetor solar com cor,40,NERF (Em queda),-11.94
+2026-12-21,retinol,74,NERF (Em queda),-10.55
+2026-12-21,vitamina c rosto,8,STABLE (Estável),2.0
+2026-12-22,acido hialuronico,35,STABLE (Estável),-0.97
+2026-12-22,niacinamida,50,STABLE (Estável),-4.02
+2026-12-22,protetor solar com cor,39,NERF (Em queda),-11.94
+2026-12-22,retinol,72,NERF (Em queda),-10.55
+2026-12-22,vitamina c rosto,7,STABLE (Estável),2.0
+2026-12-23,acido hialuronico,36,STABLE (Estável),-0.97
+2026-12-23,niacinamida,50,STABLE (Estável),-4.02
+2026-12-23,protetor solar com cor,37,NERF (Em queda),-11.94
+2026-12-23,retinol,66,NERF (Em queda),-10.55
+2026-12-23,vitamina c rosto,7,STABLE (Estável),2.0

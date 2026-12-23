@@ -1,0 +1,1402 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Beauty Market Analytics</title>
+  <script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+  <style>
+    :root {
+      --bg-base: #110d1b;
+      --sidebar-bg: rgba(20, 15, 32, 0.94);
+      --panel-bg: rgba(25, 20, 40, 0.8);
+      --card-bg: rgba(34, 28, 52, 0.88);
+      --input-bg: rgba(15, 11, 24, 0.88);
+      --border-subtle: rgba(255, 255, 255, 0.1);
+      --border-strong: rgba(255, 255, 255, 0.18);
+      --text-main: #f1f2f6;
+      --text-muted: #9ca3af;
+      --accent: #7c5dfa;
+      --accent-hover: #6c4ce8;
+      --accent-soft: rgba(124, 93, 250, 0.18);
+      --accent-border: rgba(124, 93, 250, 0.45);
+      --wave-rgb: 124, 93, 250;
+      --inci-bg: rgba(0, 0, 0, 0.28);
+      --chart-grid: rgba(255, 255, 255, 0.07);
+    }
+
+    body.light-mode {
+      --bg-base: #f3f4f8;
+      --sidebar-bg: rgba(255, 255, 255, 0.94);
+      --panel-bg: rgba(255, 255, 255, 0.9);
+      --card-bg: #f8fafc;
+      --input-bg: #ffffff;
+      --border-subtle: rgba(15, 23, 42, 0.1);
+      --border-strong: rgba(15, 23, 42, 0.2);
+      --text-main: #0f172a;
+      --text-muted: #475569;
+      --inci-bg: #f1f5f9;
+      --chart-grid: rgba(15, 23, 42, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg-base);
+      color: var(--text-main);
+      min-height: 100vh;
+      overflow-x: hidden;
+      transition: background-color 0.2s, color 0.2s;
+    }
+
+    #xmb-waves {
+      position: fixed;
+      inset: 0;
+      width: 100vw;
+      height: 100vh;
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    .layout {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      min-height: 100vh;
+      width: 100%;
+    }
+
+    .sidebar {
+      width: 255px;
+      flex-shrink: 0;
+      background: var(--sidebar-bg);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-right: 1px solid var(--border-subtle);
+      padding: 20px 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 20px;
+      position: sticky;
+      top: 0;
+      height: 100vh;
+    }
+
+    .brand {
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .brand-name {
+      font-size: 1.08rem;
+      font-weight: 700;
+      color: var(--text-main);
+      line-height: 1.25;
+    }
+
+    .nav-group {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      margin-top: 14px;
+    }
+
+    .nav-label {
+      font-size: 0.7rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: var(--text-muted);
+      padding: 0 10px 6px;
+    }
+
+    .nav-item {
+      width: 100%;
+      text-align: left;
+      padding: 10px 12px;
+      border-radius: 8px;
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--text-muted);
+      font-size: 0.88rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background-color 0.15s, color 0.15s;
+    }
+
+    .nav-item:hover {
+      background-color: var(--accent-soft);
+      color: var(--text-main);
+    }
+
+    .nav-item.active {
+      background-color: var(--accent-soft);
+      border-color: var(--accent-border);
+      color: var(--text-main);
+      font-weight: 600;
+    }
+
+    .sidebar-footer {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .status-list {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .status-row {
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .status-row strong {
+      color: var(--text-main);
+    }
+
+    .btn {
+      appearance: none;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 8px;
+      padding: 9px 14px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: #fff;
+      background-color: var(--accent);
+      cursor: pointer;
+      transition: background-color 0.15s, opacity 0.15s;
+    }
+
+    .btn:hover {
+      background-color: var(--accent-hover);
+    }
+
+    .btn:disabled {
+      opacity: 0.55;
+      cursor: wait;
+    }
+
+    .select, .input {
+      background-color: var(--input-bg);
+      border: 1px solid var(--border-strong);
+      border-radius: 8px;
+      color: var(--text-main);
+      padding: 8px 10px;
+      font-size: 0.85rem;
+      outline: none;
+    }
+
+    .select:focus, .input:focus {
+      border-color: var(--accent);
+    }
+
+    .main {
+      flex: 1;
+      min-width: 0;
+      padding: 24px 28px 40px;
+    }
+
+    .page-header {
+      margin-bottom: 20px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border-subtle);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 12px;
+    }
+
+    .page-header h1 {
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .page-header p {
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      margin-top: 3px;
+    }
+
+    .section-panel {
+      display: none;
+    }
+
+    .section-panel.active {
+      display: block;
+    }
+
+    .segment-headers {
+      display: grid;
+      grid-template-columns: 165px repeat(4, 1fr);
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .segment-pill {
+      padding: 10px 12px;
+      border-radius: 8px;
+      background-color: var(--panel-bg);
+      border: 1px solid var(--border-subtle);
+      border-bottom: 3px solid var(--accent);
+      text-align: center;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      text-transform: uppercase;
+      color: var(--text-main);
+    }
+
+    .segment-pill.seg-general { border-bottom-color: #0284c7; }
+    .segment-pill.seg-dermo { border-bottom-color: #10b981; }
+    .segment-pill.seg-pro { border-bottom-color: #e11d48; }
+    .segment-pill.seg-luxury { border-bottom-color: #d97706; }
+
+    .tier-row {
+      display: grid;
+      grid-template-columns: 165px repeat(4, 1fr);
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .tier-label {
+      border-radius: 8px;
+      padding: 14px 12px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      border: 1px solid var(--border-subtle);
+      border-left: 4px solid transparent;
+      background-color: var(--panel-bg);
+      min-height: 120px;
+    }
+
+    .tier-label .tier-name {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .tier-label .tier-range {
+      font-size: 0.74rem;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+
+    .segment-cell {
+      background-color: var(--panel-bg);
+      border: 1px solid var(--border-subtle);
+      border-radius: 8px;
+      padding: 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .active-card {
+      width: 100%;
+      background-color: var(--card-bg);
+      border: 1px solid var(--border-subtle);
+      border-radius: 8px;
+      padding: 10px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .active-card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .active-badge {
+      font-size: 0.7rem;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 4px;
+      background-color: rgba(128, 128, 128, 0.12);
+      border: 1px solid var(--border-subtle);
+    }
+
+    .active-pct {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .active-title {
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--text-main);
+    }
+
+    .active-meta {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+    }
+
+    .tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-top: 2px;
+    }
+
+    .tag-chip {
+      font-size: 0.68rem;
+      font-weight: 600;
+      padding: 2px 6px;
+      border-radius: 4px;
+    }
+
+    .tag-pos {
+      background-color: rgba(16, 185, 129, 0.14);
+      color: #10b981;
+      border: 1px solid rgba(16, 185, 129, 0.28);
+    }
+
+    .tag-warn {
+      background-color: rgba(225, 29, 72, 0.12);
+      color: #f43f5e;
+      border: 1px solid rgba(225, 29, 72, 0.26);
+    }
+
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .kpi-card {
+      padding: 14px 16px;
+      border-radius: 8px;
+      background-color: var(--panel-bg);
+      border: 1px solid var(--border-subtle);
+    }
+
+    .kpi-label {
+      font-size: 0.74rem;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .kpi-val {
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: var(--text-main);
+      margin: 6px 0 3px;
+    }
+
+    .kpi-delta {
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+
+    .surface-box {
+      background-color: var(--panel-bg);
+      border: 1px solid var(--border-subtle);
+      border-radius: 8px;
+      padding: 16px;
+      margin-bottom: 16px;
+    }
+
+    .comp-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-bottom: 18px;
+    }
+
+    .comp-card {
+      padding: 16px;
+      border-radius: 8px;
+      background-color: var(--panel-bg);
+      border: 1px solid var(--border-subtle);
+    }
+
+    .comp-card h3 {
+      font-size: 1rem;
+      margin: 10px 0 6px;
+      color: var(--text-main);
+    }
+
+    .comp-inci {
+      margin-top: 10px;
+      padding: 10px;
+      border-radius: 6px;
+      background-color: var(--inci-bg);
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      max-height: 130px;
+      overflow-y: auto;
+      line-height: 1.45;
+    }
+
+    table.data-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.85rem;
+    }
+
+    table.data-table th, table.data-table td {
+      padding: 10px 12px;
+      text-align: left;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    table.data-table th {
+      color: var(--text-muted);
+      font-weight: 600;
+      text-transform: uppercase;
+      font-size: 0.73rem;
+      letter-spacing: 0.5px;
+    }
+
+    .settings-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 16px;
+    }
+
+    .form-box {
+      padding: 18px;
+      border-radius: 8px;
+      background-color: var(--panel-bg);
+      border: 1px solid var(--border-subtle);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .form-box h3 {
+      font-size: 1rem;
+      color: var(--text-main);
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .form-box label {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    .theme-options {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .theme-swatch {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border-strong);
+      background-color: var(--input-bg);
+      color: var(--text-main);
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .theme-swatch.active {
+      border-color: var(--accent);
+      background-color: var(--accent-soft);
+    }
+
+    .swatch-dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      display: inline-block;
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      z-index: 99;
+      padding: 10px 16px;
+      border-radius: 8px;
+      background-color: var(--panel-bg);
+      border: 1px solid var(--accent);
+      color: var(--text-main);
+      font-size: 0.85rem;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+      display: none;
+    }
+
+    @media (max-width: 980px) {
+      .layout { flex-direction: column; }
+      .sidebar { width: 100%; height: auto; position: static; }
+      .segment-headers, .tier-row, .comp-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <canvas id="xmb-waves"></canvas>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <div>
+        <div class="brand">
+          <div class="brand-name">Beauty Market<br/>Analytics</div>
+        </div>
+
+        <div class="nav-group">
+          <div class="nav-label" id="ui-nav-label">Navegação</div>
+          <button class="nav-item active" data-tab="matrix" id="tab-matrix"></button>
+          <button class="nav-item" data-tab="trends" id="tab-trends"></button>
+          <button class="nav-item" data-tab="comparator" id="tab-comparator"></button>
+          <button class="nav-item" data-tab="settings" id="tab-settings"></button>
+        </div>
+      </div>
+
+      <div class="sidebar-footer">
+        <select id="lang-select" class="select" aria-label="Language">
+          <option value="PT-BR">Português (PT-BR)</option>
+          <option value="EN">English (EN)</option>
+          <option value="ES">Español (ES)</option>
+        </select>
+
+        <div class="status-list">
+          <div class="status-row">
+            <span id="ui-lbl-products">Produtos</span>
+            <strong id="stat-products">0</strong>
+          </div>
+          <div class="status-row">
+            <span id="ui-lbl-trends">Séries Trends</span>
+            <strong id="stat-trends">0</strong>
+          </div>
+          <div class="status-row">
+            <span>Cotação USD/BRL</span>
+            <strong id="stat-fx">-</strong>
+          </div>
+        </div>
+
+        <button id="btn-sync-all" class="btn"></button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <!-- TAB 1: Market Matrix -->
+      <section id="panel-matrix" class="section-panel active">
+        <div class="page-header">
+          <div>
+            <h1 id="ui-matrix-title"></h1>
+            <p id="ui-matrix-sub"></p>
+          </div>
+          <select id="brand-filter" class="select"></select>
+        </div>
+        <div id="matrix-container"></div>
+      </section>
+
+      <!-- TAB 2: Trends & FX -->
+      <section id="panel-trends" class="section-panel">
+        <div class="page-header">
+          <div>
+            <h1 id="ui-trends-title"></h1>
+            <p id="ui-trends-sub"></p>
+          </div>
+        </div>
+
+        <div class="kpi-grid" id="trends-kpis"></div>
+        <div class="surface-box">
+          <div id="trends-chart" style="width: 100%; height: 400px;"></div>
+        </div>
+        <div class="surface-box">
+          <table class="data-table" id="trends-table"></table>
+        </div>
+      </section>
+
+      <!-- TAB 3: Formula Comparator -->
+      <section id="panel-comparator" class="section-panel">
+        <div class="page-header">
+          <div>
+            <h1 id="ui-comp-title"></h1>
+            <p id="ui-comp-sub"></p>
+          </div>
+        </div>
+
+        <div class="comp-grid">
+          <div class="comp-card">
+            <select id="select-prod-a" class="select" style="width: 100%;"></select>
+            <div id="card-prod-a"></div>
+          </div>
+          <div class="comp-card">
+            <select id="select-prod-b" class="select" style="width: 100%;"></select>
+            <div id="card-prod-b"></div>
+          </div>
+        </div>
+
+        <div class="surface-box">
+          <h3 id="ui-matrix-comp-title" style="margin-bottom: 10px; font-size: 0.95rem;"></h3>
+          <table class="data-table" id="comp-matrix-table"></table>
+        </div>
+      </section>
+
+      <!-- TAB 4: Settings (Appearance + API & Updates) -->
+      <section id="panel-settings" class="section-panel">
+        <div class="page-header">
+          <div>
+            <h1 id="ui-settings-title"></h1>
+            <p id="ui-settings-sub"></p>
+          </div>
+        </div>
+
+        <div class="settings-grid">
+          <!-- Appearance Box -->
+          <div class="form-box">
+            <h3 id="ui-appearance-title"></h3>
+            <div>
+              <label id="ui-lbl-mode"></label>
+              <div class="theme-options">
+                <button type="button" class="theme-swatch" data-mode="dark" id="mode-dark"></button>
+                <button type="button" class="theme-swatch" data-mode="light" id="mode-light"></button>
+              </div>
+            </div>
+            <div>
+              <label id="ui-lbl-color"></label>
+              <div class="theme-options">
+                <button type="button" class="theme-swatch" data-color="purple" id="color-purple">
+                  <span class="swatch-dot" style="background:#7c5dfa;"></span> <span id="lbl-purple">Roxo</span>
+                </button>
+                <button type="button" class="theme-swatch" data-color="red" id="color-red">
+                  <span class="swatch-dot" style="background:#e11d48;"></span> <span id="lbl-red">Vermelho</span>
+                </button>
+                <button type="button" class="theme-swatch" data-color="green" id="color-green">
+                  <span class="swatch-dot" style="background:#10b981;"></span> <span id="lbl-green">Verde</span>
+                </button>
+                <button type="button" class="theme-swatch" data-color="blue" id="color-blue">
+                  <span class="swatch-dot" style="background:#2563eb;"></span> <span id="lbl-blue">Azul</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Google Trends API Box -->
+          <div class="form-box">
+            <h3 id="ui-trends-box-title"></h3>
+            <div>
+              <label id="ui-lbl-kw" for="input-keywords"></label>
+              <input id="input-keywords" class="input" style="width: 100%;" value="niacinamida, retinol, acido hialuronico, protetor solar com cor, vitamina c rosto" />
+            </div>
+            <div>
+              <label id="ui-lbl-geo" for="input-geo"></label>
+              <select id="input-geo" class="select" style="width: 100%;">
+                <option value="BR">Brasil (BR)</option>
+                <option value="US">United States (US)</option>
+                <option value="ES">España (ES)</option>
+                <option value="">Global</option>
+              </select>
+            </div>
+            <div>
+              <label id="ui-lbl-tf" for="input-tf"></label>
+              <select id="input-tf" class="select" style="width: 100%;">
+                <option value="today 3-m">90 dias / 3 months</option>
+                <option value="today 1-m">30 dias / 1 month</option>
+                <option value="today 12-m">12 meses / 12 months</option>
+              </select>
+            </div>
+            <button id="btn-sync-trends" class="btn"></button>
+          </div>
+
+          <!-- Open Beauty Facts API Box -->
+          <div class="form-box">
+            <h3 id="ui-beauty-box-title"></h3>
+            <div>
+              <label id="ui-lbl-terms" for="input-terms"></label>
+              <input id="input-terms" class="input" style="width: 100%;" value="skincare, serum, cream, cleanser" />
+            </div>
+            <div>
+              <label id="ui-lbl-limit" for="input-limit"></label>
+              <select id="input-limit" class="select" style="width: 100%;">
+                <option value="50">50</option>
+                <option value="100" selected>100</option>
+              </select>
+            </div>
+            <button id="btn-sync-beauty" class="btn"></button>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div id="toast" class="toast"></div>
+
+  <script>
+    const THEMES = {
+      purple: { accent: "#7c5dfa", hover: "#6c4ce8", soft: "rgba(124, 93, 250, 0.18)", border: "rgba(124, 93, 250, 0.45)", rgb: "124, 93, 250" },
+      red:    { accent: "#e11d48", hover: "#be123c", soft: "rgba(225, 29, 72, 0.18)",  border: "rgba(225, 29, 72, 0.45)",  rgb: "225, 29, 72" },
+      green:  { accent: "#10b981", hover: "#059669", soft: "rgba(16, 185, 129, 0.18)", border: "rgba(16, 185, 129, 0.45)", rgb: "16, 185, 129" },
+      blue:   { accent: "#2563eb", hover: "#1d4ed8", soft: "rgba(37, 99, 235, 0.18)",  border: "rgba(37, 99, 235, 0.45)",  rgb: "37, 99, 235" }
+    };
+
+    let state = {
+      lang: localStorage.getItem("bma_lang") || "PT-BR",
+      mode: localStorage.getItem("bma_mode") || "dark",
+      color: localStorage.getItem("bma_color") || "purple",
+      products: [],
+      trends: [],
+      fx: []
+    };
+
+    function applyTheme() {
+      document.body.classList.toggle("light-mode", state.mode === "light");
+      const th = THEMES[state.color] || THEMES.purple;
+      const root = document.documentElement.style;
+      root.setProperty("--accent", th.accent);
+      root.setProperty("--accent-hover", th.hover);
+      root.setProperty("--accent-soft", th.soft);
+      root.setProperty("--accent-border", th.border);
+      root.setProperty("--wave-rgb", th.rgb);
+
+      document.querySelectorAll("[data-mode]").forEach(b => b.classList.toggle("active", b.dataset.mode === state.mode));
+      document.querySelectorAll("[data-color]").forEach(b => b.classList.toggle("active", b.dataset.color === state.color));
+    }
+
+    (function initWaves() {
+      const canvas = document.getElementById("xmb-waves");
+      const ctx = canvas.getContext("2d");
+      let w = 0, h = 0, t = 0;
+
+      function resize() {
+        w = canvas.width = window.innerWidth;
+        h = canvas.height = window.innerHeight;
+      }
+      window.addEventListener("resize", resize);
+      resize();
+
+      function draw() {
+        ctx.clearRect(0, 0, w, h);
+        const rgb = getComputedStyle(document.documentElement).getPropertyValue("--wave-rgb").trim() || "124, 93, 250";
+        const alpha1 = state.mode === "light" ? 0.07 : 0.09;
+        const alpha2 = state.mode === "light" ? 0.04 : 0.05;
+        const ribbons = [
+          { amp: 40, freq: 0.002, speed: 0.006, yOff: 0.58, color: `rgba(${rgb}, ${alpha1})` },
+          { amp: 54, freq: 0.0015, speed: -0.004, yOff: 0.65, color: `rgba(${rgb}, ${alpha2})` }
+        ];
+        for (const r of ribbons) {
+          ctx.beginPath();
+          const baseY = h * r.yOff;
+          ctx.moveTo(0, h);
+          for (let x = 0; x <= w; x += 16) {
+            const y = baseY + Math.sin(x * r.freq + t * r.speed * 60) * r.amp
+                            + Math.cos(x * r.freq * 0.6 - t * r.speed * 40) * (r.amp * 0.4);
+            ctx.lineTo(x, y);
+          }
+          ctx.lineTo(w, h);
+          ctx.closePath();
+          ctx.fillStyle = r.color;
+          ctx.fill();
+        }
+        t += 0.016;
+        requestAnimationFrame(draw);
+      }
+      draw();
+    })();
+
+    const I18N = {
+      "PT-BR": {
+        navLabel: "Navegação",
+        products: "Produtos",
+        trends: "Séries Trends",
+        syncAll: "Atualizar Dados",
+        syncing: "Atualizando dados das APIs...",
+        syncDone: "Dados atualizados com sucesso!",
+        tabMatrix: "Matriz de Mercado",
+        tabTrends: "Tendências & Câmbio",
+        tabComp: "Comparador de Fórmulas",
+        tabSettings: "Configurações",
+        matrixTitle: "Matriz de Adoção por Segmento de Negócio",
+        matrixSub: "Posicionamento dos ativos por maturidade de mercado e segmento estratégico (Open Beauty Facts).",
+        allBrands: "Todas as Marcas",
+        segGeneral: "Público Geral",
+        segDermo: "Dermatológico",
+        segPro: "Profissional",
+        segLuxury: "Luxo",
+        tiers: [
+          { id: "leader", name: "Líder de Mercado", range: "≥ 25% das fórmulas", accent: "#e11d48" },
+          { id: "established", name: "Consolidado", range: "15% – 24.9%", accent: "#ea580c" },
+          { id: "emerging", name: "Em Expansão", range: "8% – 14.9%", accent: "#0284c7" },
+          { id: "niche", name: "Nicho", range: "< 8% das fórmulas", accent: "#6366f1" }
+        ],
+        trendsTitle: "Tendências de Busca & Pressão Cambial (90 dias)",
+        trendsSub: "Média dos últimos 14 dias vs. 14 dias anteriores (Em Alta ≥ +10% | Em Queda ≤ -10% | Estável).",
+        topRising: "Maior Crescimento (14d)",
+        topFalling: "Maior Retração (14d)",
+        fxNow: "Cotação Atual USD/BRL",
+        colTerm: "Termo de Busca",
+        colStatus: "Tendência",
+        colVar: "Variação 14d",
+        compTitle: "Comparador de Fórmulas",
+        compSub: "Compare dois produtos lado a lado por marca, categoria, ativos mapeados e lista INCI.",
+        brand: "Marca",
+        category: "Categorias",
+        activesCount: "Ativos Mapeados",
+        noActives: "Nenhum dos 8 ativos mapeados.",
+        compMatrixTitle: "Matriz Comparativa de Ativos",
+        settingsTitle: "Configurações",
+        settingsSub: "Personalize a aparência do painel e configure as buscas das APIs sem usar terminal.",
+        appearanceTitle: "Aparência & Tema",
+        lblMode: "Modo de Exibição",
+        modeDark: "Modo Escuro",
+        modeLight: "Modo Claro",
+        lblColor: "Cor Principal",
+        colors: { purple: "Roxo", red: "Vermelho", green: "Verde", blue: "Azul" },
+        trendsBox: "API Google Trends & Câmbio",
+        lblKw: "Termos de busca (separados por vírgula, máx. 5)",
+        lblGeo: "Região (Geo)",
+        lblTf: "Período",
+        btnTrends: "Buscar Tendências & Câmbio",
+        beautyBox: "API Open Beauty Facts",
+        lblTerms: "Termos de produtos (separados por vírgula)",
+        lblLimit: "Produtos por termo",
+        btnBeauty: "Atualizar Catálogo",
+        statusMap: { "BUFF (Em alta)": "Em Alta", "NERF (Em queda)": "Em Queda", "STABLE (Estável)": "Estável" }
+      },
+      "EN": {
+        navLabel: "Navigation",
+        products: "Products",
+        trends: "Trend Points",
+        syncAll: "Sync Data",
+        syncing: "Fetching fresh data from APIs...",
+        syncDone: "Data synced successfully!",
+        tabMatrix: "Market Matrix",
+        tabTrends: "Trends & FX",
+        tabComp: "Formula Comparator",
+        tabSettings: "Settings",
+        matrixTitle: "Active Adoption Matrix by Business Segment",
+        matrixSub: "Classification of key actives by market maturity and strategic segment (Open Beauty Facts).",
+        allBrands: "All Brands",
+        segGeneral: "Mass Market",
+        segDermo: "Dermocosmetics",
+        segPro: "Professional",
+        segLuxury: "Luxury",
+        tiers: [
+          { id: "leader", name: "Market Leader", range: "≥ 25% of formulas", accent: "#e11d48" },
+          { id: "established", name: "Established", range: "15% – 24.9%", accent: "#ea580c" },
+          { id: "emerging", name: "Emerging", range: "8% – 14.9%", accent: "#0284c7" },
+          { id: "niche", name: "Niche", range: "< 8% of formulas", accent: "#6366f1" }
+        ],
+        trendsTitle: "Search Trends & Exchange Rate Pressure (90 days)",
+        trendsSub: "Last 14 days average vs. previous 14 days (Rising ≥ +10% | Falling ≤ -10% | Stable).",
+        topRising: "Top Rising (14d)",
+        topFalling: "Top Declining (14d)",
+        fxNow: "Current USD/BRL Rate",
+        colTerm: "Search Term",
+        colStatus: "Trend Status",
+        colVar: "14d Change",
+        compTitle: "Formula Comparator",
+        compSub: "Compare two products side-by-side by brand, category, mapped actives, and INCI list.",
+        brand: "Brand",
+        category: "Categories",
+        activesCount: "Mapped Actives",
+        noActives: "None of the 8 key actives mapped.",
+        compMatrixTitle: "Actives Comparison Matrix",
+        settingsTitle: "Settings",
+        settingsSub: "Customize visual appearance and configure API data collection without using a terminal.",
+        appearanceTitle: "Appearance & Theme",
+        lblMode: "Display Mode",
+        modeDark: "Dark Mode",
+        modeLight: "Light Mode",
+        lblColor: "Primary Color",
+        colors: { purple: "Purple", red: "Red", green: "Green", blue: "Blue" },
+        trendsBox: "Google Trends & FX API",
+        lblKw: "Search keywords (comma-separated, max 5)",
+        lblGeo: "Region (Geo)",
+        lblTf: "Timeframe",
+        btnTrends: "Fetch Trends & FX",
+        beautyBox: "Open Beauty Facts API",
+        lblTerms: "Product search terms (comma-separated)",
+        lblLimit: "Products per term",
+        btnBeauty: "Refresh Catalog",
+        statusMap: { "BUFF (Em alta)": "Rising", "NERF (Em queda)": "Declining", "STABLE (Estável)": "Stable" }
+      },
+      "ES": {
+        navLabel: "Navegación",
+        products: "Productos",
+        trends: "Puntos Trends",
+        syncAll: "Actualizar Datos",
+        syncing: "Actualizando datos desde las APIs...",
+        syncDone: "¡Datos actualizados con éxito!",
+        tabMatrix: "Matriz de Mercado",
+        tabTrends: "Tendencias & Cambio",
+        tabComp: "Comparador de Fórmulas",
+        tabSettings: "Configuración",
+        matrixTitle: "Matriz de Adopción por Segmento de Negocio",
+        matrixSub: "Clasificación de activos por madurez de mercado y segmento estratégico (Open Beauty Facts).",
+        allBrands: "Todas las Marcas",
+        segGeneral: "Público General",
+        segDermo: "Dermatológico",
+        segPro: "Profesional",
+        segLuxury: "Lujo",
+        tiers: [
+          { id: "leader", name: "Líder de Mercado", range: "≥ 25% de fórmulas", accent: "#e11d48" },
+          { id: "established", name: "Consolidado", range: "15% – 24.9%", accent: "#ea580c" },
+          { id: "emerging", name: "En Expansión", range: "8% – 14.9%", accent: "#0284c7" },
+          { id: "niche", name: "Nicho", range: "< 8% de fórmulas", accent: "#6366f1" }
+        ],
+        trendsTitle: "Tendencias de Búsqueda & Presión Cambiaria (90 días)",
+        trendsSub: "Promedio últimos 14 días vs. 14 días anteriores (En Alza ≥ +10% | En Caída ≤ -10% | Estable).",
+        topRising: "Mayor Crecimiento (14d)",
+        topFalling: "Mayor Caída (14d)",
+        fxNow: "Cotización Actual USD/BRL",
+        colTerm: "Término de Búsqueda",
+        colStatus: "Tendencia",
+        colVar: "Variación 14d",
+        compTitle: "Comparador de Fórmulas",
+        compSub: "Compara dos productos lado a lado por marca, categoría, activos mapeados y lista INCI.",
+        brand: "Marca",
+        category: "Categorías",
+        activesCount: "Activos Mapeados",
+        noActives: "Ninguno de los 8 activos mapeados.",
+        compMatrixTitle: "Matriz Comparativa de Activos",
+        settingsTitle: "Configuración",
+        settingsSub: "Personaliza la apariencia y configura la recolección de las APIs sin usar la terminal.",
+        appearanceTitle: "Apariencia & Tema",
+        lblMode: "Modo de Pantalla",
+        modeDark: "Modo Oscuro",
+        modeLight: "Modo Claro",
+        lblColor: "Color Principal",
+        colors: { purple: "Morado", red: "Rojo", green: "Verde", blue: "Azul" },
+        trendsBox: "API Google Trends & Cambio",
+        lblKw: "Términos de búsqueda (separados por coma, máx. 5)",
+        lblGeo: "Región (Geo)",
+        lblTf: "Período",
+        btnTrends: "Buscar Tendencias & Cambio",
+        beautyBox: "API Open Beauty Facts",
+        lblTerms: "Términos de productos (separados por coma)",
+        lblLimit: "Productos por término",
+        btnBeauty: "Actualizar Catálogo",
+        statusMap: { "BUFF (Em alta)": "En Alza", "NERF (Em queda)": "En Caída", "STABLE (Estável)": "Estable" }
+      }
+    };
+
+    const ACTIVES_META = [
+      { col: "has_hyaluronic", code: "HA", segment: "general", color: "#0284c7", names: { "PT-BR": "Ácido Hialurônico", "EN": "Hyaluronic Acid", "ES": "Ácido Hialurónico" }, tags: [{ text: "Hidratação", type: "pos" }, { text: "Uso Diário", type: "pos" }] },
+      { col: "has_niacinamide", code: "B3", segment: "general", color: "#7c5dfa", names: { "PT-BR": "Niacinamida", "EN": "Niacinamide", "ES": "Niacinamida" }, tags: [{ text: "Controle de Oleosidade", type: "pos" }, { text: "Versátil", type: "pos" }] },
+      { col: "has_salicylic", code: "BHA", segment: "dermo", color: "#10b981", names: { "PT-BR": "Ácido Salicílico", "EN": "Salicylic Acid", "ES": "Ácido Salicílico" }, tags: [{ text: "Antiacne", type: "pos" }, { text: "Atenção: Ressecamento", type: "warn" }] },
+      { col: "has_ceramide", code: "CER", segment: "dermo", color: "#059669", names: { "PT-BR": "Ceramidas", "EN": "Ceramides", "ES": "Ceramidas" }, tags: [{ text: "Barreira Cutânea", type: "pos" }, { text: "Pele Sensível", type: "pos" }] },
+      { col: "has_retinol", code: "VA", segment: "pro", color: "#e11d48", names: { "PT-BR": "Retinol", "EN": "Retinol", "ES": "Retinol" }, tags: [{ text: "Renovação Celular", type: "pos" }, { text: "Uso Noturno", type: "warn" }] },
+      { col: "has_glycolic", code: "AHA", segment: "pro", color: "#f43f5e", names: { "PT-BR": "Ácido Glicólico", "EN": "Glycolic Acid", "ES": "Ácido Glicólico" }, tags: [{ text: "Esfoliação Química", type: "pos" }, { text: "Fotossensível", type: "warn" }] },
+      { col: "has_vitamin_c", code: "VC", segment: "luxury", color: "#d97706", names: { "PT-BR": "Vitamina C", "EN": "Vitamin C", "ES": "Vitamina C" }, tags: [{ text: "Antioxidante", type: "pos" }, { text: "Estabilidade pH", type: "warn" }] },
+      { col: "has_peptide", code: "PEP", segment: "luxury", color: "#b45309", names: { "PT-BR": "Peptídeos", "EN": "Peptides", "ES": "Péptidos" }, tags: [{ text: "Firmeza", type: "pos" }, { text: "Alta Performance", type: "pos" }] }
+    ];
+
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.style.display = "block";
+      setTimeout(() => { el.style.display = "none"; }, 3200);
+    }
+
+    function escapeHtml(str) {
+      return String(str ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    }
+
+    function getTierId(pct) {
+      if (pct >= 25) return "leader";
+      if (pct >= 15) return "established";
+      if (pct >= 8) return "emerging";
+      return "niche";
+    }
+
+    function applyTranslations() {
+      const t = I18N[state.lang];
+      document.getElementById("lang-select").value = state.lang;
+      document.getElementById("ui-nav-label").textContent = t.navLabel;
+      document.getElementById("ui-lbl-products").textContent = t.products;
+      document.getElementById("ui-lbl-trends").textContent = t.trends;
+      document.getElementById("btn-sync-all").textContent = t.syncAll;
+
+      document.getElementById("tab-matrix").textContent = t.tabMatrix;
+      document.getElementById("tab-trends").textContent = t.tabTrends;
+      document.getElementById("tab-comparator").textContent = t.tabComp;
+      document.getElementById("tab-settings").textContent = t.tabSettings;
+
+      document.getElementById("ui-matrix-title").textContent = t.matrixTitle;
+      document.getElementById("ui-matrix-sub").textContent = t.matrixSub;
+      document.getElementById("ui-trends-title").textContent = t.trendsTitle;
+      document.getElementById("ui-trends-sub").textContent = t.trendsSub;
+      document.getElementById("ui-comp-title").textContent = t.compTitle;
+      document.getElementById("ui-comp-sub").textContent = t.compSub;
+      document.getElementById("ui-matrix-comp-title").textContent = t.compMatrixTitle;
+
+      document.getElementById("ui-settings-title").textContent = t.settingsTitle;
+      document.getElementById("ui-settings-sub").textContent = t.settingsSub;
+      document.getElementById("ui-appearance-title").textContent = t.appearanceTitle;
+      document.getElementById("ui-lbl-mode").textContent = t.lblMode;
+      document.getElementById("mode-dark").textContent = t.modeDark;
+      document.getElementById("mode-light").textContent = t.modeLight;
+      document.getElementById("ui-lbl-color").textContent = t.lblColor;
+      document.getElementById("lbl-purple").textContent = t.colors.purple;
+      document.getElementById("lbl-red").textContent = t.colors.red;
+      document.getElementById("lbl-green").textContent = t.colors.green;
+      document.getElementById("lbl-blue").textContent = t.colors.blue;
+
+      document.getElementById("ui-trends-box-title").textContent = t.trendsBox;
+      document.getElementById("ui-lbl-kw").textContent = t.lblKw;
+      document.getElementById("ui-lbl-geo").textContent = t.lblGeo;
+      document.getElementById("ui-lbl-tf").textContent = t.lblTf;
+      document.getElementById("btn-sync-trends").textContent = t.btnTrends;
+
+      document.getElementById("ui-beauty-box-title").textContent = t.beautyBox;
+      document.getElementById("ui-lbl-terms").textContent = t.lblTerms;
+      document.getElementById("ui-lbl-limit").textContent = t.lblLimit;
+      document.getElementById("btn-sync-beauty").textContent = t.btnBeauty;
+    }
+
+    function renderStatus() {
+      document.getElementById("stat-products").textContent = state.products.length;
+      document.getElementById("stat-trends").textContent = state.trends.length;
+      const lastFx = state.fx.length ? state.fx[state.fx.length - 1] : null;
+      document.getElementById("stat-fx").textContent = lastFx ? `R$ ${Number(lastFx.bid).toFixed(4)}` : "-";
+    }
+
+    function populateBrandFilter() {
+      const t = I18N[state.lang];
+      const sel = document.getElementById("brand-filter");
+      const current = sel.value;
+      const brands = [...new Set(state.products.map(p => p.brands).filter(Boolean))].sort();
+      sel.innerHTML = `<option value="">${escapeHtml(t.allBrands)}</option>` +
+        brands.map(b => `<option value="${escapeHtml(b)}">${escapeHtml(b)}</option>`).join("");
+      if (brands.includes(current)) sel.value = current;
+    }
+
+    function renderMatrix() {
+      const t = I18N[state.lang];
+      const selectedBrand = document.getElementById("brand-filter").value;
+      const filtered = selectedBrand ? state.products.filter(p => p.brands === selectedBrand) : state.products;
+      const total = filtered.length || 1;
+
+      const enriched = ACTIVES_META.map(meta => {
+        const count = filtered.filter(p => p[meta.col] === true || p[meta.col] === "True" || p[meta.col] === "true").length;
+        const pct = Math.round((count / total) * 1000) / 10;
+        return { ...meta, count, pct, tierId: getTierId(pct) };
+      });
+
+      let html = `
+        <div class="segment-headers">
+          <div></div>
+          <div class="segment-pill seg-general">${escapeHtml(t.segGeneral)}</div>
+          <div class="segment-pill seg-dermo">${escapeHtml(t.segDermo)}</div>
+          <div class="segment-pill seg-pro">${escapeHtml(t.segPro)}</div>
+          <div class="segment-pill seg-luxury">${escapeHtml(t.segLuxury)}</div>
+        </div>
+      `;
+
+      for (const tier of t.tiers) {
+        const rowItems = enriched.filter(i => i.tierId === tier.id);
+        if (!rowItems.length) continue;
+
+        const renderSeg = seg => rowItems
+          .filter(i => i.segment === seg)
+          .map(i => `
+            <div class="active-card">
+              <div class="active-card-top">
+                <span class="active-badge" style="color:${i.color};">${i.code}</span>
+                <span class="active-pct">${i.pct.toFixed(1)}%</span>
+              </div>
+              <div class="active-title">${escapeHtml(i.names[state.lang])}</div>
+              <div class="active-meta">${i.count} / ${filtered.length} ${escapeHtml(t.products.toLowerCase())}</div>
+              <div class="tag-row">
+                ${i.tags.map(tg => `<span class="tag-chip ${tg.type === 'pos' ? 'tag-pos' : 'tag-warn'}">${escapeHtml(tg.text)}</span>`).join("")}
+              </div>
+            </div>
+          `).join("");
+
+        html += `
+          <div class="tier-row">
+            <div class="tier-label" style="border-left-color:${tier.accent};">
+              <div class="tier-name">${escapeHtml(tier.name)}</div>
+              <div class="tier-range">${escapeHtml(tier.range)}</div>
+            </div>
+            <div class="segment-cell">${renderSeg("general")}</div>
+            <div class="segment-cell">${renderSeg("dermo")}</div>
+            <div class="segment-cell">${renderSeg("pro")}</div>
+            <div class="segment-cell">${renderSeg("luxury")}</div>
+          </div>
+        `;
+      }
+
+      document.getElementById("matrix-container").innerHTML = html;
+    }
+
+    function renderTrends() {
+      const t = I18N[state.lang];
+      const byKw = new Map();
+      for (const row of state.trends) {
+        if (!byKw.has(row.keyword)) byKw.set(row.keyword, row);
+      }
+      const summary = [...byKw.values()].sort((a, b) => Number(b.variation_pct) - Number(a.variation_pct));
+      const topRising = summary[0];
+      const topFalling = summary[summary.length - 1];
+      const lastFx = state.fx.length ? state.fx[state.fx.length - 1] : null;
+
+      document.getElementById("trends-kpis").innerHTML = `
+        <div class="kpi-card">
+          <div class="kpi-label">${escapeHtml(t.topRising)}</div>
+          <div class="kpi-val">${topRising ? escapeHtml(topRising.keyword) : "-"}</div>
+          <div class="kpi-delta" style="color:#10b981;">${topRising ? (Number(topRising.variation_pct) >= 0 ? "+" : "") + Number(topRising.variation_pct).toFixed(2) + "%" : ""}</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">${escapeHtml(t.topFalling)}</div>
+          <div class="kpi-val">${topFalling ? escapeHtml(topFalling.keyword) : "-"}</div>
+          <div class="kpi-delta" style="color:#f43f5e;">${topFalling ? (Number(topFalling.variation_pct) >= 0 ? "+" : "") + Number(topFalling.variation_pct).toFixed(2) + "%" : ""}</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">${escapeHtml(t.fxNow)}</div>
+          <div class="kpi-val">${lastFx ? "R$ " + Number(lastFx.bid).toFixed(4) : "-"}</div>
+          <div class="kpi-delta" style="color:#d97706;">${lastFx ? (Number(lastFx.pct_change) >= 0 ? "+" : "") + Number(lastFx.pct_change).toFixed(2) + "%" : ""}</div>
+        </div>
+      `;
+
+      const kws = [...byKw.keys()];
+      const traces = kws.map(kw => {
+        const rows = state.trends.filter(r => r.keyword === kw);
+        return { x: rows.map(r => r.date), y: rows.map(r => Number(r.interest)), name: kw, type: "scatter", mode: "lines" };
+      });
+
+      if (state.fx.length) {
+        traces.push({
+          x: state.fx.map(r => r.date),
+          y: state.fx.map(r => Number(r.bid)),
+          name: "USD/BRL",
+          yaxis: "y2",
+          type: "scatter",
+          mode: "lines",
+          line: { color: "#d97706", width: 2.2, dash: "dot" }
+        });
+      }
+
+      const fontColor = state.mode === "light" ? "#0f172a" : "#e2e8f0";
+      const gridColor = state.mode === "light" ? "rgba(15,23,42,0.08)" : "rgba(255,255,255,0.07)";
+
+      Plotly.newPlot("trends-chart", traces, {
+        paper_bgcolor: "rgba(0,0,0,0)",
+        plot_bgcolor: "rgba(0,0,0,0)",
+        font: { color: fontColor },
+        margin: { t: 28, r: 60, b: 40, l: 50 },
+        hovermode: "x unified",
+        legend: { orientation: "h", y: 1.12 },
+        yaxis: { title: "Google Trends (0–100)", gridcolor: gridColor },
+        yaxis2: { title: "USD/BRL (R$)", overlaying: "y", side: "right", showgrid: false }
+      }, { responsive: true });
+
+      document.getElementById("trends-table").innerHTML = `
+        <thead>
+          <tr>
+            <th>${escapeHtml(t.colTerm)}</th>
+            <th>${escapeHtml(t.colStatus)}</th>
+            <th>${escapeHtml(t.colVar)}</th>
+          </tr>
+        </thead>
+        <tbody>
+          ${summary.map(s => {
+            const label = t.statusMap[s.patch_status] || s.patch_status;
+            const v = Number(s.variation_pct);
+            const color = v >= 10 ? "#10b981" : (v <= -10 ? "#f43f5e" : "var(--text-muted)");
+            return `<tr>
+              <td>${escapeHtml(s.keyword)}</td>
+              <td style="color:${color}; font-weight:600;">${escapeHtml(label)}</td>
+              <td style="color:${color}; font-weight:700;">${v >= 0 ? "+" : ""}${v.toFixed(2)}%</td>
+            </tr>`;
+          }).join("")}
+        </tbody>
+      `;
+    }
+
+    function populateComparator() {
+      const selA = document.getElementById("select-prod-a");
+      const selB = document.getElementById("select-prod-b");
+      const opts = state.products.map((p, idx) =>
+        `<option value="${idx}">${escapeHtml(p.product_name)} — [${escapeHtml(p.brands)}]</option>`
+      ).join("");
+      selA.innerHTML = opts;
+      selB.innerHTML = opts;
+      if (state.products.length > 1) selB.selectedIndex = 1;
+      renderComparator();
+    }
+
+    function renderComparator() {
+      const t = I18N[state.lang];
+      if (!state.products.length) return;
+      const prodA = state.products[Number(document.getElementById("select-prod-a").value) || 0];
+      const prodB = state.products[Number(document.getElementById("select-prod-b").value) || 0];
+
+      const renderCard = (prod, targetId) => {
+        const present = ACTIVES_META
+          .filter(m => prod[m.col] === true || prod[m.col] === "True" || prod[m.col] === "true")
+          .map(m => `<span class="tag-chip tag-pos">${escapeHtml(m.names[state.lang])}</span>`)
+          .join("");
+        document.getElementById(targetId).innerHTML = `
+          <h3>${escapeHtml(prod.product_name)}</h3>
+          <p class="active-meta"><strong>${escapeHtml(t.brand)}:</strong> ${escapeHtml(prod.brands)}</p>
+          <p class="active-meta"><strong>${escapeHtml(t.category)}:</strong> ${escapeHtml(prod.categories)}</p>
+          <p class="active-meta" style="margin-top:6px;"><strong>${escapeHtml(t.activesCount)}:</strong> ${prod.actives_count || 0}</p>
+          <div class="tag-row" style="margin-top:8px;">${present || `<span class="active-meta">${escapeHtml(t.noActives)}</span>`}</div>
+          <div class="comp-inci">${escapeHtml(prod.ingredients_text)}</div>
+        `;
+      };
+
+      renderCard(prodA, "card-prod-a");
+      renderCard(prodB, "card-prod-b");
+
+      document.getElementById("comp-matrix-table").innerHTML = `
+        <thead>
+          <tr>
+            <th>Active</th>
+            <th>${escapeHtml(prodA.product_name)}</th>
+            <th>${escapeHtml(prodB.product_name)}</th>
+          </tr>
+        </thead>
+        <tbody>
+          ${ACTIVES_META.map(m => {
+            const hasA = prodA[m.col] === true || prodA[m.col] === "True" || prodA[m.col] === "true";
+            const hasB = prodB[m.col] === true || prodB[m.col] === "True" || prodB[m.col] === "true";
+            return `<tr>
+              <td>${escapeHtml(m.names[state.lang])}</td>
+              <td>${hasA ? "✅" : "—"}</td>
+              <td>${hasB ? "✅" : "—"}</td>
+            </tr>`;
+          }).join("")}
+        </tbody>
+      `;
+    }
+
+    function renderAll() {
+      applyTheme();
+      applyTranslations();
+      renderStatus();
+      populateBrandFilter();
+      renderMatrix();
+      renderTrends();
+      populateComparator();
+    }
+
+    async function loadData() {
+      const res = await fetch("/api/data");
+      const data = await res.json();
+      state.products = data.products || [];
+      state.trends = data.trends || [];
+      state.fx = data.exchange_rates || [];
+      renderAll();
+    }
+
+    document.querySelectorAll(".nav-item").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".nav-item").forEach(b => b.classList.remove("active"));
+        document.querySelectorAll(".section-panel").forEach(p => p.classList.remove("active"));
+        btn.classList.add("active");
+        document.getElementById("panel-" + btn.dataset.tab).classList.add("active");
+        if (btn.dataset.tab === "trends") Plotly.Plots.resize("trends-chart");
+      });
+    });
+
+    document.querySelectorAll("[data-mode]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        state.mode = btn.dataset.mode;
+        localStorage.setItem("bma_mode", state.mode);
+        applyTheme();
+        renderTrends();
+      });
+    });
+
+    document.querySelectorAll("[data-color]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        state.color = btn.dataset.color;
+        localStorage.setItem("bma_color", state.color);
+        applyTheme();
+      });
+    });
+
+    document.getElementById("lang-select").addEventListener("change", e => {
+      state.lang = e.target.value;
+      localStorage.setItem("bma_lang", state.lang);
+      renderAll();
+    });
+
+    document.getElementById("brand-filter").addEventListener("change", renderMatrix);
+    document.getElementById("select-prod-a").addEventListener("change", renderComparator);
+    document.getElementById("select-prod-b").addEventListener("change", renderComparator);
+
+    document.getElementById("btn-sync-all").addEventListener("click", async e => {
+      const btn = e.currentTarget;
+      btn.disabled = true;
+      showToast(I18N[state.lang].syncing);
+      const res = await fetch("/api/sync/all", { method: "POST" });
+      const data = await res.json();
+      state.products = data.products || [];
+      state.trends = data.trends || [];
+      state.fx = data.exchange_rates || [];
+      renderAll();
+      btn.disabled = false;
+      showToast(I18N[state.lang].syncDone);
+    });
+
+    document.getElementById("btn-sync-trends").addEventListener("click", async e => {
+      const btn = e.currentTarget;
+      btn.disabled = true;
+      showToast(I18N[state.lang].syncing);
+      const kws = document.getElementById("input-keywords").value.split(",").map(s => s.trim()).filter(Boolean);
+      const geo = document.getElementById("input-geo").value;
+      const timeframe = document.getElementById("input-tf").value;
+      const res = await fetch("/api/sync/trends", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ keywords: kws, geo, timeframe })
+      });
+      const data = await res.json();
+      state.trends = data.trends || [];
+      state.fx = data.exchange_rates || [];
+      renderAll();
+      btn.disabled = false;
+      showToast(I18N[state.lang].syncDone);
+    });
+
+    document.getElementById("btn-sync-beauty").addEventListener("click", async e => {
+      const btn = e.currentTarget;
+      btn.disabled = true;
+      showToast(I18N[state.lang].syncing);
+      const terms = document.getElementById("input-terms").value.split(",").map(s => s.trim()).filter(Boolean);
+      const page_size = Number(document.getElementById("input-limit").value);
+      const res = await fetch("/api/sync/beauty", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ terms, page_size })
+      });
+      const data = await res.json();
+      state.products = data.products || [];
+      renderAll();
+      btn.disabled = false;
+      showToast(I18N[state.lang].syncDone);
+    });
+
+    loadData();
+  </script>
+</body>
+</html>
