@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import logging
 import re
+import unicodedata
 from pathlib import Path
 from typing import Any
 
@@ -26,12 +27,15 @@ HEADERS = {
     "User-Agent": "BeautyMetaAnalytics/1.0 (data-engineering-project)",
 }
 
-# Search queries to gather a diverse set of skincare products with ingredients
+# Search queries to gather products across Mass Market, Dermocosmetics, Professional, and Luxury
 SEARCH_QUERIES = [
     {"search_terms": "skincare", "page_size": 100, "page": 1},
     {"search_terms": "serum", "page_size": 100, "page": 1},
     {"search_terms": "cream", "page_size": 100, "page": 1},
     {"search_terms": "cleanser", "page_size": 100, "page": 1},
+    {"search_terms": "parfum", "page_size": 100, "page": 1},
+    {"search_terms": "shampoo", "page_size": 100, "page": 1},
+    {"search_terms": "loreal", "page_size": 100, "page": 1},
 ]
 
 # Mapping of active ingredient columns to regex patterns (case-insensitive)
@@ -53,7 +57,7 @@ def fetch_products(query_params: dict[str, Any]) -> list[dict[str, Any]]:
         "search_simple": 1,
         "action": "process",
         "json": 1,
-        "fields": "code,product_name,brands,categories,ingredients_text,url",
+        "fields": "code,product_name,brands,categories,ingredients_text,image_front_small_url,image_url,url",
         **query_params,
     }
     try:
@@ -96,8 +100,24 @@ def clean_text(value: Any) -> str:
     return re.sub(r"\s+", " ", value).strip()
 
 
+def normalize_key(text: str) -> str:
+    """Normalize text for deduplication (lowercase, ASCII, alphanumeric only)."""
+    ascii_text = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode("ascii")
+    return re.sub(r"[^a-z0-9]+", " ", ascii_text.lower()).strip()
+
+
+def normalize_product_name(name: str, brand: str) -> str:
+    """Strip brand prefix and size/volume tokens for near-duplicate name matching."""
+    norm = normalize_key(name)
+    brand_norm = normalize_key(brand)
+    if brand_norm and norm.startswith(brand_norm + " "):
+        norm = norm[len(brand_norm) + 1 :].strip()
+    norm = re.sub(r"\b\d+\s*(ml|g|mg|oz|fl\s*oz|l)\b", "", norm).strip()
+    return re.sub(r"\s+", " ", norm)
+
+
 def transform_products(raw_products: list[dict[str, Any]]) -> pd.DataFrame:
-    """Clean raw product records and add boolean flags for key active ingredients."""
+    """Clean raw product records, deduplicate variants, and flag key active ingredients."""
     if not raw_products:
         return pd.DataFrame(
             columns=[
@@ -106,18 +126,30 @@ def transform_products(raw_products: list[dict[str, Any]]) -> pd.DataFrame:
                 "brands",
                 "categories",
                 "ingredients_text",
+                "image_url",
                 *ACTIVES_PATTERNS.keys(),
                 "actives_count",
             ]
         )
 
-    rows: list[dict[str, Any]] = []
-    seen_keys: set[tuple[str, str]] = set()
+    # Prefer records that already include an image URL when deduplicating
+    ordered_raw = sorted(
+        raw_products,
+        key=lambda item: bool(item.get("image_front_small_url") or item.get("image_url")),
+        reverse=True,
+    )
 
-    for item in raw_products:
+    rows: list[dict[str, Any]] = []
+    seen_codes: set[str] = set()
+    seen_name_keys: set[tuple[str, str]] = set()
+    seen_formula_keys: set[tuple[str, str]] = set()
+    canonical_brands: dict[str, str] = {}
+
+    for item in ordered_raw:
         product_name = clean_text(item.get("product_name"))
         ingredients_text = clean_text(item.get("ingredients_text"))
-        brands = clean_text(item.get("brands")) or "Unknown"
+        raw_brands = clean_text(item.get("brands")) or "Unknown"
+        primary_brand = raw_brands.split(",")[0].strip() or "Unknown"
         categories = clean_text(item.get("categories")) or "Skincare"
         product_code = clean_text(str(item.get("code") or ""))
 
@@ -125,17 +157,38 @@ def transform_products(raw_products: list[dict[str, Any]]) -> pd.DataFrame:
         if not product_name or not ingredients_text:
             continue
 
-        dedup_key = (product_name.lower(), brands.lower())
-        if dedup_key in seen_keys:
+        brand_key = re.sub(r"[^a-z0-9]", "", normalize_key(primary_brand))
+        if brand_key not in canonical_brands:
+            canonical_brands[brand_key] = primary_brand
+        brand_display = canonical_brands[brand_key]
+
+        if product_code and product_code in seen_codes:
             continue
-        seen_keys.add(dedup_key)
+
+        name_key = (brand_key, normalize_product_name(product_name, primary_brand))
+        if name_key in seen_name_keys:
+            continue
+
+        ing_prefix = re.sub(r"[^a-z0-9]", "", normalize_key(ingredients_text))[:120]
+        formula_key = (brand_key, ing_prefix)
+        if brand_key != "unknown" and ing_prefix and formula_key in seen_formula_keys:
+            continue
+
+        if product_code:
+            seen_codes.add(product_code)
+        seen_name_keys.add(name_key)
+        if ing_prefix:
+            seen_formula_keys.add(formula_key)
+
+        image_url = clean_text(item.get("image_front_small_url") or item.get("image_url") or "")
 
         row: dict[str, Any] = {
             "product_code": product_code,
             "product_name": product_name,
-            "brands": brands.split(",")[0].strip(),
+            "brands": brand_display,
             "categories": categories,
             "ingredients_text": ingredients_text,
+            "image_url": image_url,
         }
 
         lower_ingredients = ingredients_text.lower()

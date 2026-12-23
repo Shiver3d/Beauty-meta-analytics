@@ -22,11 +22,24 @@ TRENDS_OUTPUT_FILE = DATA_DIR / "trends_patch_notes.csv"
 FX_OUTPUT_FILE = DATA_DIR / "exchange_rates.csv"
 
 KEYWORDS = [
+    # Ativos Skincare
     "niacinamida",
     "retinol",
     "acido hialuronico",
     "protetor solar com cor",
     "vitamina c rosto",
+    # Grupo L'Oréal
+    "loreal",
+    "cerave",
+    "la roche posay",
+    "garnier",
+    "kerastase",
+    # Concorrentes / Mercado BR
+    "o boticario",
+    "natura",
+    "nivea",
+    "eucerin",
+    "principia",
 ]
 TRENDS_GEO = "BR"
 TRENDS_TIMEFRAME = "today 3-m"
@@ -52,30 +65,38 @@ def fetch_google_trends(
     geo: str = TRENDS_GEO,
     timeframe: str = TRENDS_TIMEFRAME,
 ) -> pd.DataFrame:
-    """Fetch Google Trends data and compute Patch Notes (14d vs previous 14d)."""
-    target_keywords = [kw.strip() for kw in (keywords or KEYWORDS) if kw.strip()][:5]
+    """Fetch Google Trends data (up to 15 keywords in batches of 5) and compute Patch Notes."""
+    target_keywords = [kw.strip() for kw in (keywords or KEYWORDS) if kw.strip()][:15]
     if not target_keywords:
         target_keywords = KEYWORDS
 
+    frames: list[pd.DataFrame] = []
     try:
         pytrends = TrendReq(hl="pt-BR", tz=180, timeout=(10, 25))
-        pytrends.build_payload(
-            kw_list=target_keywords,
-            cat=0,
-            timeframe=timeframe,
-            geo=geo,
-        )
-        df_wide = pytrends.interest_over_time()
+        for i in range(0, len(target_keywords), 5):
+            batch = target_keywords[i : i + 5]
+            pytrends.build_payload(
+                kw_list=batch,
+                cat=0,
+                timeframe=timeframe,
+                geo=geo,
+            )
+            df_batch = pytrends.interest_over_time()
+            if df_batch is not None and not df_batch.empty:
+                if "isPartial" in df_batch.columns:
+                    df_batch = df_batch.drop(columns=["isPartial"])
+                frames.append(df_batch)
     except Exception as exc:
         logger.warning("Failed to fetch Google Trends data: %s", exc)
-        return pd.DataFrame(columns=TRENDS_COLUMNS)
+        if not frames:
+            return pd.DataFrame(columns=TRENDS_COLUMNS)
 
-    if df_wide is None or df_wide.empty:
+    if not frames:
         logger.warning("Google Trends returned an empty DataFrame.")
         return pd.DataFrame(columns=TRENDS_COLUMNS)
 
-    if "isPartial" in df_wide.columns:
-        df_wide = df_wide.drop(columns=["isPartial"])
+    df_wide = pd.concat(frames, axis=1)
+    df_wide = df_wide.loc[:, ~df_wide.columns.duplicated()]
 
     df_wide = df_wide.sort_index()
     df_wide.index = pd.to_datetime(df_wide.index)

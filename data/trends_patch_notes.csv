@@ -1,461 +1,1381 @@
 ﻿date,keyword,interest,patch_status,variation_pct
-2026-09-23,acido hialuronico,33,STABLE (Estável),-0.97
-2026-09-23,niacinamida,46,STABLE (Estável),-4.02
-2026-09-23,protetor solar com cor,35,NERF (Em queda),-11.94
-2026-09-23,retinol,80,NERF (Em queda),-10.55
-2026-09-23,vitamina c rosto,10,STABLE (Estável),2.0
-2026-09-24,acido hialuronico,34,STABLE (Estável),-0.97
-2026-09-24,niacinamida,53,STABLE (Estável),-4.02
-2026-09-24,protetor solar com cor,36,NERF (Em queda),-11.94
-2026-09-24,retinol,73,NERF (Em queda),-10.55
-2026-09-24,vitamina c rosto,15,STABLE (Estável),2.0
-2026-09-25,acido hialuronico,34,STABLE (Estável),-0.97
-2026-09-25,niacinamida,47,STABLE (Estável),-4.02
-2026-09-25,protetor solar com cor,38,NERF (Em queda),-11.94
-2026-09-25,retinol,73,NERF (Em queda),-10.55
-2026-09-25,vitamina c rosto,9,STABLE (Estável),2.0
-2026-09-26,acido hialuronico,35,STABLE (Estável),-0.97
-2026-09-26,niacinamida,43,STABLE (Estável),-4.02
-2026-09-26,protetor solar com cor,36,NERF (Em queda),-11.94
-2026-09-26,retinol,74,NERF (Em queda),-10.55
-2026-09-26,vitamina c rosto,6,STABLE (Estável),2.0
-2026-09-27,acido hialuronico,29,STABLE (Estável),-0.97
-2026-09-27,niacinamida,57,STABLE (Estável),-4.02
-2026-09-27,protetor solar com cor,39,NERF (Em queda),-11.94
-2026-09-27,retinol,82,NERF (Em queda),-10.55
-2026-09-27,vitamina c rosto,10,STABLE (Estável),2.0
-2026-09-28,acido hialuronico,28,STABLE (Estável),-0.97
-2026-09-28,niacinamida,56,STABLE (Estável),-4.02
-2026-09-28,protetor solar com cor,38,NERF (Em queda),-11.94
-2026-09-28,retinol,70,NERF (Em queda),-10.55
-2026-09-28,vitamina c rosto,8,STABLE (Estável),2.0
-2026-09-29,acido hialuronico,33,STABLE (Estável),-0.97
-2026-09-29,niacinamida,46,STABLE (Estável),-4.02
-2026-09-29,protetor solar com cor,32,NERF (Em queda),-11.94
-2026-09-29,retinol,76,NERF (Em queda),-10.55
-2026-09-29,vitamina c rosto,9,STABLE (Estável),2.0
-2026-09-30,acido hialuronico,33,STABLE (Estável),-0.97
-2026-09-30,niacinamida,45,STABLE (Estável),-4.02
-2026-09-30,protetor solar com cor,37,NERF (Em queda),-11.94
-2026-09-30,retinol,73,NERF (Em queda),-10.55
-2026-09-30,vitamina c rosto,8,STABLE (Estável),2.0
-2026-10-01,acido hialuronico,26,STABLE (Estável),-0.97
-2026-10-01,niacinamida,44,STABLE (Estável),-4.02
-2026-10-01,protetor solar com cor,37,NERF (Em queda),-11.94
-2026-10-01,retinol,76,NERF (Em queda),-10.55
-2026-10-01,vitamina c rosto,12,STABLE (Estável),2.0
-2026-10-02,acido hialuronico,33,STABLE (Estável),-0.97
-2026-10-02,niacinamida,38,STABLE (Estável),-4.02
-2026-10-02,protetor solar com cor,31,NERF (Em queda),-11.94
-2026-10-02,retinol,72,NERF (Em queda),-10.55
-2026-10-02,vitamina c rosto,7,STABLE (Estável),2.0
-2026-10-03,acido hialuronico,33,STABLE (Estável),-0.97
-2026-10-03,niacinamida,42,STABLE (Estável),-4.02
-2026-10-03,protetor solar com cor,41,NERF (Em queda),-11.94
-2026-10-03,retinol,68,NERF (Em queda),-10.55
-2026-10-03,vitamina c rosto,6,STABLE (Estável),2.0
-2026-10-04,acido hialuronico,20,STABLE (Estável),-0.97
-2026-10-04,niacinamida,24,STABLE (Estável),-4.02
-2026-10-04,protetor solar com cor,22,NERF (Em queda),-11.94
-2026-10-04,retinol,48,NERF (Em queda),-10.55
-2026-10-04,vitamina c rosto,7,STABLE (Estável),2.0
-2026-10-05,acido hialuronico,22,STABLE (Estável),-0.97
-2026-10-05,niacinamida,34,STABLE (Estável),-4.02
-2026-10-05,protetor solar com cor,25,NERF (Em queda),-11.94
-2026-10-05,retinol,52,NERF (Em queda),-10.55
-2026-10-05,vitamina c rosto,6,STABLE (Estável),2.0
-2026-10-06,acido hialuronico,31,STABLE (Estável),-0.97
-2026-10-06,niacinamida,37,STABLE (Estável),-4.02
-2026-10-06,protetor solar com cor,37,NERF (Em queda),-11.94
-2026-10-06,retinol,61,NERF (Em queda),-10.55
-2026-10-06,vitamina c rosto,8,STABLE (Estável),2.0
-2026-10-07,acido hialuronico,32,STABLE (Estável),-0.97
-2026-10-07,niacinamida,40,STABLE (Estável),-4.02
-2026-10-07,protetor solar com cor,39,NERF (Em queda),-11.94
-2026-10-07,retinol,68,NERF (Em queda),-10.55
-2026-10-07,vitamina c rosto,6,STABLE (Estável),2.0
-2026-10-08,acido hialuronico,28,STABLE (Estável),-0.97
-2026-10-08,niacinamida,43,STABLE (Estável),-4.02
-2026-10-08,protetor solar com cor,37,NERF (Em queda),-11.94
-2026-10-08,retinol,74,NERF (Em queda),-10.55
-2026-10-08,vitamina c rosto,10,STABLE (Estável),2.0
-2026-10-09,acido hialuronico,27,STABLE (Estável),-0.97
-2026-10-09,niacinamida,43,STABLE (Estável),-4.02
-2026-10-09,protetor solar com cor,35,NERF (Em queda),-11.94
-2026-10-09,retinol,61,NERF (Em queda),-10.55
-2026-10-09,vitamina c rosto,5,STABLE (Estável),2.0
-2026-10-10,acido hialuronico,24,STABLE (Estável),-0.97
-2026-10-10,niacinamida,43,STABLE (Estável),-4.02
-2026-10-10,protetor solar com cor,37,NERF (Em queda),-11.94
-2026-10-10,retinol,70,NERF (Em queda),-10.55
-2026-10-10,vitamina c rosto,9,STABLE (Estável),2.0
-2026-10-11,acido hialuronico,20,STABLE (Estável),-0.97
-2026-10-11,niacinamida,40,STABLE (Estável),-4.02
-2026-10-11,protetor solar com cor,37,NERF (Em queda),-11.94
-2026-10-11,retinol,65,NERF (Em queda),-10.55
-2026-10-11,vitamina c rosto,14,STABLE (Estável),2.0
-2026-10-12,acido hialuronico,24,STABLE (Estável),-0.97
-2026-10-12,niacinamida,44,STABLE (Estável),-4.02
-2026-10-12,protetor solar com cor,34,NERF (Em queda),-11.94
-2026-10-12,retinol,72,NERF (Em queda),-10.55
-2026-10-12,vitamina c rosto,8,STABLE (Estável),2.0
-2026-10-13,acido hialuronico,34,STABLE (Estável),-0.97
-2026-10-13,niacinamida,37,STABLE (Estável),-4.02
-2026-10-13,protetor solar com cor,33,NERF (Em queda),-11.94
-2026-10-13,retinol,70,NERF (Em queda),-10.55
-2026-10-13,vitamina c rosto,8,STABLE (Estável),2.0
-2026-10-14,acido hialuronico,33,STABLE (Estável),-0.97
-2026-10-14,niacinamida,46,STABLE (Estável),-4.02
-2026-10-14,protetor solar com cor,30,NERF (Em queda),-11.94
-2026-10-14,retinol,73,NERF (Em queda),-10.55
-2026-10-14,vitamina c rosto,7,STABLE (Estável),2.0
-2026-10-15,acido hialuronico,27,STABLE (Estável),-0.97
-2026-10-15,niacinamida,48,STABLE (Estável),-4.02
-2026-10-15,protetor solar com cor,35,NERF (Em queda),-11.94
-2026-10-15,retinol,71,NERF (Em queda),-10.55
-2026-10-15,vitamina c rosto,0,STABLE (Estável),2.0
-2026-10-16,acido hialuronico,29,STABLE (Estável),-0.97
-2026-10-16,niacinamida,40,STABLE (Estável),-4.02
-2026-10-16,protetor solar com cor,32,NERF (Em queda),-11.94
-2026-10-16,retinol,66,NERF (Em queda),-10.55
-2026-10-16,vitamina c rosto,8,STABLE (Estável),2.0
-2026-10-17,acido hialuronico,29,STABLE (Estável),-0.97
-2026-10-17,niacinamida,40,STABLE (Estável),-4.02
-2026-10-17,protetor solar com cor,34,NERF (Em queda),-11.94
-2026-10-17,retinol,78,NERF (Em queda),-10.55
-2026-10-17,vitamina c rosto,12,STABLE (Estável),2.0
-2026-10-18,acido hialuronico,22,STABLE (Estável),-0.97
-2026-10-18,niacinamida,40,STABLE (Estável),-4.02
-2026-10-18,protetor solar com cor,35,NERF (Em queda),-11.94
-2026-10-18,retinol,68,NERF (Em queda),-10.55
-2026-10-18,vitamina c rosto,11,STABLE (Estável),2.0
-2026-10-19,acido hialuronico,29,STABLE (Estável),-0.97
-2026-10-19,niacinamida,34,STABLE (Estável),-4.02
-2026-10-19,protetor solar com cor,33,NERF (Em queda),-11.94
-2026-10-19,retinol,65,NERF (Em queda),-10.55
-2026-10-19,vitamina c rosto,9,STABLE (Estável),2.0
-2026-10-20,acido hialuronico,35,STABLE (Estável),-0.97
-2026-10-20,niacinamida,42,STABLE (Estável),-4.02
-2026-10-20,protetor solar com cor,28,NERF (Em queda),-11.94
-2026-10-20,retinol,78,NERF (Em queda),-10.55
-2026-10-20,vitamina c rosto,14,STABLE (Estável),2.0
-2026-10-21,acido hialuronico,26,STABLE (Estável),-0.97
-2026-10-21,niacinamida,40,STABLE (Estável),-4.02
-2026-10-21,protetor solar com cor,34,NERF (Em queda),-11.94
-2026-10-21,retinol,71,NERF (Em queda),-10.55
-2026-10-21,vitamina c rosto,7,STABLE (Estável),2.0
-2026-10-22,acido hialuronico,36,STABLE (Estável),-0.97
-2026-10-22,niacinamida,44,STABLE (Estável),-4.02
-2026-10-22,protetor solar com cor,29,NERF (Em queda),-11.94
-2026-10-22,retinol,66,NERF (Em queda),-10.55
-2026-10-22,vitamina c rosto,9,STABLE (Estável),2.0
-2026-10-23,acido hialuronico,26,STABLE (Estável),-0.97
-2026-10-23,niacinamida,37,STABLE (Estável),-4.02
-2026-10-23,protetor solar com cor,34,NERF (Em queda),-11.94
-2026-10-23,retinol,61,NERF (Em queda),-10.55
-2026-10-23,vitamina c rosto,5,STABLE (Estável),2.0
-2026-10-24,acido hialuronico,23,STABLE (Estável),-0.97
-2026-10-24,niacinamida,34,STABLE (Estável),-4.02
-2026-10-24,protetor solar com cor,23,NERF (Em queda),-11.94
-2026-10-24,retinol,52,NERF (Em queda),-10.55
-2026-10-24,vitamina c rosto,0,STABLE (Estável),2.0
-2026-10-25,acido hialuronico,15,STABLE (Estável),-0.97
-2026-10-25,niacinamida,20,STABLE (Estável),-4.02
-2026-10-25,protetor solar com cor,15,NERF (Em queda),-11.94
-2026-10-25,retinol,45,NERF (Em queda),-10.55
-2026-10-25,vitamina c rosto,5,STABLE (Estável),2.0
-2026-10-26,acido hialuronico,19,STABLE (Estável),-0.97
-2026-10-26,niacinamida,23,STABLE (Estável),-4.02
-2026-10-26,protetor solar com cor,19,NERF (Em queda),-11.94
-2026-10-26,retinol,50,NERF (Em queda),-10.55
-2026-10-26,vitamina c rosto,6,STABLE (Estável),2.0
-2026-10-27,acido hialuronico,29,STABLE (Estável),-0.97
-2026-10-27,niacinamida,40,STABLE (Estável),-4.02
-2026-10-27,protetor solar com cor,31,NERF (Em queda),-11.94
-2026-10-27,retinol,51,NERF (Em queda),-10.55
-2026-10-27,vitamina c rosto,5,STABLE (Estável),2.0
-2026-10-28,acido hialuronico,30,STABLE (Estável),-0.97
-2026-10-28,niacinamida,35,STABLE (Estável),-4.02
-2026-10-28,protetor solar com cor,30,NERF (Em queda),-11.94
-2026-10-28,retinol,63,NERF (Em queda),-10.55
-2026-10-28,vitamina c rosto,7,STABLE (Estável),2.0
-2026-10-29,acido hialuronico,39,STABLE (Estável),-0.97
-2026-10-29,niacinamida,39,STABLE (Estável),-4.02
-2026-10-29,protetor solar com cor,29,NERF (Em queda),-11.94
-2026-10-29,retinol,60,NERF (Em queda),-10.55
-2026-10-29,vitamina c rosto,6,STABLE (Estável),2.0
-2026-10-30,acido hialuronico,29,STABLE (Estável),-0.97
-2026-10-30,niacinamida,38,STABLE (Estável),-4.02
-2026-10-30,protetor solar com cor,28,NERF (Em queda),-11.94
-2026-10-30,retinol,73,NERF (Em queda),-10.55
-2026-10-30,vitamina c rosto,7,STABLE (Estável),2.0
-2026-10-31,acido hialuronico,24,STABLE (Estável),-0.97
-2026-10-31,niacinamida,38,STABLE (Estável),-4.02
-2026-10-31,protetor solar com cor,33,NERF (Em queda),-11.94
-2026-10-31,retinol,76,NERF (Em queda),-10.55
-2026-10-31,vitamina c rosto,0,STABLE (Estável),2.0
-2026-11-01,acido hialuronico,25,STABLE (Estável),-0.97
-2026-11-01,niacinamida,44,STABLE (Estável),-4.02
-2026-11-01,protetor solar com cor,36,NERF (Em queda),-11.94
-2026-11-01,retinol,58,NERF (Em queda),-10.55
-2026-11-01,vitamina c rosto,8,STABLE (Estável),2.0
-2026-11-02,acido hialuronico,28,STABLE (Estável),-0.97
-2026-11-02,niacinamida,45,STABLE (Estável),-4.02
-2026-11-02,protetor solar com cor,33,NERF (Em queda),-11.94
-2026-11-02,retinol,81,NERF (Em queda),-10.55
-2026-11-02,vitamina c rosto,7,STABLE (Estável),2.0
-2026-11-03,acido hialuronico,30,STABLE (Estável),-0.97
-2026-11-03,niacinamida,43,STABLE (Estável),-4.02
-2026-11-03,protetor solar com cor,37,NERF (Em queda),-11.94
-2026-11-03,retinol,67,NERF (Em queda),-10.55
-2026-11-03,vitamina c rosto,0,STABLE (Estável),2.0
-2026-11-04,acido hialuronico,31,STABLE (Estável),-0.97
-2026-11-04,niacinamida,47,STABLE (Estável),-4.02
-2026-11-04,protetor solar com cor,37,NERF (Em queda),-11.94
-2026-11-04,retinol,66,NERF (Em queda),-10.55
-2026-11-04,vitamina c rosto,8,STABLE (Estável),2.0
-2026-11-05,acido hialuronico,34,STABLE (Estável),-0.97
-2026-11-05,niacinamida,50,STABLE (Estável),-4.02
-2026-11-05,protetor solar com cor,38,NERF (Em queda),-11.94
-2026-11-05,retinol,69,NERF (Em queda),-10.55
-2026-11-05,vitamina c rosto,11,STABLE (Estável),2.0
-2026-11-06,acido hialuronico,33,STABLE (Estável),-0.97
-2026-11-06,niacinamida,45,STABLE (Estável),-4.02
-2026-11-06,protetor solar com cor,42,NERF (Em queda),-11.94
-2026-11-06,retinol,75,NERF (Em queda),-10.55
-2026-11-06,vitamina c rosto,9,STABLE (Estável),2.0
-2026-11-07,acido hialuronico,33,STABLE (Estável),-0.97
-2026-11-07,niacinamida,44,STABLE (Estável),-4.02
-2026-11-07,protetor solar com cor,38,NERF (Em queda),-11.94
-2026-11-07,retinol,81,NERF (Em queda),-10.55
-2026-11-07,vitamina c rosto,0,STABLE (Estável),2.0
-2026-11-08,acido hialuronico,31,STABLE (Estável),-0.97
-2026-11-08,niacinamida,38,STABLE (Estável),-4.02
-2026-11-08,protetor solar com cor,42,NERF (Em queda),-11.94
-2026-11-08,retinol,92,NERF (Em queda),-10.55
-2026-11-08,vitamina c rosto,0,STABLE (Estável),2.0
-2026-11-09,acido hialuronico,28,STABLE (Estável),-0.97
-2026-11-09,niacinamida,42,STABLE (Estável),-4.02
-2026-11-09,protetor solar com cor,37,NERF (Em queda),-11.94
-2026-11-09,retinol,100,NERF (Em queda),-10.55
-2026-11-09,vitamina c rosto,11,STABLE (Estável),2.0
-2026-11-10,acido hialuronico,39,STABLE (Estável),-0.97
-2026-11-10,niacinamida,52,STABLE (Estável),-4.02
-2026-11-10,protetor solar com cor,41,NERF (Em queda),-11.94
-2026-11-10,retinol,82,NERF (Em queda),-10.55
-2026-11-10,vitamina c rosto,6,STABLE (Estável),2.0
-2026-11-11,acido hialuronico,39,STABLE (Estável),-0.97
-2026-11-11,niacinamida,49,STABLE (Estável),-4.02
-2026-11-11,protetor solar com cor,61,NERF (Em queda),-11.94
-2026-11-11,retinol,98,NERF (Em queda),-10.55
-2026-11-11,vitamina c rosto,10,STABLE (Estável),2.0
-2026-11-12,acido hialuronico,35,STABLE (Estável),-0.97
-2026-11-12,niacinamida,47,STABLE (Estável),-4.02
-2026-11-12,protetor solar com cor,50,NERF (Em queda),-11.94
-2026-11-12,retinol,84,NERF (Em queda),-10.55
-2026-11-12,vitamina c rosto,10,STABLE (Estável),2.0
-2026-11-13,acido hialuronico,38,STABLE (Estável),-0.97
-2026-11-13,niacinamida,50,STABLE (Estável),-4.02
-2026-11-13,protetor solar com cor,52,NERF (Em queda),-11.94
-2026-11-13,retinol,72,NERF (Em queda),-10.55
-2026-11-13,vitamina c rosto,8,STABLE (Estável),2.0
-2026-11-14,acido hialuronico,35,STABLE (Estável),-0.97
-2026-11-14,niacinamida,52,STABLE (Estável),-4.02
-2026-11-14,protetor solar com cor,48,NERF (Em queda),-11.94
-2026-11-14,retinol,78,NERF (Em queda),-10.55
-2026-11-14,vitamina c rosto,9,STABLE (Estável),2.0
-2026-11-15,acido hialuronico,33,STABLE (Estável),-0.97
-2026-11-15,niacinamida,38,STABLE (Estável),-4.02
-2026-11-15,protetor solar com cor,41,NERF (Em queda),-11.94
-2026-11-15,retinol,82,NERF (Em queda),-10.55
-2026-11-15,vitamina c rosto,0,STABLE (Estável),2.0
-2026-11-16,acido hialuronico,38,STABLE (Estável),-0.97
-2026-11-16,niacinamida,47,STABLE (Estável),-4.02
-2026-11-16,protetor solar com cor,37,NERF (Em queda),-11.94
-2026-11-16,retinol,87,NERF (Em queda),-10.55
-2026-11-16,vitamina c rosto,7,STABLE (Estável),2.0
-2026-11-17,acido hialuronico,35,STABLE (Estável),-0.97
-2026-11-17,niacinamida,36,STABLE (Estável),-4.02
-2026-11-17,protetor solar com cor,46,NERF (Em queda),-11.94
-2026-11-17,retinol,85,NERF (Em queda),-10.55
-2026-11-17,vitamina c rosto,6,STABLE (Estável),2.0
-2026-11-18,acido hialuronico,47,STABLE (Estável),-0.97
-2026-11-18,niacinamida,48,STABLE (Estável),-4.02
-2026-11-18,protetor solar com cor,45,NERF (Em queda),-11.94
-2026-11-18,retinol,75,NERF (Em queda),-10.55
-2026-11-18,vitamina c rosto,12,STABLE (Estável),2.0
-2026-11-19,acido hialuronico,39,STABLE (Estável),-0.97
-2026-11-19,niacinamida,45,STABLE (Estável),-4.02
-2026-11-19,protetor solar com cor,41,NERF (Em queda),-11.94
-2026-11-19,retinol,65,NERF (Em queda),-10.55
-2026-11-19,vitamina c rosto,6,STABLE (Estável),2.0
-2026-11-20,acido hialuronico,35,STABLE (Estável),-0.97
-2026-11-20,niacinamida,72,STABLE (Estável),-4.02
-2026-11-20,protetor solar com cor,39,NERF (Em queda),-11.94
-2026-11-20,retinol,71,NERF (Em queda),-10.55
-2026-11-20,vitamina c rosto,8,STABLE (Estável),2.0
-2026-11-21,acido hialuronico,31,STABLE (Estável),-0.97
-2026-11-21,niacinamida,66,STABLE (Estável),-4.02
-2026-11-21,protetor solar com cor,26,NERF (Em queda),-11.94
-2026-11-21,retinol,77,NERF (Em queda),-10.55
-2026-11-21,vitamina c rosto,10,STABLE (Estável),2.0
-2026-11-22,acido hialuronico,32,STABLE (Estável),-0.97
-2026-11-22,niacinamida,81,STABLE (Estável),-4.02
-2026-11-22,protetor solar com cor,39,NERF (Em queda),-11.94
-2026-11-22,retinol,83,NERF (Em queda),-10.55
-2026-11-22,vitamina c rosto,8,STABLE (Estável),2.0
-2026-11-23,acido hialuronico,34,STABLE (Estável),-0.97
-2026-11-23,niacinamida,66,STABLE (Estável),-4.02
-2026-11-23,protetor solar com cor,47,NERF (Em queda),-11.94
-2026-11-23,retinol,75,NERF (Em queda),-10.55
-2026-11-23,vitamina c rosto,6,STABLE (Estável),2.0
-2026-11-24,acido hialuronico,37,STABLE (Estável),-0.97
-2026-11-24,niacinamida,51,STABLE (Estável),-4.02
-2026-11-24,protetor solar com cor,44,NERF (Em queda),-11.94
-2026-11-24,retinol,73,NERF (Em queda),-10.55
-2026-11-24,vitamina c rosto,8,STABLE (Estável),2.0
-2026-11-25,acido hialuronico,47,STABLE (Estável),-0.97
-2026-11-25,niacinamida,56,STABLE (Estável),-4.02
-2026-11-25,protetor solar com cor,53,NERF (Em queda),-11.94
-2026-11-25,retinol,81,NERF (Em queda),-10.55
-2026-11-25,vitamina c rosto,14,STABLE (Estável),2.0
-2026-11-26,acido hialuronico,38,STABLE (Estável),-0.97
-2026-11-26,niacinamida,56,STABLE (Estável),-4.02
-2026-11-26,protetor solar com cor,54,NERF (Em queda),-11.94
-2026-11-26,retinol,83,NERF (Em queda),-10.55
-2026-11-26,vitamina c rosto,14,STABLE (Estável),2.0
-2026-11-27,acido hialuronico,39,STABLE (Estável),-0.97
-2026-11-27,niacinamida,65,STABLE (Estável),-4.02
-2026-11-27,protetor solar com cor,68,NERF (Em queda),-11.94
-2026-11-27,retinol,99,NERF (Em queda),-10.55
-2026-11-27,vitamina c rosto,7,STABLE (Estável),2.0
-2026-11-28,acido hialuronico,35,STABLE (Estável),-0.97
-2026-11-28,niacinamida,56,STABLE (Estável),-4.02
-2026-11-28,protetor solar com cor,50,NERF (Em queda),-11.94
-2026-11-28,retinol,94,NERF (Em queda),-10.55
-2026-11-28,vitamina c rosto,0,STABLE (Estável),2.0
-2026-11-29,acido hialuronico,27,STABLE (Estável),-0.97
-2026-11-29,niacinamida,43,STABLE (Estável),-4.02
-2026-11-29,protetor solar com cor,45,NERF (Em queda),-11.94
-2026-11-29,retinol,75,NERF (Em queda),-10.55
-2026-11-29,vitamina c rosto,10,STABLE (Estável),2.0
-2026-11-30,acido hialuronico,41,STABLE (Estável),-0.97
-2026-11-30,niacinamida,56,STABLE (Estável),-4.02
-2026-11-30,protetor solar com cor,42,NERF (Em queda),-11.94
-2026-11-30,retinol,80,NERF (Em queda),-10.55
-2026-11-30,vitamina c rosto,12,STABLE (Estável),2.0
-2026-12-01,acido hialuronico,38,STABLE (Estável),-0.97
-2026-12-01,niacinamida,56,STABLE (Estável),-4.02
-2026-12-01,protetor solar com cor,35,NERF (Em queda),-11.94
-2026-12-01,retinol,76,NERF (Em queda),-10.55
-2026-12-01,vitamina c rosto,9,STABLE (Estável),2.0
-2026-12-02,acido hialuronico,41,STABLE (Estável),-0.97
-2026-12-02,niacinamida,49,STABLE (Estável),-4.02
-2026-12-02,protetor solar com cor,36,NERF (Em queda),-11.94
-2026-12-02,retinol,72,NERF (Em queda),-10.55
-2026-12-02,vitamina c rosto,0,STABLE (Estável),2.0
-2026-12-03,acido hialuronico,33,STABLE (Estável),-0.97
-2026-12-03,niacinamida,50,STABLE (Estável),-4.02
-2026-12-03,protetor solar com cor,36,NERF (Em queda),-11.94
-2026-12-03,retinol,68,NERF (Em queda),-10.55
-2026-12-03,vitamina c rosto,6,STABLE (Estável),2.0
-2026-12-04,acido hialuronico,39,STABLE (Estável),-0.97
-2026-12-04,niacinamida,48,STABLE (Estável),-4.02
-2026-12-04,protetor solar com cor,43,NERF (Em queda),-11.94
-2026-12-04,retinol,81,NERF (Em queda),-10.55
-2026-12-04,vitamina c rosto,10,STABLE (Estável),2.0
-2026-12-05,acido hialuronico,42,STABLE (Estável),-0.97
-2026-12-05,niacinamida,54,STABLE (Estável),-4.02
-2026-12-05,protetor solar com cor,43,NERF (Em queda),-11.94
-2026-12-05,retinol,84,NERF (Em queda),-10.55
-2026-12-05,vitamina c rosto,0,STABLE (Estável),2.0
-2026-12-06,acido hialuronico,31,STABLE (Estável),-0.97
-2026-12-06,niacinamida,52,STABLE (Estável),-4.02
-2026-12-06,protetor solar com cor,26,NERF (Em queda),-11.94
-2026-12-06,retinol,83,NERF (Em queda),-10.55
-2026-12-06,vitamina c rosto,8,STABLE (Estável),2.0
-2026-12-07,acido hialuronico,37,STABLE (Estável),-0.97
-2026-12-07,niacinamida,45,STABLE (Estável),-4.02
-2026-12-07,protetor solar com cor,35,NERF (Em queda),-11.94
-2026-12-07,retinol,78,NERF (Em queda),-10.55
-2026-12-07,vitamina c rosto,8,STABLE (Estável),2.0
-2026-12-08,acido hialuronico,38,STABLE (Estável),-0.97
-2026-12-08,niacinamida,46,STABLE (Estável),-4.02
-2026-12-08,protetor solar com cor,31,NERF (Em queda),-11.94
-2026-12-08,retinol,74,NERF (Em queda),-10.55
-2026-12-08,vitamina c rosto,9,STABLE (Estável),2.0
-2026-12-09,acido hialuronico,36,STABLE (Estável),-0.97
-2026-12-09,niacinamida,45,STABLE (Estável),-4.02
-2026-12-09,protetor solar com cor,34,NERF (Em queda),-11.94
-2026-12-09,retinol,72,NERF (Em queda),-10.55
-2026-12-09,vitamina c rosto,7,STABLE (Estável),2.0
-2026-12-10,acido hialuronico,39,STABLE (Estável),-0.97
-2026-12-10,niacinamida,49,STABLE (Estável),-4.02
-2026-12-10,protetor solar com cor,35,NERF (Em queda),-11.94
-2026-12-10,retinol,72,NERF (Em queda),-10.55
-2026-12-10,vitamina c rosto,7,STABLE (Estável),2.0
-2026-12-11,acido hialuronico,37,STABLE (Estável),-0.97
-2026-12-11,niacinamida,59,STABLE (Estável),-4.02
-2026-12-11,protetor solar com cor,33,NERF (Em queda),-11.94
-2026-12-11,retinol,72,NERF (Em queda),-10.55
-2026-12-11,vitamina c rosto,7,STABLE (Estável),2.0
-2026-12-12,acido hialuronico,34,STABLE (Estável),-0.97
-2026-12-12,niacinamida,49,STABLE (Estável),-4.02
-2026-12-12,protetor solar com cor,34,NERF (Em queda),-11.94
-2026-12-12,retinol,71,NERF (Em queda),-10.55
-2026-12-12,vitamina c rosto,7,STABLE (Estável),2.0
-2026-12-13,acido hialuronico,32,STABLE (Estável),-0.97
-2026-12-13,niacinamida,49,STABLE (Estável),-4.02
-2026-12-13,protetor solar com cor,36,NERF (Em queda),-11.94
-2026-12-13,retinol,75,NERF (Em queda),-10.55
-2026-12-13,vitamina c rosto,8,STABLE (Estável),2.0
-2026-12-14,acido hialuronico,37,STABLE (Estável),-0.97
-2026-12-14,niacinamida,49,STABLE (Estável),-4.02
-2026-12-14,protetor solar com cor,35,NERF (Em queda),-11.94
-2026-12-14,retinol,72,NERF (Em queda),-10.55
-2026-12-14,vitamina c rosto,7,STABLE (Estável),2.0
-2026-12-15,acido hialuronico,39,STABLE (Estável),-0.97
-2026-12-15,niacinamida,48,STABLE (Estável),-4.02
-2026-12-15,protetor solar com cor,37,NERF (Em queda),-11.94
-2026-12-15,retinol,71,NERF (Em queda),-10.55
-2026-12-15,vitamina c rosto,8,STABLE (Estável),2.0
-2026-12-16,acido hialuronico,37,STABLE (Estável),-0.97
-2026-12-16,niacinamida,50,STABLE (Estável),-4.02
-2026-12-16,protetor solar com cor,36,NERF (Em queda),-11.94
-2026-12-16,retinol,71,NERF (Em queda),-10.55
-2026-12-16,vitamina c rosto,7,STABLE (Estável),2.0
-2026-12-17,acido hialuronico,41,STABLE (Estável),-0.97
-2026-12-17,niacinamida,51,STABLE (Estável),-4.02
-2026-12-17,protetor solar com cor,38,NERF (Em queda),-11.94
-2026-12-17,retinol,71,NERF (Em queda),-10.55
-2026-12-17,vitamina c rosto,7,STABLE (Estável),2.0
-2026-12-18,acido hialuronico,38,STABLE (Estável),-0.97
-2026-12-18,niacinamida,45,STABLE (Estável),-4.02
-2026-12-18,protetor solar com cor,36,NERF (Em queda),-11.94
-2026-12-18,retinol,69,NERF (Em queda),-10.55
-2026-12-18,vitamina c rosto,7,STABLE (Estável),2.0
-2026-12-19,acido hialuronico,37,STABLE (Estável),-0.97
-2026-12-19,niacinamida,46,STABLE (Estável),-4.02
-2026-12-19,protetor solar com cor,36,NERF (Em queda),-11.94
-2026-12-19,retinol,68,NERF (Em queda),-10.55
-2026-12-19,vitamina c rosto,8,STABLE (Estável),2.0
-2026-12-20,acido hialuronico,33,STABLE (Estável),-0.97
-2026-12-20,niacinamida,49,STABLE (Estável),-4.02
-2026-12-20,protetor solar com cor,37,NERF (Em queda),-11.94
-2026-12-20,retinol,77,NERF (Em queda),-10.55
-2026-12-20,vitamina c rosto,7,STABLE (Estável),2.0
-2026-12-21,acido hialuronico,35,STABLE (Estável),-0.97
-2026-12-21,niacinamida,48,STABLE (Estável),-4.02
-2026-12-21,protetor solar com cor,40,NERF (Em queda),-11.94
-2026-12-21,retinol,74,NERF (Em queda),-10.55
-2026-12-21,vitamina c rosto,8,STABLE (Estável),2.0
-2026-12-22,acido hialuronico,35,STABLE (Estável),-0.97
-2026-12-22,niacinamida,50,STABLE (Estável),-4.02
-2026-12-22,protetor solar com cor,39,NERF (Em queda),-11.94
-2026-12-22,retinol,72,NERF (Em queda),-10.55
-2026-12-22,vitamina c rosto,7,STABLE (Estável),2.0
-2026-12-23,acido hialuronico,36,STABLE (Estável),-0.97
-2026-12-23,niacinamida,50,STABLE (Estável),-4.02
-2026-12-23,protetor solar com cor,37,NERF (Em queda),-11.94
-2026-12-23,retinol,66,NERF (Em queda),-10.55
-2026-12-23,vitamina c rosto,7,STABLE (Estável),2.0
+2026-09-23,acido hialuronico,28,STABLE (Estável),1.6
+2026-09-23,cerave,24,STABLE (Estável),-9.27
+2026-09-23,eucerin,8,NERF (Em queda),-19.72
+2026-09-23,garnier,10,BUFF (Em alta),11.67
+2026-09-23,kerastase,28,NERF (Em queda),-25.08
+2026-09-23,la roche posay,9,NERF (Em queda),-15.6
+2026-09-23,loreal,46,STABLE (Estável),-2.99
+2026-09-23,natura,54,STABLE (Estável),4.76
+2026-09-23,niacinamida,44,STABLE (Estável),-2.84
+2026-09-23,nivea,15,STABLE (Estável),-4.15
+2026-09-23,o boticario,9,BUFF (Em alta),11.04
+2026-09-23,principia,16,STABLE (Estável),-4.62
+2026-09-23,protetor solar com cor,35,STABLE (Estável),-9.96
+2026-09-23,retinol,79,NERF (Em queda),-11.09
+2026-09-23,vitamina c rosto,12,NERF (Em queda),-12.93
+2026-09-24,acido hialuronico,35,STABLE (Estável),1.6
+2026-09-24,cerave,24,STABLE (Estável),-9.27
+2026-09-24,eucerin,8,NERF (Em queda),-19.72
+2026-09-24,garnier,8,BUFF (Em alta),11.67
+2026-09-24,kerastase,30,NERF (Em queda),-25.08
+2026-09-24,la roche posay,6,NERF (Em queda),-15.6
+2026-09-24,loreal,41,STABLE (Estável),-2.99
+2026-09-24,natura,53,STABLE (Estável),4.76
+2026-09-24,niacinamida,51,STABLE (Estável),-2.84
+2026-09-24,nivea,13,STABLE (Estável),-4.15
+2026-09-24,o boticario,7,BUFF (Em alta),11.04
+2026-09-24,principia,16,STABLE (Estável),-4.62
+2026-09-24,protetor solar com cor,32,STABLE (Estável),-9.96
+2026-09-24,retinol,73,NERF (Em queda),-11.09
+2026-09-24,vitamina c rosto,12,NERF (Em queda),-12.93
+2026-09-25,acido hialuronico,34,STABLE (Estável),1.6
+2026-09-25,cerave,25,STABLE (Estável),-9.27
+2026-09-25,eucerin,7,NERF (Em queda),-19.72
+2026-09-25,garnier,9,BUFF (Em alta),11.67
+2026-09-25,kerastase,33,NERF (Em queda),-25.08
+2026-09-25,la roche posay,8,NERF (Em queda),-15.6
+2026-09-25,loreal,46,STABLE (Estável),-2.99
+2026-09-25,natura,53,STABLE (Estável),4.76
+2026-09-25,niacinamida,47,STABLE (Estável),-2.84
+2026-09-25,nivea,13,STABLE (Estável),-4.15
+2026-09-25,o boticario,8,BUFF (Em alta),11.04
+2026-09-25,principia,16,STABLE (Estável),-4.62
+2026-09-25,protetor solar com cor,40,STABLE (Estável),-9.96
+2026-09-25,retinol,71,NERF (Em queda),-11.09
+2026-09-25,vitamina c rosto,8,NERF (Em queda),-12.93
+2026-09-26,acido hialuronico,32,STABLE (Estável),1.6
+2026-09-26,cerave,28,STABLE (Estável),-9.27
+2026-09-26,eucerin,7,NERF (Em queda),-19.72
+2026-09-26,garnier,8,BUFF (Em alta),11.67
+2026-09-26,kerastase,33,NERF (Em queda),-25.08
+2026-09-26,la roche posay,6,NERF (Em queda),-15.6
+2026-09-26,loreal,48,STABLE (Estável),-2.99
+2026-09-26,natura,51,STABLE (Estável),4.76
+2026-09-26,niacinamida,43,STABLE (Estável),-2.84
+2026-09-26,nivea,16,STABLE (Estável),-4.15
+2026-09-26,o boticario,7,BUFF (Em alta),11.04
+2026-09-26,principia,17,STABLE (Estável),-4.62
+2026-09-26,protetor solar com cor,35,STABLE (Estável),-9.96
+2026-09-26,retinol,76,NERF (Em queda),-11.09
+2026-09-26,vitamina c rosto,8,NERF (Em queda),-12.93
+2026-09-27,acido hialuronico,31,STABLE (Estável),1.6
+2026-09-27,cerave,22,STABLE (Estável),-9.27
+2026-09-27,eucerin,7,NERF (Em queda),-19.72
+2026-09-27,garnier,9,BUFF (Em alta),11.67
+2026-09-27,kerastase,34,NERF (Em queda),-25.08
+2026-09-27,la roche posay,9,NERF (Em queda),-15.6
+2026-09-27,loreal,46,STABLE (Estável),-2.99
+2026-09-27,natura,41,STABLE (Estável),4.76
+2026-09-27,niacinamida,57,STABLE (Estável),-2.84
+2026-09-27,nivea,15,STABLE (Estável),-4.15
+2026-09-27,o boticario,6,BUFF (Em alta),11.04
+2026-09-27,principia,16,STABLE (Estável),-4.62
+2026-09-27,protetor solar com cor,37,STABLE (Estável),-9.96
+2026-09-27,retinol,85,NERF (Em queda),-11.09
+2026-09-27,vitamina c rosto,9,NERF (Em queda),-12.93
+2026-09-28,acido hialuronico,28,STABLE (Estável),1.6
+2026-09-28,cerave,24,STABLE (Estável),-9.27
+2026-09-28,eucerin,8,NERF (Em queda),-19.72
+2026-09-28,garnier,10,BUFF (Em alta),11.67
+2026-09-28,kerastase,29,NERF (Em queda),-25.08
+2026-09-28,la roche posay,6,NERF (Em queda),-15.6
+2026-09-28,loreal,42,STABLE (Estável),-2.99
+2026-09-28,natura,48,STABLE (Estável),4.76
+2026-09-28,niacinamida,57,STABLE (Estável),-2.84
+2026-09-28,nivea,13,STABLE (Estável),-4.15
+2026-09-28,o boticario,8,BUFF (Em alta),11.04
+2026-09-28,principia,16,STABLE (Estável),-4.62
+2026-09-28,protetor solar com cor,38,STABLE (Estável),-9.96
+2026-09-28,retinol,71,NERF (Em queda),-11.09
+2026-09-28,vitamina c rosto,8,NERF (Em queda),-12.93
+2026-09-29,acido hialuronico,31,STABLE (Estável),1.6
+2026-09-29,cerave,23,STABLE (Estável),-9.27
+2026-09-29,eucerin,8,NERF (Em queda),-19.72
+2026-09-29,garnier,9,BUFF (Em alta),11.67
+2026-09-29,kerastase,25,NERF (Em queda),-25.08
+2026-09-29,la roche posay,6,NERF (Em queda),-15.6
+2026-09-29,loreal,44,STABLE (Estável),-2.99
+2026-09-29,natura,56,STABLE (Estável),4.76
+2026-09-29,niacinamida,46,STABLE (Estável),-2.84
+2026-09-29,nivea,14,STABLE (Estável),-4.15
+2026-09-29,o boticario,8,BUFF (Em alta),11.04
+2026-09-29,principia,16,STABLE (Estável),-4.62
+2026-09-29,protetor solar com cor,35,STABLE (Estável),-9.96
+2026-09-29,retinol,76,NERF (Em queda),-11.09
+2026-09-29,vitamina c rosto,8,NERF (Em queda),-12.93
+2026-09-30,acido hialuronico,34,STABLE (Estável),1.6
+2026-09-30,cerave,23,STABLE (Estável),-9.27
+2026-09-30,eucerin,8,NERF (Em queda),-19.72
+2026-09-30,garnier,9,BUFF (Em alta),11.67
+2026-09-30,kerastase,26,NERF (Em queda),-25.08
+2026-09-30,la roche posay,7,NERF (Em queda),-15.6
+2026-09-30,loreal,45,STABLE (Estável),-2.99
+2026-09-30,natura,61,STABLE (Estável),4.76
+2026-09-30,niacinamida,44,STABLE (Estável),-2.84
+2026-09-30,nivea,13,STABLE (Estável),-4.15
+2026-09-30,o boticario,14,BUFF (Em alta),11.04
+2026-09-30,principia,17,STABLE (Estável),-4.62
+2026-09-30,protetor solar com cor,40,STABLE (Estável),-9.96
+2026-09-30,retinol,70,NERF (Em queda),-11.09
+2026-09-30,vitamina c rosto,0,NERF (Em queda),-12.93
+2026-10-01,acido hialuronico,27,STABLE (Estável),1.6
+2026-10-01,cerave,25,STABLE (Estável),-9.27
+2026-10-01,eucerin,8,NERF (Em queda),-19.72
+2026-10-01,garnier,10,BUFF (Em alta),11.67
+2026-10-01,kerastase,28,NERF (Em queda),-25.08
+2026-10-01,la roche posay,7,NERF (Em queda),-15.6
+2026-10-01,loreal,42,STABLE (Estável),-2.99
+2026-10-01,natura,58,STABLE (Estável),4.76
+2026-10-01,niacinamida,46,STABLE (Estável),-2.84
+2026-10-01,nivea,12,STABLE (Estável),-4.15
+2026-10-01,o boticario,8,BUFF (Em alta),11.04
+2026-10-01,principia,16,STABLE (Estável),-4.62
+2026-10-01,protetor solar com cor,37,STABLE (Estável),-9.96
+2026-10-01,retinol,76,NERF (Em queda),-11.09
+2026-10-01,vitamina c rosto,12,NERF (Em queda),-12.93
+2026-10-02,acido hialuronico,34,STABLE (Estável),1.6
+2026-10-02,cerave,24,STABLE (Estável),-9.27
+2026-10-02,eucerin,7,NERF (Em queda),-19.72
+2026-10-02,garnier,10,BUFF (Em alta),11.67
+2026-10-02,kerastase,27,NERF (Em queda),-25.08
+2026-10-02,la roche posay,8,NERF (Em queda),-15.6
+2026-10-02,loreal,43,STABLE (Estável),-2.99
+2026-10-02,natura,55,STABLE (Estável),4.76
+2026-10-02,niacinamida,41,STABLE (Estável),-2.84
+2026-10-02,nivea,13,STABLE (Estável),-4.15
+2026-10-02,o boticario,9,BUFF (Em alta),11.04
+2026-10-02,principia,17,STABLE (Estável),-4.62
+2026-10-02,protetor solar com cor,33,STABLE (Estável),-9.96
+2026-10-02,retinol,75,NERF (Em queda),-11.09
+2026-10-02,vitamina c rosto,6,NERF (Em queda),-12.93
+2026-10-03,acido hialuronico,31,STABLE (Estável),1.6
+2026-10-03,cerave,19,STABLE (Estável),-9.27
+2026-10-03,eucerin,7,NERF (Em queda),-19.72
+2026-10-03,garnier,9,BUFF (Em alta),11.67
+2026-10-03,kerastase,35,NERF (Em queda),-25.08
+2026-10-03,la roche posay,6,NERF (Em queda),-15.6
+2026-10-03,loreal,44,STABLE (Estável),-2.99
+2026-10-03,natura,49,STABLE (Estável),4.76
+2026-10-03,niacinamida,40,STABLE (Estável),-2.84
+2026-10-03,nivea,13,STABLE (Estável),-4.15
+2026-10-03,o boticario,8,BUFF (Em alta),11.04
+2026-10-03,principia,14,STABLE (Estável),-4.62
+2026-10-03,protetor solar com cor,38,STABLE (Estável),-9.96
+2026-10-03,retinol,62,NERF (Em queda),-11.09
+2026-10-03,vitamina c rosto,0,NERF (Em queda),-12.93
+2026-10-04,acido hialuronico,18,STABLE (Estável),1.6
+2026-10-04,cerave,13,STABLE (Estável),-9.27
+2026-10-04,eucerin,4,NERF (Em queda),-19.72
+2026-10-04,garnier,3,BUFF (Em alta),11.67
+2026-10-04,kerastase,19,NERF (Em queda),-25.08
+2026-10-04,la roche posay,4,NERF (Em queda),-15.6
+2026-10-04,loreal,25,STABLE (Estável),-2.99
+2026-10-04,natura,27,STABLE (Estável),4.76
+2026-10-04,niacinamida,25,STABLE (Estável),-2.84
+2026-10-04,nivea,7,STABLE (Estável),-4.15
+2026-10-04,o boticario,4,BUFF (Em alta),11.04
+2026-10-04,principia,9,STABLE (Estável),-4.62
+2026-10-04,protetor solar com cor,19,STABLE (Estável),-9.96
+2026-10-04,retinol,48,NERF (Em queda),-11.09
+2026-10-04,vitamina c rosto,0,NERF (Em queda),-12.93
+2026-10-05,acido hialuronico,24,STABLE (Estável),1.6
+2026-10-05,cerave,18,STABLE (Estável),-9.27
+2026-10-05,eucerin,7,NERF (Em queda),-19.72
+2026-10-05,garnier,7,BUFF (Em alta),11.67
+2026-10-05,kerastase,16,NERF (Em queda),-25.08
+2026-10-05,la roche posay,5,NERF (Em queda),-15.6
+2026-10-05,loreal,32,STABLE (Estável),-2.99
+2026-10-05,natura,41,STABLE (Estável),4.76
+2026-10-05,niacinamida,35,STABLE (Estável),-2.84
+2026-10-05,nivea,10,STABLE (Estável),-4.15
+2026-10-05,o boticario,6,BUFF (Em alta),11.04
+2026-10-05,principia,11,STABLE (Estável),-4.62
+2026-10-05,protetor solar com cor,26,STABLE (Estável),-9.96
+2026-10-05,retinol,52,NERF (Em queda),-11.09
+2026-10-05,vitamina c rosto,7,NERF (Em queda),-12.93
+2026-10-06,acido hialuronico,34,STABLE (Estável),1.6
+2026-10-06,cerave,25,STABLE (Estável),-9.27
+2026-10-06,eucerin,7,NERF (Em queda),-19.72
+2026-10-06,garnier,10,BUFF (Em alta),11.67
+2026-10-06,kerastase,25,NERF (Em queda),-25.08
+2026-10-06,la roche posay,9,NERF (Em queda),-15.6
+2026-10-06,loreal,38,STABLE (Estável),-2.99
+2026-10-06,natura,56,STABLE (Estável),4.76
+2026-10-06,niacinamida,36,STABLE (Estável),-2.84
+2026-10-06,nivea,12,STABLE (Estável),-4.15
+2026-10-06,o boticario,8,BUFF (Em alta),11.04
+2026-10-06,principia,16,STABLE (Estável),-4.62
+2026-10-06,protetor solar com cor,36,STABLE (Estável),-9.96
+2026-10-06,retinol,63,NERF (Em queda),-11.09
+2026-10-06,vitamina c rosto,9,NERF (Em queda),-12.93
+2026-10-07,acido hialuronico,30,STABLE (Estável),1.6
+2026-10-07,cerave,26,STABLE (Estável),-9.27
+2026-10-07,eucerin,8,NERF (Em queda),-19.72
+2026-10-07,garnier,10,BUFF (Em alta),11.67
+2026-10-07,kerastase,23,NERF (Em queda),-25.08
+2026-10-07,la roche posay,9,NERF (Em queda),-15.6
+2026-10-07,loreal,42,STABLE (Estável),-2.99
+2026-10-07,natura,56,STABLE (Estável),4.76
+2026-10-07,niacinamida,42,STABLE (Estável),-2.84
+2026-10-07,nivea,13,STABLE (Estável),-4.15
+2026-10-07,o boticario,9,BUFF (Em alta),11.04
+2026-10-07,principia,17,STABLE (Estável),-4.62
+2026-10-07,protetor solar com cor,37,STABLE (Estável),-9.96
+2026-10-07,retinol,71,NERF (Em queda),-11.09
+2026-10-07,vitamina c rosto,10,NERF (Em queda),-12.93
+2026-10-08,acido hialuronico,28,STABLE (Estável),1.6
+2026-10-08,cerave,25,STABLE (Estável),-9.27
+2026-10-08,eucerin,8,NERF (Em queda),-19.72
+2026-10-08,garnier,8,BUFF (Em alta),11.67
+2026-10-08,kerastase,22,NERF (Em queda),-25.08
+2026-10-08,la roche posay,5,NERF (Em queda),-15.6
+2026-10-08,loreal,40,STABLE (Estável),-2.99
+2026-10-08,natura,56,STABLE (Estável),4.76
+2026-10-08,niacinamida,43,STABLE (Estável),-2.84
+2026-10-08,nivea,14,STABLE (Estável),-4.15
+2026-10-08,o boticario,8,BUFF (Em alta),11.04
+2026-10-08,principia,15,STABLE (Estável),-4.62
+2026-10-08,protetor solar com cor,36,STABLE (Estável),-9.96
+2026-10-08,retinol,73,NERF (Em queda),-11.09
+2026-10-08,vitamina c rosto,0,NERF (Em queda),-12.93
+2026-10-09,acido hialuronico,24,STABLE (Estável),1.6
+2026-10-09,cerave,26,STABLE (Estável),-9.27
+2026-10-09,eucerin,8,NERF (Em queda),-19.72
+2026-10-09,garnier,9,BUFF (Em alta),11.67
+2026-10-09,kerastase,24,NERF (Em queda),-25.08
+2026-10-09,la roche posay,6,NERF (Em queda),-15.6
+2026-10-09,loreal,43,STABLE (Estável),-2.99
+2026-10-09,natura,52,STABLE (Estável),4.76
+2026-10-09,niacinamida,41,STABLE (Estável),-2.84
+2026-10-09,nivea,13,STABLE (Estável),-4.15
+2026-10-09,o boticario,7,BUFF (Em alta),11.04
+2026-10-09,principia,16,STABLE (Estável),-4.62
+2026-10-09,protetor solar com cor,34,STABLE (Estável),-9.96
+2026-10-09,retinol,59,NERF (Em queda),-11.09
+2026-10-09,vitamina c rosto,8,NERF (Em queda),-12.93
+2026-10-10,acido hialuronico,24,STABLE (Estável),1.6
+2026-10-10,cerave,25,STABLE (Estável),-9.27
+2026-10-10,eucerin,8,NERF (Em queda),-19.72
+2026-10-10,garnier,10,BUFF (Em alta),11.67
+2026-10-10,kerastase,41,NERF (Em queda),-25.08
+2026-10-10,la roche posay,7,NERF (Em queda),-15.6
+2026-10-10,loreal,46,STABLE (Estável),-2.99
+2026-10-10,natura,59,STABLE (Estável),4.76
+2026-10-10,niacinamida,43,STABLE (Estável),-2.84
+2026-10-10,nivea,14,STABLE (Estável),-4.15
+2026-10-10,o boticario,7,BUFF (Em alta),11.04
+2026-10-10,principia,16,STABLE (Estável),-4.62
+2026-10-10,protetor solar com cor,39,STABLE (Estável),-9.96
+2026-10-10,retinol,64,NERF (Em queda),-11.09
+2026-10-10,vitamina c rosto,10,NERF (Em queda),-12.93
+2026-10-11,acido hialuronico,22,STABLE (Estável),1.6
+2026-10-11,cerave,21,STABLE (Estável),-9.27
+2026-10-11,eucerin,7,NERF (Em queda),-19.72
+2026-10-11,garnier,8,BUFF (Em alta),11.67
+2026-10-11,kerastase,31,NERF (Em queda),-25.08
+2026-10-11,la roche posay,5,NERF (Em queda),-15.6
+2026-10-11,loreal,39,STABLE (Estável),-2.99
+2026-10-11,natura,44,STABLE (Estável),4.76
+2026-10-11,niacinamida,39,STABLE (Estável),-2.84
+2026-10-11,nivea,14,STABLE (Estável),-4.15
+2026-10-11,o boticario,6,BUFF (Em alta),11.04
+2026-10-11,principia,16,STABLE (Estável),-4.62
+2026-10-11,protetor solar com cor,36,STABLE (Estável),-9.96
+2026-10-11,retinol,60,NERF (Em queda),-11.09
+2026-10-11,vitamina c rosto,7,NERF (Em queda),-12.93
+2026-10-12,acido hialuronico,24,STABLE (Estável),1.6
+2026-10-12,cerave,23,STABLE (Estável),-9.27
+2026-10-12,eucerin,8,NERF (Em queda),-19.72
+2026-10-12,garnier,10,BUFF (Em alta),11.67
+2026-10-12,kerastase,34,NERF (Em queda),-25.08
+2026-10-12,la roche posay,7,NERF (Em queda),-15.6
+2026-10-12,loreal,41,STABLE (Estável),-2.99
+2026-10-12,natura,49,STABLE (Estável),4.76
+2026-10-12,niacinamida,43,STABLE (Estável),-2.84
+2026-10-12,nivea,12,STABLE (Estável),-4.15
+2026-10-12,o boticario,5,BUFF (Em alta),11.04
+2026-10-12,principia,15,STABLE (Estável),-4.62
+2026-10-12,protetor solar com cor,36,STABLE (Estável),-9.96
+2026-10-12,retinol,73,NERF (Em queda),-11.09
+2026-10-12,vitamina c rosto,7,NERF (Em queda),-12.93
+2026-10-13,acido hialuronico,39,STABLE (Estável),1.6
+2026-10-13,cerave,23,STABLE (Estável),-9.27
+2026-10-13,eucerin,8,NERF (Em queda),-19.72
+2026-10-13,garnier,7,BUFF (Em alta),11.67
+2026-10-13,kerastase,30,NERF (Em queda),-25.08
+2026-10-13,la roche posay,8,NERF (Em queda),-15.6
+2026-10-13,loreal,39,STABLE (Estável),-2.99
+2026-10-13,natura,53,STABLE (Estável),4.76
+2026-10-13,niacinamida,40,STABLE (Estável),-2.84
+2026-10-13,nivea,13,STABLE (Estável),-4.15
+2026-10-13,o boticario,7,BUFF (Em alta),11.04
+2026-10-13,principia,16,STABLE (Estável),-4.62
+2026-10-13,protetor solar com cor,35,STABLE (Estável),-9.96
+2026-10-13,retinol,71,NERF (Em queda),-11.09
+2026-10-13,vitamina c rosto,7,NERF (Em queda),-12.93
+2026-10-14,acido hialuronico,36,STABLE (Estável),1.6
+2026-10-14,cerave,20,STABLE (Estável),-9.27
+2026-10-14,eucerin,8,NERF (Em queda),-19.72
+2026-10-14,garnier,8,BUFF (Em alta),11.67
+2026-10-14,kerastase,30,NERF (Em queda),-25.08
+2026-10-14,la roche posay,8,NERF (Em queda),-15.6
+2026-10-14,loreal,34,STABLE (Estável),-2.99
+2026-10-14,natura,56,STABLE (Estável),4.76
+2026-10-14,niacinamida,44,STABLE (Estável),-2.84
+2026-10-14,nivea,12,STABLE (Estável),-4.15
+2026-10-14,o boticario,9,BUFF (Em alta),11.04
+2026-10-14,principia,15,STABLE (Estável),-4.62
+2026-10-14,protetor solar com cor,29,STABLE (Estável),-9.96
+2026-10-14,retinol,75,NERF (Em queda),-11.09
+2026-10-14,vitamina c rosto,9,NERF (Em queda),-12.93
+2026-10-15,acido hialuronico,25,STABLE (Estável),1.6
+2026-10-15,cerave,26,STABLE (Estável),-9.27
+2026-10-15,eucerin,7,NERF (Em queda),-19.72
+2026-10-15,garnier,10,BUFF (Em alta),11.67
+2026-10-15,kerastase,27,NERF (Em queda),-25.08
+2026-10-15,la roche posay,6,NERF (Em queda),-15.6
+2026-10-15,loreal,40,STABLE (Estável),-2.99
+2026-10-15,natura,58,STABLE (Estável),4.76
+2026-10-15,niacinamida,43,STABLE (Estável),-2.84
+2026-10-15,nivea,13,STABLE (Estável),-4.15
+2026-10-15,o boticario,8,BUFF (Em alta),11.04
+2026-10-15,principia,15,STABLE (Estável),-4.62
+2026-10-15,protetor solar com cor,34,STABLE (Estável),-9.96
+2026-10-15,retinol,71,NERF (Em queda),-11.09
+2026-10-15,vitamina c rosto,7,NERF (Em queda),-12.93
+2026-10-16,acido hialuronico,30,STABLE (Estável),1.6
+2026-10-16,cerave,22,STABLE (Estável),-9.27
+2026-10-16,eucerin,8,NERF (Em queda),-19.72
+2026-10-16,garnier,9,BUFF (Em alta),11.67
+2026-10-16,kerastase,31,NERF (Em queda),-25.08
+2026-10-16,la roche posay,5,NERF (Em queda),-15.6
+2026-10-16,loreal,43,STABLE (Estável),-2.99
+2026-10-16,natura,59,STABLE (Estável),4.76
+2026-10-16,niacinamida,40,STABLE (Estável),-2.84
+2026-10-16,nivea,12,STABLE (Estável),-4.15
+2026-10-16,o boticario,7,BUFF (Em alta),11.04
+2026-10-16,principia,16,STABLE (Estável),-4.62
+2026-10-16,protetor solar com cor,31,STABLE (Estável),-9.96
+2026-10-16,retinol,64,NERF (Em queda),-11.09
+2026-10-16,vitamina c rosto,6,NERF (Em queda),-12.93
+2026-10-17,acido hialuronico,29,STABLE (Estável),1.6
+2026-10-17,cerave,19,STABLE (Estável),-9.27
+2026-10-17,eucerin,7,NERF (Em queda),-19.72
+2026-10-17,garnier,12,BUFF (Em alta),11.67
+2026-10-17,kerastase,35,NERF (Em queda),-25.08
+2026-10-17,la roche posay,5,NERF (Em queda),-15.6
+2026-10-17,loreal,43,STABLE (Estável),-2.99
+2026-10-17,natura,58,STABLE (Estável),4.76
+2026-10-17,niacinamida,40,STABLE (Estável),-2.84
+2026-10-17,nivea,13,STABLE (Estável),-4.15
+2026-10-17,o boticario,7,BUFF (Em alta),11.04
+2026-10-17,principia,16,STABLE (Estável),-4.62
+2026-10-17,protetor solar com cor,31,STABLE (Estável),-9.96
+2026-10-17,retinol,76,NERF (Em queda),-11.09
+2026-10-17,vitamina c rosto,11,NERF (Em queda),-12.93
+2026-10-18,acido hialuronico,23,STABLE (Estável),1.6
+2026-10-18,cerave,19,STABLE (Estável),-9.27
+2026-10-18,eucerin,7,NERF (Em queda),-19.72
+2026-10-18,garnier,10,BUFF (Em alta),11.67
+2026-10-18,kerastase,27,NERF (Em queda),-25.08
+2026-10-18,la roche posay,6,NERF (Em queda),-15.6
+2026-10-18,loreal,37,STABLE (Estável),-2.99
+2026-10-18,natura,43,STABLE (Estável),4.76
+2026-10-18,niacinamida,43,STABLE (Estável),-2.84
+2026-10-18,nivea,12,STABLE (Estável),-4.15
+2026-10-18,o boticario,5,BUFF (Em alta),11.04
+2026-10-18,principia,14,STABLE (Estável),-4.62
+2026-10-18,protetor solar com cor,34,STABLE (Estável),-9.96
+2026-10-18,retinol,64,NERF (Em queda),-11.09
+2026-10-18,vitamina c rosto,10,NERF (Em queda),-12.93
+2026-10-19,acido hialuronico,29,STABLE (Estável),1.6
+2026-10-19,cerave,25,STABLE (Estável),-9.27
+2026-10-19,eucerin,7,NERF (Em queda),-19.72
+2026-10-19,garnier,8,BUFF (Em alta),11.67
+2026-10-19,kerastase,25,NERF (Em queda),-25.08
+2026-10-19,la roche posay,7,NERF (Em queda),-15.6
+2026-10-19,loreal,38,STABLE (Estável),-2.99
+2026-10-19,natura,51,STABLE (Estável),4.76
+2026-10-19,niacinamida,34,STABLE (Estável),-2.84
+2026-10-19,nivea,14,STABLE (Estável),-4.15
+2026-10-19,o boticario,7,BUFF (Em alta),11.04
+2026-10-19,principia,15,STABLE (Estável),-4.62
+2026-10-19,protetor solar com cor,37,STABLE (Estável),-9.96
+2026-10-19,retinol,61,NERF (Em queda),-11.09
+2026-10-19,vitamina c rosto,6,NERF (Em queda),-12.93
+2026-10-20,acido hialuronico,32,STABLE (Estável),1.6
+2026-10-20,cerave,23,STABLE (Estável),-9.27
+2026-10-20,eucerin,7,NERF (Em queda),-19.72
+2026-10-20,garnier,9,BUFF (Em alta),11.67
+2026-10-20,kerastase,27,NERF (Em queda),-25.08
+2026-10-20,la roche posay,6,NERF (Em queda),-15.6
+2026-10-20,loreal,38,STABLE (Estável),-2.99
+2026-10-20,natura,53,STABLE (Estável),4.76
+2026-10-20,niacinamida,40,STABLE (Estável),-2.84
+2026-10-20,nivea,14,STABLE (Estável),-4.15
+2026-10-20,o boticario,7,BUFF (Em alta),11.04
+2026-10-20,principia,15,STABLE (Estável),-4.62
+2026-10-20,protetor solar com cor,29,STABLE (Estável),-9.96
+2026-10-20,retinol,76,NERF (Em queda),-11.09
+2026-10-20,vitamina c rosto,13,NERF (Em queda),-12.93
+2026-10-21,acido hialuronico,24,STABLE (Estável),1.6
+2026-10-21,cerave,22,STABLE (Estável),-9.27
+2026-10-21,eucerin,8,NERF (Em queda),-19.72
+2026-10-21,garnier,7,BUFF (Em alta),11.67
+2026-10-21,kerastase,26,NERF (Em queda),-25.08
+2026-10-21,la roche posay,7,NERF (Em queda),-15.6
+2026-10-21,loreal,36,STABLE (Estável),-2.99
+2026-10-21,natura,58,STABLE (Estável),4.76
+2026-10-21,niacinamida,38,STABLE (Estável),-2.84
+2026-10-21,nivea,15,STABLE (Estável),-4.15
+2026-10-21,o boticario,6,BUFF (Em alta),11.04
+2026-10-21,principia,14,STABLE (Estável),-4.62
+2026-10-21,protetor solar com cor,34,STABLE (Estável),-9.96
+2026-10-21,retinol,70,NERF (Em queda),-11.09
+2026-10-21,vitamina c rosto,11,NERF (Em queda),-12.93
+2026-10-22,acido hialuronico,36,STABLE (Estável),1.6
+2026-10-22,cerave,23,STABLE (Estável),-9.27
+2026-10-22,eucerin,8,NERF (Em queda),-19.72
+2026-10-22,garnier,9,BUFF (Em alta),11.67
+2026-10-22,kerastase,29,NERF (Em queda),-25.08
+2026-10-22,la roche posay,6,NERF (Em queda),-15.6
+2026-10-22,loreal,41,STABLE (Estável),-2.99
+2026-10-22,natura,63,STABLE (Estável),4.76
+2026-10-22,niacinamida,42,STABLE (Estável),-2.84
+2026-10-22,nivea,18,STABLE (Estável),-4.15
+2026-10-22,o boticario,6,BUFF (Em alta),11.04
+2026-10-22,principia,15,STABLE (Estável),-4.62
+2026-10-22,protetor solar com cor,30,STABLE (Estável),-9.96
+2026-10-22,retinol,65,NERF (Em queda),-11.09
+2026-10-22,vitamina c rosto,8,NERF (Em queda),-12.93
+2026-10-23,acido hialuronico,25,STABLE (Estável),1.6
+2026-10-23,cerave,22,STABLE (Estável),-9.27
+2026-10-23,eucerin,6,NERF (Em queda),-19.72
+2026-10-23,garnier,8,BUFF (Em alta),11.67
+2026-10-23,kerastase,26,NERF (Em queda),-25.08
+2026-10-23,la roche posay,7,NERF (Em queda),-15.6
+2026-10-23,loreal,35,STABLE (Estável),-2.99
+2026-10-23,natura,53,STABLE (Estável),4.76
+2026-10-23,niacinamida,40,STABLE (Estável),-2.84
+2026-10-23,nivea,12,STABLE (Estável),-4.15
+2026-10-23,o boticario,7,BUFF (Em alta),11.04
+2026-10-23,principia,14,STABLE (Estável),-4.62
+2026-10-23,protetor solar com cor,34,STABLE (Estável),-9.96
+2026-10-23,retinol,65,NERF (Em queda),-11.09
+2026-10-23,vitamina c rosto,5,NERF (Em queda),-12.93
+2026-10-24,acido hialuronico,23,STABLE (Estável),1.6
+2026-10-24,cerave,19,STABLE (Estável),-9.27
+2026-10-24,eucerin,6,NERF (Em queda),-19.72
+2026-10-24,garnier,11,BUFF (Em alta),11.67
+2026-10-24,kerastase,27,NERF (Em queda),-25.08
+2026-10-24,la roche posay,5,NERF (Em queda),-15.6
+2026-10-24,loreal,36,STABLE (Estável),-2.99
+2026-10-24,natura,46,STABLE (Estável),4.76
+2026-10-24,niacinamida,36,STABLE (Estável),-2.84
+2026-10-24,nivea,13,STABLE (Estável),-4.15
+2026-10-24,o boticario,5,BUFF (Em alta),11.04
+2026-10-24,principia,12,STABLE (Estável),-4.62
+2026-10-24,protetor solar com cor,24,STABLE (Estável),-9.96
+2026-10-24,retinol,58,NERF (Em queda),-11.09
+2026-10-24,vitamina c rosto,0,NERF (Em queda),-12.93
+2026-10-25,acido hialuronico,17,STABLE (Estável),1.6
+2026-10-25,cerave,13,STABLE (Estável),-9.27
+2026-10-25,eucerin,5,NERF (Em queda),-19.72
+2026-10-25,garnier,5,BUFF (Em alta),11.67
+2026-10-25,kerastase,20,NERF (Em queda),-25.08
+2026-10-25,la roche posay,5,NERF (Em queda),-15.6
+2026-10-25,loreal,21,STABLE (Estável),-2.99
+2026-10-25,natura,27,STABLE (Estável),4.76
+2026-10-25,niacinamida,20,STABLE (Estável),-2.84
+2026-10-25,nivea,8,STABLE (Estável),-4.15
+2026-10-25,o boticario,3,BUFF (Em alta),11.04
+2026-10-25,principia,8,STABLE (Estável),-4.62
+2026-10-25,protetor solar com cor,15,STABLE (Estável),-9.96
+2026-10-25,retinol,47,NERF (Em queda),-11.09
+2026-10-25,vitamina c rosto,0,NERF (Em queda),-12.93
+2026-10-26,acido hialuronico,20,STABLE (Estável),1.6
+2026-10-26,cerave,17,STABLE (Estável),-9.27
+2026-10-26,eucerin,5,NERF (Em queda),-19.72
+2026-10-26,garnier,6,BUFF (Em alta),11.67
+2026-10-26,kerastase,18,NERF (Em queda),-25.08
+2026-10-26,la roche posay,5,NERF (Em queda),-15.6
+2026-10-26,loreal,25,STABLE (Estável),-2.99
+2026-10-26,natura,40,STABLE (Estável),4.76
+2026-10-26,niacinamida,25,STABLE (Estável),-2.84
+2026-10-26,nivea,8,STABLE (Estável),-4.15
+2026-10-26,o boticario,6,BUFF (Em alta),11.04
+2026-10-26,principia,10,STABLE (Estável),-4.62
+2026-10-26,protetor solar com cor,19,STABLE (Estável),-9.96
+2026-10-26,retinol,48,NERF (Em queda),-11.09
+2026-10-26,vitamina c rosto,5,NERF (Em queda),-12.93
+2026-10-27,acido hialuronico,27,STABLE (Estável),1.6
+2026-10-27,cerave,19,STABLE (Estável),-9.27
+2026-10-27,eucerin,7,NERF (Em queda),-19.72
+2026-10-27,garnier,6,BUFF (Em alta),11.67
+2026-10-27,kerastase,23,NERF (Em queda),-25.08
+2026-10-27,la roche posay,4,NERF (Em queda),-15.6
+2026-10-27,loreal,32,STABLE (Estável),-2.99
+2026-10-27,natura,48,STABLE (Estável),4.76
+2026-10-27,niacinamida,41,STABLE (Estável),-2.84
+2026-10-27,nivea,11,STABLE (Estável),-4.15
+2026-10-27,o boticario,7,BUFF (Em alta),11.04
+2026-10-27,principia,12,STABLE (Estável),-4.62
+2026-10-27,protetor solar com cor,30,STABLE (Estável),-9.96
+2026-10-27,retinol,54,NERF (Em queda),-11.09
+2026-10-27,vitamina c rosto,7,NERF (Em queda),-12.93
+2026-10-28,acido hialuronico,28,STABLE (Estável),1.6
+2026-10-28,cerave,19,STABLE (Estável),-9.27
+2026-10-28,eucerin,6,NERF (Em queda),-19.72
+2026-10-28,garnier,6,BUFF (Em alta),11.67
+2026-10-28,kerastase,21,NERF (Em queda),-25.08
+2026-10-28,la roche posay,6,NERF (Em queda),-15.6
+2026-10-28,loreal,36,STABLE (Estável),-2.99
+2026-10-28,natura,50,STABLE (Estável),4.76
+2026-10-28,niacinamida,35,STABLE (Estável),-2.84
+2026-10-28,nivea,12,STABLE (Estável),-4.15
+2026-10-28,o boticario,7,BUFF (Em alta),11.04
+2026-10-28,principia,14,STABLE (Estável),-4.62
+2026-10-28,protetor solar com cor,31,STABLE (Estável),-9.96
+2026-10-28,retinol,63,NERF (Em queda),-11.09
+2026-10-28,vitamina c rosto,6,NERF (Em queda),-12.93
+2026-10-29,acido hialuronico,37,STABLE (Estável),1.6
+2026-10-29,cerave,21,STABLE (Estável),-9.27
+2026-10-29,eucerin,7,NERF (Em queda),-19.72
+2026-10-29,garnier,9,BUFF (Em alta),11.67
+2026-10-29,kerastase,23,NERF (Em queda),-25.08
+2026-10-29,la roche posay,7,NERF (Em queda),-15.6
+2026-10-29,loreal,38,STABLE (Estável),-2.99
+2026-10-29,natura,53,STABLE (Estável),4.76
+2026-10-29,niacinamida,39,STABLE (Estável),-2.84
+2026-10-29,nivea,11,STABLE (Estável),-4.15
+2026-10-29,o boticario,7,BUFF (Em alta),11.04
+2026-10-29,principia,13,STABLE (Estável),-4.62
+2026-10-29,protetor solar com cor,29,STABLE (Estável),-9.96
+2026-10-29,retinol,57,NERF (Em queda),-11.09
+2026-10-29,vitamina c rosto,6,NERF (Em queda),-12.93
+2026-10-30,acido hialuronico,27,STABLE (Estável),1.6
+2026-10-30,cerave,21,STABLE (Estável),-9.27
+2026-10-30,eucerin,6,NERF (Em queda),-19.72
+2026-10-30,garnier,9,BUFF (Em alta),11.67
+2026-10-30,kerastase,27,NERF (Em queda),-25.08
+2026-10-30,la roche posay,5,NERF (Em queda),-15.6
+2026-10-30,loreal,41,STABLE (Estável),-2.99
+2026-10-30,natura,53,STABLE (Estável),4.76
+2026-10-30,niacinamida,37,STABLE (Estável),-2.84
+2026-10-30,nivea,12,STABLE (Estável),-4.15
+2026-10-30,o boticario,7,BUFF (Em alta),11.04
+2026-10-30,principia,14,STABLE (Estável),-4.62
+2026-10-30,protetor solar com cor,30,STABLE (Estável),-9.96
+2026-10-30,retinol,72,NERF (Em queda),-11.09
+2026-10-30,vitamina c rosto,6,NERF (Em queda),-12.93
+2026-10-31,acido hialuronico,23,STABLE (Estável),1.6
+2026-10-31,cerave,24,STABLE (Estável),-9.27
+2026-10-31,eucerin,6,NERF (Em queda),-19.72
+2026-10-31,garnier,11,BUFF (Em alta),11.67
+2026-10-31,kerastase,31,NERF (Em queda),-25.08
+2026-10-31,la roche posay,4,NERF (Em queda),-15.6
+2026-10-31,loreal,46,STABLE (Estável),-2.99
+2026-10-31,natura,48,STABLE (Estável),4.76
+2026-10-31,niacinamida,37,STABLE (Estável),-2.84
+2026-10-31,nivea,12,STABLE (Estável),-4.15
+2026-10-31,o boticario,7,BUFF (Em alta),11.04
+2026-10-31,principia,15,STABLE (Estável),-4.62
+2026-10-31,protetor solar com cor,35,STABLE (Estável),-9.96
+2026-10-31,retinol,71,NERF (Em queda),-11.09
+2026-10-31,vitamina c rosto,0,NERF (Em queda),-12.93
+2026-11-01,acido hialuronico,25,STABLE (Estável),1.6
+2026-11-01,cerave,22,STABLE (Estável),-9.27
+2026-11-01,eucerin,7,NERF (Em queda),-19.72
+2026-11-01,garnier,9,BUFF (Em alta),11.67
+2026-11-01,kerastase,38,NERF (Em queda),-25.08
+2026-11-01,la roche posay,7,NERF (Em queda),-15.6
+2026-11-01,loreal,35,STABLE (Estável),-2.99
+2026-11-01,natura,49,STABLE (Estável),4.76
+2026-11-01,niacinamida,44,STABLE (Estável),-2.84
+2026-11-01,nivea,14,STABLE (Estável),-4.15
+2026-11-01,o boticario,5,BUFF (Em alta),11.04
+2026-11-01,principia,15,STABLE (Estável),-4.62
+2026-11-01,protetor solar com cor,35,STABLE (Estável),-9.96
+2026-11-01,retinol,60,NERF (Em queda),-11.09
+2026-11-01,vitamina c rosto,7,NERF (Em queda),-12.93
+2026-11-02,acido hialuronico,27,STABLE (Estável),1.6
+2026-11-02,cerave,25,STABLE (Estável),-9.27
+2026-11-02,eucerin,8,NERF (Em queda),-19.72
+2026-11-02,garnier,9,BUFF (Em alta),11.67
+2026-11-02,kerastase,39,NERF (Em queda),-25.08
+2026-11-02,la roche posay,8,NERF (Em queda),-15.6
+2026-11-02,loreal,43,STABLE (Estável),-2.99
+2026-11-02,natura,51,STABLE (Estável),4.76
+2026-11-02,niacinamida,46,STABLE (Estável),-2.84
+2026-11-02,nivea,12,STABLE (Estável),-4.15
+2026-11-02,o boticario,6,BUFF (Em alta),11.04
+2026-11-02,principia,15,STABLE (Estável),-4.62
+2026-11-02,protetor solar com cor,34,STABLE (Estável),-9.96
+2026-11-02,retinol,76,NERF (Em queda),-11.09
+2026-11-02,vitamina c rosto,0,NERF (Em queda),-12.93
+2026-11-03,acido hialuronico,29,STABLE (Estável),1.6
+2026-11-03,cerave,25,STABLE (Estável),-9.27
+2026-11-03,eucerin,8,NERF (Em queda),-19.72
+2026-11-03,garnier,11,BUFF (Em alta),11.67
+2026-11-03,kerastase,36,NERF (Em queda),-25.08
+2026-11-03,la roche posay,6,NERF (Em queda),-15.6
+2026-11-03,loreal,42,STABLE (Estável),-2.99
+2026-11-03,natura,57,STABLE (Estável),4.76
+2026-11-03,niacinamida,42,STABLE (Estável),-2.84
+2026-11-03,nivea,14,STABLE (Estável),-4.15
+2026-11-03,o boticario,9,BUFF (Em alta),11.04
+2026-11-03,principia,15,STABLE (Estável),-4.62
+2026-11-03,protetor solar com cor,36,STABLE (Estável),-9.96
+2026-11-03,retinol,68,NERF (Em queda),-11.09
+2026-11-03,vitamina c rosto,0,NERF (Em queda),-12.93
+2026-11-04,acido hialuronico,31,STABLE (Estável),1.6
+2026-11-04,cerave,26,STABLE (Estável),-9.27
+2026-11-04,eucerin,7,NERF (Em queda),-19.72
+2026-11-04,garnier,9,BUFF (Em alta),11.67
+2026-11-04,kerastase,34,NERF (Em queda),-25.08
+2026-11-04,la roche posay,7,NERF (Em queda),-15.6
+2026-11-04,loreal,45,STABLE (Estável),-2.99
+2026-11-04,natura,58,STABLE (Estável),4.76
+2026-11-04,niacinamida,47,STABLE (Estável),-2.84
+2026-11-04,nivea,13,STABLE (Estável),-4.15
+2026-11-04,o boticario,10,BUFF (Em alta),11.04
+2026-11-04,principia,16,STABLE (Estável),-4.62
+2026-11-04,protetor solar com cor,37,STABLE (Estável),-9.96
+2026-11-04,retinol,63,NERF (Em queda),-11.09
+2026-11-04,vitamina c rosto,7,NERF (Em queda),-12.93
+2026-11-05,acido hialuronico,30,STABLE (Estável),1.6
+2026-11-05,cerave,28,STABLE (Estável),-9.27
+2026-11-05,eucerin,8,NERF (Em queda),-19.72
+2026-11-05,garnier,10,BUFF (Em alta),11.67
+2026-11-05,kerastase,43,NERF (Em queda),-25.08
+2026-11-05,la roche posay,7,NERF (Em queda),-15.6
+2026-11-05,loreal,45,STABLE (Estável),-2.99
+2026-11-05,natura,61,STABLE (Estável),4.76
+2026-11-05,niacinamida,49,STABLE (Estável),-2.84
+2026-11-05,nivea,13,STABLE (Estável),-4.15
+2026-11-05,o boticario,9,BUFF (Em alta),11.04
+2026-11-05,principia,16,STABLE (Estável),-4.62
+2026-11-05,protetor solar com cor,36,STABLE (Estável),-9.96
+2026-11-05,retinol,69,NERF (Em queda),-11.09
+2026-11-05,vitamina c rosto,11,NERF (Em queda),-12.93
+2026-11-06,acido hialuronico,33,STABLE (Estável),1.6
+2026-11-06,cerave,28,STABLE (Estável),-9.27
+2026-11-06,eucerin,9,NERF (Em queda),-19.72
+2026-11-06,garnier,9,BUFF (Em alta),11.67
+2026-11-06,kerastase,49,NERF (Em queda),-25.08
+2026-11-06,la roche posay,6,NERF (Em queda),-15.6
+2026-11-06,loreal,50,STABLE (Estável),-2.99
+2026-11-06,natura,67,STABLE (Estável),4.76
+2026-11-06,niacinamida,43,STABLE (Estável),-2.84
+2026-11-06,nivea,16,STABLE (Estável),-4.15
+2026-11-06,o boticario,10,BUFF (Em alta),11.04
+2026-11-06,principia,17,STABLE (Estável),-4.62
+2026-11-06,protetor solar com cor,37,STABLE (Estável),-9.96
+2026-11-06,retinol,72,NERF (Em queda),-11.09
+2026-11-06,vitamina c rosto,10,NERF (Em queda),-12.93
+2026-11-07,acido hialuronico,30,STABLE (Estável),1.6
+2026-11-07,cerave,27,STABLE (Estável),-9.27
+2026-11-07,eucerin,9,NERF (Em queda),-19.72
+2026-11-07,garnier,9,BUFF (Em alta),11.67
+2026-11-07,kerastase,60,NERF (Em queda),-25.08
+2026-11-07,la roche posay,6,NERF (Em queda),-15.6
+2026-11-07,loreal,53,STABLE (Estável),-2.99
+2026-11-07,natura,68,STABLE (Estável),4.76
+2026-11-07,niacinamida,44,STABLE (Estável),-2.84
+2026-11-07,nivea,15,STABLE (Estável),-4.15
+2026-11-07,o boticario,9,BUFF (Em alta),11.04
+2026-11-07,principia,18,STABLE (Estável),-4.62
+2026-11-07,protetor solar com cor,36,STABLE (Estável),-9.96
+2026-11-07,retinol,81,NERF (Em queda),-11.09
+2026-11-07,vitamina c rosto,8,NERF (Em queda),-12.93
+2026-11-08,acido hialuronico,29,STABLE (Estável),1.6
+2026-11-08,cerave,28,STABLE (Estável),-9.27
+2026-11-08,eucerin,9,NERF (Em queda),-19.72
+2026-11-08,garnier,8,BUFF (Em alta),11.67
+2026-11-08,kerastase,55,NERF (Em queda),-25.08
+2026-11-08,la roche posay,7,NERF (Em queda),-15.6
+2026-11-08,loreal,50,STABLE (Estável),-2.99
+2026-11-08,natura,60,STABLE (Estável),4.76
+2026-11-08,niacinamida,37,STABLE (Estável),-2.84
+2026-11-08,nivea,15,STABLE (Estável),-4.15
+2026-11-08,o boticario,7,BUFF (Em alta),11.04
+2026-11-08,principia,16,STABLE (Estável),-4.62
+2026-11-08,protetor solar com cor,40,STABLE (Estável),-9.96
+2026-11-08,retinol,90,NERF (Em queda),-11.09
+2026-11-08,vitamina c rosto,8,NERF (Em queda),-12.93
+2026-11-09,acido hialuronico,26,STABLE (Estável),1.6
+2026-11-09,cerave,27,STABLE (Estável),-9.27
+2026-11-09,eucerin,10,NERF (Em queda),-19.72
+2026-11-09,garnier,8,BUFF (Em alta),11.67
+2026-11-09,kerastase,46,NERF (Em queda),-25.08
+2026-11-09,la roche posay,7,NERF (Em queda),-15.6
+2026-11-09,loreal,48,STABLE (Estável),-2.99
+2026-11-09,natura,60,STABLE (Estável),4.76
+2026-11-09,niacinamida,43,STABLE (Estável),-2.84
+2026-11-09,nivea,14,STABLE (Estável),-4.15
+2026-11-09,o boticario,10,BUFF (Em alta),11.04
+2026-11-09,principia,17,STABLE (Estável),-4.62
+2026-11-09,protetor solar com cor,35,STABLE (Estável),-9.96
+2026-11-09,retinol,96,NERF (Em queda),-11.09
+2026-11-09,vitamina c rosto,11,NERF (Em queda),-12.93
+2026-11-10,acido hialuronico,39,STABLE (Estável),1.6
+2026-11-10,cerave,28,STABLE (Estável),-9.27
+2026-11-10,eucerin,10,NERF (Em queda),-19.72
+2026-11-10,garnier,8,BUFF (Em alta),11.67
+2026-11-10,kerastase,44,NERF (Em queda),-25.08
+2026-11-10,la roche posay,8,NERF (Em queda),-15.6
+2026-11-10,loreal,53,STABLE (Estável),-2.99
+2026-11-10,natura,67,STABLE (Estável),4.76
+2026-11-10,niacinamida,51,STABLE (Estável),-2.84
+2026-11-10,nivea,16,STABLE (Estável),-4.15
+2026-11-10,o boticario,9,BUFF (Em alta),11.04
+2026-11-10,principia,19,STABLE (Estável),-4.62
+2026-11-10,protetor solar com cor,36,STABLE (Estável),-9.96
+2026-11-10,retinol,83,NERF (Em queda),-11.09
+2026-11-10,vitamina c rosto,7,NERF (Em queda),-12.93
+2026-11-11,acido hialuronico,39,STABLE (Estável),1.6
+2026-11-11,cerave,38,STABLE (Estável),-9.27
+2026-11-11,eucerin,16,NERF (Em queda),-19.72
+2026-11-11,garnier,12,BUFF (Em alta),11.67
+2026-11-11,kerastase,60,NERF (Em queda),-25.08
+2026-11-11,la roche posay,10,NERF (Em queda),-15.6
+2026-11-11,loreal,65,STABLE (Estável),-2.99
+2026-11-11,natura,74,STABLE (Estável),4.76
+2026-11-11,niacinamida,47,STABLE (Estável),-2.84
+2026-11-11,nivea,18,STABLE (Estável),-4.15
+2026-11-11,o boticario,12,BUFF (Em alta),11.04
+2026-11-11,principia,20,STABLE (Estável),-4.62
+2026-11-11,protetor solar com cor,55,STABLE (Estável),-9.96
+2026-11-11,retinol,93,NERF (Em queda),-11.09
+2026-11-11,vitamina c rosto,15,NERF (Em queda),-12.93
+2026-11-12,acido hialuronico,35,STABLE (Estável),1.6
+2026-11-12,cerave,28,STABLE (Estável),-9.27
+2026-11-12,eucerin,11,NERF (Em queda),-19.72
+2026-11-12,garnier,10,BUFF (Em alta),11.67
+2026-11-12,kerastase,51,NERF (Em queda),-25.08
+2026-11-12,la roche posay,10,NERF (Em queda),-15.6
+2026-11-12,loreal,59,STABLE (Estável),-2.99
+2026-11-12,natura,69,STABLE (Estável),4.76
+2026-11-12,niacinamida,52,STABLE (Estável),-2.84
+2026-11-12,nivea,15,STABLE (Estável),-4.15
+2026-11-12,o boticario,11,BUFF (Em alta),11.04
+2026-11-12,principia,19,STABLE (Estável),-4.62
+2026-11-12,protetor solar com cor,47,STABLE (Estável),-9.96
+2026-11-12,retinol,83,NERF (Em queda),-11.09
+2026-11-12,vitamina c rosto,9,NERF (Em queda),-12.93
+2026-11-13,acido hialuronico,37,STABLE (Estável),1.6
+2026-11-13,cerave,27,STABLE (Estável),-9.27
+2026-11-13,eucerin,11,NERF (Em queda),-19.72
+2026-11-13,garnier,9,BUFF (Em alta),11.67
+2026-11-13,kerastase,48,NERF (Em queda),-25.08
+2026-11-13,la roche posay,8,NERF (Em queda),-15.6
+2026-11-13,loreal,52,STABLE (Estável),-2.99
+2026-11-13,natura,66,STABLE (Estável),4.76
+2026-11-13,niacinamida,51,STABLE (Estável),-2.84
+2026-11-13,nivea,16,STABLE (Estável),-4.15
+2026-11-13,o boticario,11,BUFF (Em alta),11.04
+2026-11-13,principia,18,STABLE (Estável),-4.62
+2026-11-13,protetor solar com cor,52,STABLE (Estável),-9.96
+2026-11-13,retinol,71,NERF (Em queda),-11.09
+2026-11-13,vitamina c rosto,7,NERF (Em queda),-12.93
+2026-11-14,acido hialuronico,34,STABLE (Estável),1.6
+2026-11-14,cerave,29,STABLE (Estável),-9.27
+2026-11-14,eucerin,9,NERF (Em queda),-19.72
+2026-11-14,garnier,9,BUFF (Em alta),11.67
+2026-11-14,kerastase,52,NERF (Em queda),-25.08
+2026-11-14,la roche posay,6,NERF (Em queda),-15.6
+2026-11-14,loreal,60,STABLE (Estável),-2.99
+2026-11-14,natura,62,STABLE (Estável),4.76
+2026-11-14,niacinamida,48,STABLE (Estável),-2.84
+2026-11-14,nivea,14,STABLE (Estável),-4.15
+2026-11-14,o boticario,9,BUFF (Em alta),11.04
+2026-11-14,principia,18,STABLE (Estável),-4.62
+2026-11-14,protetor solar com cor,47,STABLE (Estável),-9.96
+2026-11-14,retinol,75,NERF (Em queda),-11.09
+2026-11-14,vitamina c rosto,7,NERF (Em queda),-12.93
+2026-11-15,acido hialuronico,29,STABLE (Estável),1.6
+2026-11-15,cerave,28,STABLE (Estável),-9.27
+2026-11-15,eucerin,9,NERF (Em queda),-19.72
+2026-11-15,garnier,9,BUFF (Em alta),11.67
+2026-11-15,kerastase,49,NERF (Em queda),-25.08
+2026-11-15,la roche posay,9,NERF (Em queda),-15.6
+2026-11-15,loreal,55,STABLE (Estável),-2.99
+2026-11-15,natura,57,STABLE (Estável),4.76
+2026-11-15,niacinamida,38,STABLE (Estável),-2.84
+2026-11-15,nivea,15,STABLE (Estável),-4.15
+2026-11-15,o boticario,7,BUFF (Em alta),11.04
+2026-11-15,principia,16,STABLE (Estável),-4.62
+2026-11-15,protetor solar com cor,40,STABLE (Estável),-9.96
+2026-11-15,retinol,77,NERF (Em queda),-11.09
+2026-11-15,vitamina c rosto,0,NERF (Em queda),-12.93
+2026-11-16,acido hialuronico,35,STABLE (Estável),1.6
+2026-11-16,cerave,25,STABLE (Estável),-9.27
+2026-11-16,eucerin,8,NERF (Em queda),-19.72
+2026-11-16,garnier,10,BUFF (Em alta),11.67
+2026-11-16,kerastase,41,NERF (Em queda),-25.08
+2026-11-16,la roche posay,9,NERF (Em queda),-15.6
+2026-11-16,loreal,45,STABLE (Estável),-2.99
+2026-11-16,natura,62,STABLE (Estável),4.76
+2026-11-16,niacinamida,44,STABLE (Estável),-2.84
+2026-11-16,nivea,14,STABLE (Estável),-4.15
+2026-11-16,o boticario,9,BUFF (Em alta),11.04
+2026-11-16,principia,18,STABLE (Estável),-4.62
+2026-11-16,protetor solar com cor,38,STABLE (Estável),-9.96
+2026-11-16,retinol,90,NERF (Em queda),-11.09
+2026-11-16,vitamina c rosto,7,NERF (Em queda),-12.93
+2026-11-17,acido hialuronico,35,STABLE (Estável),1.6
+2026-11-17,cerave,29,STABLE (Estável),-9.27
+2026-11-17,eucerin,10,NERF (Em queda),-19.72
+2026-11-17,garnier,8,BUFF (Em alta),11.67
+2026-11-17,kerastase,40,NERF (Em queda),-25.08
+2026-11-17,la roche posay,8,NERF (Em queda),-15.6
+2026-11-17,loreal,51,STABLE (Estável),-2.99
+2026-11-17,natura,64,STABLE (Estável),4.76
+2026-11-17,niacinamida,34,STABLE (Estável),-2.84
+2026-11-17,nivea,14,STABLE (Estável),-4.15
+2026-11-17,o boticario,9,BUFF (Em alta),11.04
+2026-11-17,principia,16,STABLE (Estável),-4.62
+2026-11-17,protetor solar com cor,47,STABLE (Estável),-9.96
+2026-11-17,retinol,81,NERF (Em queda),-11.09
+2026-11-17,vitamina c rosto,7,NERF (Em queda),-12.93
+2026-11-18,acido hialuronico,47,STABLE (Estável),1.6
+2026-11-18,cerave,28,STABLE (Estável),-9.27
+2026-11-18,eucerin,9,NERF (Em queda),-19.72
+2026-11-18,garnier,8,BUFF (Em alta),11.67
+2026-11-18,kerastase,36,NERF (Em queda),-25.08
+2026-11-18,la roche posay,8,NERF (Em queda),-15.6
+2026-11-18,loreal,51,STABLE (Estável),-2.99
+2026-11-18,natura,65,STABLE (Estável),4.76
+2026-11-18,niacinamida,48,STABLE (Estável),-2.84
+2026-11-18,nivea,14,STABLE (Estável),-4.15
+2026-11-18,o boticario,10,BUFF (Em alta),11.04
+2026-11-18,principia,16,STABLE (Estável),-4.62
+2026-11-18,protetor solar com cor,45,STABLE (Estável),-9.96
+2026-11-18,retinol,77,NERF (Em queda),-11.09
+2026-11-18,vitamina c rosto,15,NERF (Em queda),-12.93
+2026-11-19,acido hialuronico,35,STABLE (Estável),1.6
+2026-11-19,cerave,26,STABLE (Estável),-9.27
+2026-11-19,eucerin,10,NERF (Em queda),-19.72
+2026-11-19,garnier,8,BUFF (Em alta),11.67
+2026-11-19,kerastase,39,NERF (Em queda),-25.08
+2026-11-19,la roche posay,7,NERF (Em queda),-15.6
+2026-11-19,loreal,53,STABLE (Estável),-2.99
+2026-11-19,natura,63,STABLE (Estável),4.76
+2026-11-19,niacinamida,45,STABLE (Estável),-2.84
+2026-11-19,nivea,14,STABLE (Estável),-4.15
+2026-11-19,o boticario,9,BUFF (Em alta),11.04
+2026-11-19,principia,16,STABLE (Estável),-4.62
+2026-11-19,protetor solar com cor,40,STABLE (Estável),-9.96
+2026-11-19,retinol,65,NERF (Em queda),-11.09
+2026-11-19,vitamina c rosto,5,NERF (Em queda),-12.93
+2026-11-20,acido hialuronico,35,STABLE (Estável),1.6
+2026-11-20,cerave,24,STABLE (Estável),-9.27
+2026-11-20,eucerin,9,NERF (Em queda),-19.72
+2026-11-20,garnier,10,BUFF (Em alta),11.67
+2026-11-20,kerastase,53,NERF (Em queda),-25.08
+2026-11-20,la roche posay,9,NERF (Em queda),-15.6
+2026-11-20,loreal,53,STABLE (Estável),-2.99
+2026-11-20,natura,64,STABLE (Estável),4.76
+2026-11-20,niacinamida,71,STABLE (Estável),-2.84
+2026-11-20,nivea,16,STABLE (Estável),-4.15
+2026-11-20,o boticario,8,BUFF (Em alta),11.04
+2026-11-20,principia,15,STABLE (Estável),-4.62
+2026-11-20,protetor solar com cor,42,STABLE (Estável),-9.96
+2026-11-20,retinol,72,NERF (Em queda),-11.09
+2026-11-20,vitamina c rosto,0,NERF (Em queda),-12.93
+2026-11-21,acido hialuronico,32,STABLE (Estável),1.6
+2026-11-21,cerave,22,STABLE (Estável),-9.27
+2026-11-21,eucerin,9,NERF (Em queda),-19.72
+2026-11-21,garnier,10,BUFF (Em alta),11.67
+2026-11-21,kerastase,52,NERF (Em queda),-25.08
+2026-11-21,la roche posay,6,NERF (Em queda),-15.6
+2026-11-21,loreal,59,STABLE (Estável),-2.99
+2026-11-21,natura,62,STABLE (Estável),4.76
+2026-11-21,niacinamida,60,STABLE (Estável),-2.84
+2026-11-21,nivea,14,STABLE (Estável),-4.15
+2026-11-21,o boticario,9,BUFF (Em alta),11.04
+2026-11-21,principia,16,STABLE (Estável),-4.62
+2026-11-21,protetor solar com cor,27,STABLE (Estável),-9.96
+2026-11-21,retinol,76,NERF (Em queda),-11.09
+2026-11-21,vitamina c rosto,9,NERF (Em queda),-12.93
+2026-11-22,acido hialuronico,28,STABLE (Estável),1.6
+2026-11-22,cerave,23,STABLE (Estável),-9.27
+2026-11-22,eucerin,9,NERF (Em queda),-19.72
+2026-11-22,garnier,9,BUFF (Em alta),11.67
+2026-11-22,kerastase,49,NERF (Em queda),-25.08
+2026-11-22,la roche posay,6,NERF (Em queda),-15.6
+2026-11-22,loreal,55,STABLE (Estável),-2.99
+2026-11-22,natura,54,STABLE (Estável),4.76
+2026-11-22,niacinamida,77,STABLE (Estável),-2.84
+2026-11-22,nivea,16,STABLE (Estável),-4.15
+2026-11-22,o boticario,7,BUFF (Em alta),11.04
+2026-11-22,principia,16,STABLE (Estável),-4.62
+2026-11-22,protetor solar com cor,40,STABLE (Estável),-9.96
+2026-11-22,retinol,82,NERF (Em queda),-11.09
+2026-11-22,vitamina c rosto,11,NERF (Em queda),-12.93
+2026-11-23,acido hialuronico,31,STABLE (Estável),1.6
+2026-11-23,cerave,25,STABLE (Estável),-9.27
+2026-11-23,eucerin,9,NERF (Em queda),-19.72
+2026-11-23,garnier,9,BUFF (Em alta),11.67
+2026-11-23,kerastase,39,NERF (Em queda),-25.08
+2026-11-23,la roche posay,8,NERF (Em queda),-15.6
+2026-11-23,loreal,49,STABLE (Estável),-2.99
+2026-11-23,natura,59,STABLE (Estável),4.76
+2026-11-23,niacinamida,65,STABLE (Estável),-2.84
+2026-11-23,nivea,14,STABLE (Estável),-4.15
+2026-11-23,o boticario,9,BUFF (Em alta),11.04
+2026-11-23,principia,15,STABLE (Estável),-4.62
+2026-11-23,protetor solar com cor,46,STABLE (Estável),-9.96
+2026-11-23,retinol,76,NERF (Em queda),-11.09
+2026-11-23,vitamina c rosto,6,NERF (Em queda),-12.93
+2026-11-24,acido hialuronico,37,STABLE (Estável),1.6
+2026-11-24,cerave,25,STABLE (Estável),-9.27
+2026-11-24,eucerin,10,NERF (Em queda),-19.72
+2026-11-24,garnier,8,BUFF (Em alta),11.67
+2026-11-24,kerastase,40,NERF (Em queda),-25.08
+2026-11-24,la roche posay,8,NERF (Em queda),-15.6
+2026-11-24,loreal,50,STABLE (Estável),-2.99
+2026-11-24,natura,62,STABLE (Estável),4.76
+2026-11-24,niacinamida,50,STABLE (Estável),-2.84
+2026-11-24,nivea,16,STABLE (Estável),-4.15
+2026-11-24,o boticario,10,BUFF (Em alta),11.04
+2026-11-24,principia,15,STABLE (Estável),-4.62
+2026-11-24,protetor solar com cor,43,STABLE (Estável),-9.96
+2026-11-24,retinol,73,NERF (Em queda),-11.09
+2026-11-24,vitamina c rosto,8,NERF (Em queda),-12.93
+2026-11-25,acido hialuronico,46,STABLE (Estável),1.6
+2026-11-25,cerave,26,STABLE (Estável),-9.27
+2026-11-25,eucerin,11,NERF (Em queda),-19.72
+2026-11-25,garnier,6,BUFF (Em alta),11.67
+2026-11-25,kerastase,45,NERF (Em queda),-25.08
+2026-11-25,la roche posay,9,NERF (Em queda),-15.6
+2026-11-25,loreal,54,STABLE (Estável),-2.99
+2026-11-25,natura,68,STABLE (Estável),4.76
+2026-11-25,niacinamida,55,STABLE (Estável),-2.84
+2026-11-25,nivea,15,STABLE (Estável),-4.15
+2026-11-25,o boticario,10,BUFF (Em alta),11.04
+2026-11-25,principia,17,STABLE (Estável),-4.62
+2026-11-25,protetor solar com cor,53,STABLE (Estável),-9.96
+2026-11-25,retinol,81,NERF (Em queda),-11.09
+2026-11-25,vitamina c rosto,14,NERF (Em queda),-12.93
+2026-11-26,acido hialuronico,35,STABLE (Estável),1.6
+2026-11-26,cerave,30,STABLE (Estável),-9.27
+2026-11-26,eucerin,13,NERF (Em queda),-19.72
+2026-11-26,garnier,9,BUFF (Em alta),11.67
+2026-11-26,kerastase,54,NERF (Em queda),-25.08
+2026-11-26,la roche posay,11,NERF (Em queda),-15.6
+2026-11-26,loreal,61,STABLE (Estável),-2.99
+2026-11-26,natura,72,STABLE (Estável),4.76
+2026-11-26,niacinamida,54,STABLE (Estável),-2.84
+2026-11-26,nivea,17,STABLE (Estável),-4.15
+2026-11-26,o boticario,12,BUFF (Em alta),11.04
+2026-11-26,principia,17,STABLE (Estável),-4.62
+2026-11-26,protetor solar com cor,52,STABLE (Estável),-9.96
+2026-11-26,retinol,85,NERF (Em queda),-11.09
+2026-11-26,vitamina c rosto,12,NERF (Em queda),-12.93
+2026-11-27,acido hialuronico,41,STABLE (Estável),1.6
+2026-11-27,cerave,42,STABLE (Estável),-9.27
+2026-11-27,eucerin,18,NERF (Em queda),-19.72
+2026-11-27,garnier,10,BUFF (Em alta),11.67
+2026-11-27,kerastase,100,NERF (Em queda),-25.08
+2026-11-27,la roche posay,14,NERF (Em queda),-15.6
+2026-11-27,loreal,83,STABLE (Estável),-2.99
+2026-11-27,natura,100,STABLE (Estável),4.76
+2026-11-27,niacinamida,64,STABLE (Estável),-2.84
+2026-11-27,nivea,22,STABLE (Estável),-4.15
+2026-11-27,o boticario,16,BUFF (Em alta),11.04
+2026-11-27,principia,24,STABLE (Estável),-4.62
+2026-11-27,protetor solar com cor,67,STABLE (Estável),-9.96
+2026-11-27,retinol,100,NERF (Em queda),-11.09
+2026-11-27,vitamina c rosto,8,NERF (Em queda),-12.93
+2026-11-28,acido hialuronico,30,STABLE (Estável),1.6
+2026-11-28,cerave,34,STABLE (Estável),-9.27
+2026-11-28,eucerin,12,NERF (Em queda),-19.72
+2026-11-28,garnier,9,BUFF (Em alta),11.67
+2026-11-28,kerastase,69,NERF (Em queda),-25.08
+2026-11-28,la roche posay,10,NERF (Em queda),-15.6
+2026-11-28,loreal,70,STABLE (Estável),-2.99
+2026-11-28,natura,79,STABLE (Estável),4.76
+2026-11-28,niacinamida,55,STABLE (Estável),-2.84
+2026-11-28,nivea,20,STABLE (Estável),-4.15
+2026-11-28,o boticario,12,BUFF (Em alta),11.04
+2026-11-28,principia,20,STABLE (Estável),-4.62
+2026-11-28,protetor solar com cor,50,STABLE (Estável),-9.96
+2026-11-28,retinol,94,NERF (Em queda),-11.09
+2026-11-28,vitamina c rosto,7,NERF (Em queda),-12.93
+2026-11-29,acido hialuronico,29,STABLE (Estável),1.6
+2026-11-29,cerave,23,STABLE (Estável),-9.27
+2026-11-29,eucerin,11,NERF (Em queda),-19.72
+2026-11-29,garnier,9,BUFF (Em alta),11.67
+2026-11-29,kerastase,59,NERF (Em queda),-25.08
+2026-11-29,la roche posay,8,NERF (Em queda),-15.6
+2026-11-29,loreal,55,STABLE (Estável),-2.99
+2026-11-29,natura,59,STABLE (Estável),4.76
+2026-11-29,niacinamida,40,STABLE (Estável),-2.84
+2026-11-29,nivea,17,STABLE (Estável),-4.15
+2026-11-29,o boticario,8,BUFF (Em alta),11.04
+2026-11-29,principia,15,STABLE (Estável),-4.62
+2026-11-29,protetor solar com cor,45,STABLE (Estável),-9.96
+2026-11-29,retinol,78,NERF (Em queda),-11.09
+2026-11-29,vitamina c rosto,10,NERF (Em queda),-12.93
+2026-11-30,acido hialuronico,40,STABLE (Estável),1.6
+2026-11-30,cerave,27,STABLE (Estável),-9.27
+2026-11-30,eucerin,10,NERF (Em queda),-19.72
+2026-11-30,garnier,8,BUFF (Em alta),11.67
+2026-11-30,kerastase,44,NERF (Em queda),-25.08
+2026-11-30,la roche posay,8,NERF (Em queda),-15.6
+2026-11-30,loreal,47,STABLE (Estável),-2.99
+2026-11-30,natura,70,STABLE (Estável),4.76
+2026-11-30,niacinamida,55,STABLE (Estável),-2.84
+2026-11-30,nivea,15,STABLE (Estável),-4.15
+2026-11-30,o boticario,11,BUFF (Em alta),11.04
+2026-11-30,principia,19,STABLE (Estável),-4.62
+2026-11-30,protetor solar com cor,38,STABLE (Estável),-9.96
+2026-11-30,retinol,80,NERF (Em queda),-11.09
+2026-11-30,vitamina c rosto,10,NERF (Em queda),-12.93
+2026-12-01,acido hialuronico,37,STABLE (Estável),1.6
+2026-12-01,cerave,26,STABLE (Estável),-9.27
+2026-12-01,eucerin,10,NERF (Em queda),-19.72
+2026-12-01,garnier,7,BUFF (Em alta),11.67
+2026-12-01,kerastase,38,NERF (Em queda),-25.08
+2026-12-01,la roche posay,7,NERF (Em queda),-15.6
+2026-12-01,loreal,49,STABLE (Estável),-2.99
+2026-12-01,natura,69,STABLE (Estável),4.76
+2026-12-01,niacinamida,53,STABLE (Estável),-2.84
+2026-12-01,nivea,15,STABLE (Estável),-4.15
+2026-12-01,o boticario,12,BUFF (Em alta),11.04
+2026-12-01,principia,16,STABLE (Estável),-4.62
+2026-12-01,protetor solar com cor,36,STABLE (Estável),-9.96
+2026-12-01,retinol,75,NERF (Em queda),-11.09
+2026-12-01,vitamina c rosto,6,NERF (Em queda),-12.93
+2026-12-02,acido hialuronico,39,STABLE (Estável),1.6
+2026-12-02,cerave,26,STABLE (Estável),-9.27
+2026-12-02,eucerin,10,NERF (Em queda),-19.72
+2026-12-02,garnier,8,BUFF (Em alta),11.67
+2026-12-02,kerastase,34,NERF (Em queda),-25.08
+2026-12-02,la roche posay,7,NERF (Em queda),-15.6
+2026-12-02,loreal,49,STABLE (Estável),-2.99
+2026-12-02,natura,65,STABLE (Estável),4.76
+2026-12-02,niacinamida,49,STABLE (Estável),-2.84
+2026-12-02,nivea,14,STABLE (Estável),-4.15
+2026-12-02,o boticario,11,BUFF (Em alta),11.04
+2026-12-02,principia,15,STABLE (Estável),-4.62
+2026-12-02,protetor solar com cor,36,STABLE (Estável),-9.96
+2026-12-02,retinol,73,NERF (Em queda),-11.09
+2026-12-02,vitamina c rosto,0,NERF (Em queda),-12.93
+2026-12-03,acido hialuronico,32,STABLE (Estável),1.6
+2026-12-03,cerave,22,STABLE (Estável),-9.27
+2026-12-03,eucerin,9,NERF (Em queda),-19.72
+2026-12-03,garnier,9,BUFF (Em alta),11.67
+2026-12-03,kerastase,34,NERF (Em queda),-25.08
+2026-12-03,la roche posay,6,NERF (Em queda),-15.6
+2026-12-03,loreal,47,STABLE (Estável),-2.99
+2026-12-03,natura,62,STABLE (Estável),4.76
+2026-12-03,niacinamida,46,STABLE (Estável),-2.84
+2026-12-03,nivea,13,STABLE (Estável),-4.15
+2026-12-03,o boticario,9,BUFF (Em alta),11.04
+2026-12-03,principia,15,STABLE (Estável),-4.62
+2026-12-03,protetor solar com cor,33,STABLE (Estável),-9.96
+2026-12-03,retinol,76,NERF (Em queda),-11.09
+2026-12-03,vitamina c rosto,10,NERF (Em queda),-12.93
+2026-12-04,acido hialuronico,39,STABLE (Estável),1.6
+2026-12-04,cerave,24,STABLE (Estável),-9.27
+2026-12-04,eucerin,9,NERF (Em queda),-19.72
+2026-12-04,garnier,8,BUFF (Em alta),11.67
+2026-12-04,kerastase,33,NERF (Em queda),-25.08
+2026-12-04,la roche posay,5,NERF (Em queda),-15.6
+2026-12-04,loreal,50,STABLE (Estável),-2.99
+2026-12-04,natura,69,STABLE (Estável),4.76
+2026-12-04,niacinamida,43,STABLE (Estável),-2.84
+2026-12-04,nivea,15,STABLE (Estável),-4.15
+2026-12-04,o boticario,12,BUFF (Em alta),11.04
+2026-12-04,principia,17,STABLE (Estável),-4.62
+2026-12-04,protetor solar com cor,40,STABLE (Estável),-9.96
+2026-12-04,retinol,79,NERF (Em queda),-11.09
+2026-12-04,vitamina c rosto,9,NERF (Em queda),-12.93
+2026-12-05,acido hialuronico,38,STABLE (Estável),1.6
+2026-12-05,cerave,21,STABLE (Estável),-9.27
+2026-12-05,eucerin,8,NERF (Em queda),-19.72
+2026-12-05,garnier,13,BUFF (Em alta),11.67
+2026-12-05,kerastase,44,NERF (Em queda),-25.08
+2026-12-05,la roche posay,6,NERF (Em queda),-15.6
+2026-12-05,loreal,53,STABLE (Estável),-2.99
+2026-12-05,natura,67,STABLE (Estável),4.76
+2026-12-05,niacinamida,55,STABLE (Estável),-2.84
+2026-12-05,nivea,15,STABLE (Estável),-4.15
+2026-12-05,o boticario,12,BUFF (Em alta),11.04
+2026-12-05,principia,18,STABLE (Estável),-4.62
+2026-12-05,protetor solar com cor,40,STABLE (Estável),-9.96
+2026-12-05,retinol,82,NERF (Em queda),-11.09
+2026-12-05,vitamina c rosto,8,NERF (Em queda),-12.93
+2026-12-06,acido hialuronico,32,STABLE (Estável),1.6
+2026-12-06,cerave,17,STABLE (Estável),-9.27
+2026-12-06,eucerin,8,NERF (Em queda),-19.72
+2026-12-06,garnier,9,BUFF (Em alta),11.67
+2026-12-06,kerastase,41,NERF (Em queda),-25.08
+2026-12-06,la roche posay,7,NERF (Em queda),-15.6
+2026-12-06,loreal,54,STABLE (Estável),-2.99
+2026-12-06,natura,63,STABLE (Estável),4.76
+2026-12-06,niacinamida,52,STABLE (Estável),-2.84
+2026-12-06,nivea,14,STABLE (Estável),-4.15
+2026-12-06,o boticario,9,BUFF (Em alta),11.04
+2026-12-06,principia,16,STABLE (Estável),-4.62
+2026-12-06,protetor solar com cor,30,STABLE (Estável),-9.96
+2026-12-06,retinol,87,NERF (Em queda),-11.09
+2026-12-06,vitamina c rosto,13,NERF (Em queda),-12.93
+2026-12-07,acido hialuronico,33,STABLE (Estável),1.6
+2026-12-07,cerave,22,STABLE (Estável),-9.27
+2026-12-07,eucerin,8,NERF (Em queda),-19.72
+2026-12-07,garnier,5,BUFF (Em alta),11.67
+2026-12-07,kerastase,31,NERF (Em queda),-25.08
+2026-12-07,la roche posay,6,NERF (Em queda),-15.6
+2026-12-07,loreal,50,STABLE (Estável),-2.99
+2026-12-07,natura,70,STABLE (Estável),4.76
+2026-12-07,niacinamida,43,STABLE (Estável),-2.84
+2026-12-07,nivea,13,STABLE (Estável),-4.15
+2026-12-07,o boticario,13,BUFF (Em alta),11.04
+2026-12-07,principia,16,STABLE (Estável),-4.62
+2026-12-07,protetor solar com cor,33,STABLE (Estável),-9.96
+2026-12-07,retinol,75,NERF (Em queda),-11.09
+2026-12-07,vitamina c rosto,6,NERF (Em queda),-12.93
+2026-12-08,acido hialuronico,38,STABLE (Estável),1.6
+2026-12-08,cerave,21,STABLE (Estável),-9.27
+2026-12-08,eucerin,8,NERF (Em queda),-19.72
+2026-12-08,garnier,8,BUFF (Em alta),11.67
+2026-12-08,kerastase,32,NERF (Em queda),-25.08
+2026-12-08,la roche posay,8,NERF (Em queda),-15.6
+2026-12-08,loreal,53,STABLE (Estável),-2.99
+2026-12-08,natura,70,STABLE (Estável),4.76
+2026-12-08,niacinamida,49,STABLE (Estável),-2.84
+2026-12-08,nivea,14,STABLE (Estável),-4.15
+2026-12-08,o boticario,13,BUFF (Em alta),11.04
+2026-12-08,principia,15,STABLE (Estável),-4.62
+2026-12-08,protetor solar com cor,28,STABLE (Estável),-9.96
+2026-12-08,retinol,73,NERF (Em queda),-11.09
+2026-12-08,vitamina c rosto,10,NERF (Em queda),-12.93
+2026-12-09,acido hialuronico,36,STABLE (Estável),1.6
+2026-12-09,cerave,21,STABLE (Estável),-9.27
+2026-12-09,eucerin,8,NERF (Em queda),-19.72
+2026-12-09,garnier,8,BUFF (Em alta),11.67
+2026-12-09,kerastase,29,NERF (Em queda),-25.08
+2026-12-09,la roche posay,6,NERF (Em queda),-15.6
+2026-12-09,loreal,49,STABLE (Estável),-2.99
+2026-12-09,natura,73,STABLE (Estável),4.76
+2026-12-09,niacinamida,45,STABLE (Estável),-2.84
+2026-12-09,nivea,13,STABLE (Estável),-4.15
+2026-12-09,o boticario,13,BUFF (Em alta),11.04
+2026-12-09,principia,15,STABLE (Estável),-4.62
+2026-12-09,protetor solar com cor,34,STABLE (Estável),-9.96
+2026-12-09,retinol,70,NERF (Em queda),-11.09
+2026-12-09,vitamina c rosto,7,NERF (Em queda),-12.93
+2026-12-10,acido hialuronico,39,STABLE (Estável),1.6
+2026-12-10,cerave,22,STABLE (Estável),-9.27
+2026-12-10,eucerin,8,NERF (Em queda),-19.72
+2026-12-10,garnier,8,BUFF (Em alta),11.67
+2026-12-10,kerastase,31,NERF (Em queda),-25.08
+2026-12-10,la roche posay,6,NERF (Em queda),-15.6
+2026-12-10,loreal,53,STABLE (Estável),-2.99
+2026-12-10,natura,71,STABLE (Estável),4.76
+2026-12-10,niacinamida,51,STABLE (Estável),-2.84
+2026-12-10,nivea,14,STABLE (Estável),-4.15
+2026-12-10,o boticario,13,BUFF (Em alta),11.04
+2026-12-10,principia,16,STABLE (Estável),-4.62
+2026-12-10,protetor solar com cor,35,STABLE (Estável),-9.96
+2026-12-10,retinol,72,NERF (Em queda),-11.09
+2026-12-10,vitamina c rosto,7,NERF (Em queda),-12.93
+2026-12-11,acido hialuronico,36,STABLE (Estável),1.6
+2026-12-11,cerave,22,STABLE (Estável),-9.27
+2026-12-11,eucerin,8,NERF (Em queda),-19.72
+2026-12-11,garnier,9,BUFF (Em alta),11.67
+2026-12-11,kerastase,30,NERF (Em queda),-25.08
+2026-12-11,la roche posay,6,NERF (Em queda),-15.6
+2026-12-11,loreal,51,STABLE (Estável),-2.99
+2026-12-11,natura,70,STABLE (Estável),4.76
+2026-12-11,niacinamida,55,STABLE (Estável),-2.84
+2026-12-11,nivea,14,STABLE (Estável),-4.15
+2026-12-11,o boticario,12,BUFF (Em alta),11.04
+2026-12-11,principia,15,STABLE (Estável),-4.62
+2026-12-11,protetor solar com cor,33,STABLE (Estável),-9.96
+2026-12-11,retinol,69,NERF (Em queda),-11.09
+2026-12-11,vitamina c rosto,7,NERF (Em queda),-12.93
+2026-12-12,acido hialuronico,34,STABLE (Estável),1.6
+2026-12-12,cerave,26,STABLE (Estável),-9.27
+2026-12-12,eucerin,8,NERF (Em queda),-19.72
+2026-12-12,garnier,9,BUFF (Em alta),11.67
+2026-12-12,kerastase,37,NERF (Em queda),-25.08
+2026-12-12,la roche posay,6,NERF (Em queda),-15.6
+2026-12-12,loreal,57,STABLE (Estável),-2.99
+2026-12-12,natura,76,STABLE (Estável),4.76
+2026-12-12,niacinamida,49,STABLE (Estável),-2.84
+2026-12-12,nivea,14,STABLE (Estável),-4.15
+2026-12-12,o boticario,12,BUFF (Em alta),11.04
+2026-12-12,principia,16,STABLE (Estável),-4.62
+2026-12-12,protetor solar com cor,34,STABLE (Estável),-9.96
+2026-12-12,retinol,71,NERF (Em queda),-11.09
+2026-12-12,vitamina c rosto,7,NERF (Em queda),-12.93
+2026-12-13,acido hialuronico,32,STABLE (Estável),1.6
+2026-12-13,cerave,21,STABLE (Estável),-9.27
+2026-12-13,eucerin,8,NERF (Em queda),-19.72
+2026-12-13,garnier,10,BUFF (Em alta),11.67
+2026-12-13,kerastase,40,NERF (Em queda),-25.08
+2026-12-13,la roche posay,6,NERF (Em queda),-15.6
+2026-12-13,loreal,56,STABLE (Estável),-2.99
+2026-12-13,natura,65,STABLE (Estável),4.76
+2026-12-13,niacinamida,49,STABLE (Estável),-2.84
+2026-12-13,nivea,15,STABLE (Estável),-4.15
+2026-12-13,o boticario,10,BUFF (Em alta),11.04
+2026-12-13,principia,16,STABLE (Estável),-4.62
+2026-12-13,protetor solar com cor,36,STABLE (Estável),-9.96
+2026-12-13,retinol,71,NERF (Em queda),-11.09
+2026-12-13,vitamina c rosto,8,NERF (Em queda),-12.93
+2026-12-14,acido hialuronico,37,STABLE (Estável),1.6
+2026-12-14,cerave,23,STABLE (Estável),-9.27
+2026-12-14,eucerin,8,NERF (Em queda),-19.72
+2026-12-14,garnier,9,BUFF (Em alta),11.67
+2026-12-14,kerastase,31,NERF (Em queda),-25.08
+2026-12-14,la roche posay,6,NERF (Em queda),-15.6
+2026-12-14,loreal,48,STABLE (Estável),-2.99
+2026-12-14,natura,69,STABLE (Estável),4.76
+2026-12-14,niacinamida,48,STABLE (Estável),-2.84
+2026-12-14,nivea,14,STABLE (Estável),-4.15
+2026-12-14,o boticario,13,BUFF (Em alta),11.04
+2026-12-14,principia,16,STABLE (Estável),-4.62
+2026-12-14,protetor solar com cor,35,STABLE (Estável),-9.96
+2026-12-14,retinol,75,NERF (Em queda),-11.09
+2026-12-14,vitamina c rosto,8,NERF (Em queda),-12.93
+2026-12-15,acido hialuronico,38,STABLE (Estável),1.6
+2026-12-15,cerave,24,STABLE (Estável),-9.27
+2026-12-15,eucerin,9,NERF (Em queda),-19.72
+2026-12-15,garnier,8,BUFF (Em alta),11.67
+2026-12-15,kerastase,30,NERF (Em queda),-25.08
+2026-12-15,la roche posay,6,NERF (Em queda),-15.6
+2026-12-15,loreal,49,STABLE (Estável),-2.99
+2026-12-15,natura,75,STABLE (Estável),4.76
+2026-12-15,niacinamida,48,STABLE (Estável),-2.84
+2026-12-15,nivea,15,STABLE (Estável),-4.15
+2026-12-15,o boticario,12,BUFF (Em alta),11.04
+2026-12-15,principia,16,STABLE (Estável),-4.62
+2026-12-15,protetor solar com cor,38,STABLE (Estável),-9.96
+2026-12-15,retinol,74,NERF (Em queda),-11.09
+2026-12-15,vitamina c rosto,8,NERF (Em queda),-12.93
+2026-12-16,acido hialuronico,37,STABLE (Estável),1.6
+2026-12-16,cerave,24,STABLE (Estável),-9.27
+2026-12-16,eucerin,8,NERF (Em queda),-19.72
+2026-12-16,garnier,8,BUFF (Em alta),11.67
+2026-12-16,kerastase,32,NERF (Em queda),-25.08
+2026-12-16,la roche posay,6,NERF (Em queda),-15.6
+2026-12-16,loreal,52,STABLE (Estável),-2.99
+2026-12-16,natura,74,STABLE (Estável),4.76
+2026-12-16,niacinamida,50,STABLE (Estável),-2.84
+2026-12-16,nivea,14,STABLE (Estável),-4.15
+2026-12-16,o boticario,13,BUFF (Em alta),11.04
+2026-12-16,principia,17,STABLE (Estável),-4.62
+2026-12-16,protetor solar com cor,35,STABLE (Estável),-9.96
+2026-12-16,retinol,67,NERF (Em queda),-11.09
+2026-12-16,vitamina c rosto,7,NERF (Em queda),-12.93
+2026-12-17,acido hialuronico,40,STABLE (Estável),1.6
+2026-12-17,cerave,23,STABLE (Estável),-9.27
+2026-12-17,eucerin,9,NERF (Em queda),-19.72
+2026-12-17,garnier,8,BUFF (Em alta),11.67
+2026-12-17,kerastase,33,NERF (Em queda),-25.08
+2026-12-17,la roche posay,7,NERF (Em queda),-15.6
+2026-12-17,loreal,51,STABLE (Estável),-2.99
+2026-12-17,natura,75,STABLE (Estável),4.76
+2026-12-17,niacinamida,50,STABLE (Estável),-2.84
+2026-12-17,nivea,14,STABLE (Estável),-4.15
+2026-12-17,o boticario,14,BUFF (Em alta),11.04
+2026-12-17,principia,16,STABLE (Estável),-4.62
+2026-12-17,protetor solar com cor,38,STABLE (Estável),-9.96
+2026-12-17,retinol,71,NERF (Em queda),-11.09
+2026-12-17,vitamina c rosto,7,NERF (Em queda),-12.93
+2026-12-18,acido hialuronico,38,STABLE (Estável),1.6
+2026-12-18,cerave,22,STABLE (Estável),-9.27
+2026-12-18,eucerin,8,NERF (Em queda),-19.72
+2026-12-18,garnier,9,BUFF (Em alta),11.67
+2026-12-18,kerastase,34,NERF (Em queda),-25.08
+2026-12-18,la roche posay,7,NERF (Em queda),-15.6
+2026-12-18,loreal,50,STABLE (Estável),-2.99
+2026-12-18,natura,84,STABLE (Estável),4.76
+2026-12-18,niacinamida,45,STABLE (Estável),-2.84
+2026-12-18,nivea,14,STABLE (Estável),-4.15
+2026-12-18,o boticario,14,BUFF (Em alta),11.04
+2026-12-18,principia,16,STABLE (Estável),-4.62
+2026-12-18,protetor solar com cor,35,STABLE (Estável),-9.96
+2026-12-18,retinol,68,NERF (Em queda),-11.09
+2026-12-18,vitamina c rosto,7,NERF (Em queda),-12.93
+2026-12-19,acido hialuronico,37,STABLE (Estável),1.6
+2026-12-19,cerave,23,STABLE (Estável),-9.27
+2026-12-19,eucerin,8,NERF (Em queda),-19.72
+2026-12-19,garnier,11,BUFF (Em alta),11.67
+2026-12-19,kerastase,38,NERF (Em queda),-25.08
+2026-12-19,la roche posay,7,NERF (Em queda),-15.6
+2026-12-19,loreal,62,STABLE (Estável),-2.99
+2026-12-19,natura,75,STABLE (Estável),4.76
+2026-12-19,niacinamida,45,STABLE (Estável),-2.84
+2026-12-19,nivea,15,STABLE (Estável),-4.15
+2026-12-19,o boticario,13,BUFF (Em alta),11.04
+2026-12-19,principia,16,STABLE (Estável),-4.62
+2026-12-19,protetor solar com cor,35,STABLE (Estável),-9.96
+2026-12-19,retinol,68,NERF (Em queda),-11.09
+2026-12-19,vitamina c rosto,7,NERF (Em queda),-12.93
+2026-12-20,acido hialuronico,33,STABLE (Estável),1.6
+2026-12-20,cerave,22,STABLE (Estável),-9.27
+2026-12-20,eucerin,8,NERF (Em queda),-19.72
+2026-12-20,garnier,13,BUFF (Em alta),11.67
+2026-12-20,kerastase,41,NERF (Em queda),-25.08
+2026-12-20,la roche posay,7,NERF (Em queda),-15.6
+2026-12-20,loreal,57,STABLE (Estável),-2.99
+2026-12-20,natura,67,STABLE (Estável),4.76
+2026-12-20,niacinamida,48,STABLE (Estável),-2.84
+2026-12-20,nivea,16,STABLE (Estável),-4.15
+2026-12-20,o boticario,11,BUFF (Em alta),11.04
+2026-12-20,principia,16,STABLE (Estável),-4.62
+2026-12-20,protetor solar com cor,37,STABLE (Estável),-9.96
+2026-12-20,retinol,76,NERF (Em queda),-11.09
+2026-12-20,vitamina c rosto,7,NERF (Em queda),-12.93
+2026-12-21,acido hialuronico,35,STABLE (Estável),1.6
+2026-12-21,cerave,23,STABLE (Estável),-9.27
+2026-12-21,eucerin,8,NERF (Em queda),-19.72
+2026-12-21,garnier,11,BUFF (Em alta),11.67
+2026-12-21,kerastase,34,NERF (Em queda),-25.08
+2026-12-21,la roche posay,7,NERF (Em queda),-15.6
+2026-12-21,loreal,53,STABLE (Estável),-2.99
+2026-12-21,natura,74,STABLE (Estável),4.76
+2026-12-21,niacinamida,47,STABLE (Estável),-2.84
+2026-12-21,nivea,17,STABLE (Estável),-4.15
+2026-12-21,o boticario,14,BUFF (Em alta),11.04
+2026-12-21,principia,17,STABLE (Estável),-4.62
+2026-12-21,protetor solar com cor,39,STABLE (Estável),-9.96
+2026-12-21,retinol,82,NERF (Em queda),-11.09
+2026-12-21,vitamina c rosto,7,NERF (Em queda),-12.93
+2026-12-22,acido hialuronico,36,STABLE (Estável),1.6
+2026-12-22,cerave,25,STABLE (Estável),-9.27
+2026-12-22,eucerin,8,NERF (Em queda),-19.72
+2026-12-22,garnier,12,BUFF (Em alta),11.67
+2026-12-22,kerastase,35,NERF (Em queda),-25.08
+2026-12-22,la roche posay,8,NERF (Em queda),-15.6
+2026-12-22,loreal,56,STABLE (Estável),-2.99
+2026-12-22,natura,80,STABLE (Estável),4.76
+2026-12-22,niacinamida,51,STABLE (Estável),-2.84
+2026-12-22,nivea,17,STABLE (Estável),-4.15
+2026-12-22,o boticario,15,BUFF (Em alta),11.04
+2026-12-22,principia,18,STABLE (Estável),-4.62
+2026-12-22,protetor solar com cor,39,STABLE (Estável),-9.96
+2026-12-22,retinol,73,NERF (Em queda),-11.09
+2026-12-22,vitamina c rosto,7,NERF (Em queda),-12.93
+2026-12-23,acido hialuronico,35,STABLE (Estável),1.6
+2026-12-23,cerave,23,STABLE (Estável),-9.27
+2026-12-23,eucerin,8,NERF (Em queda),-19.72
+2026-12-23,garnier,9,BUFF (Em alta),11.67
+2026-12-23,kerastase,35,NERF (Em queda),-25.08
+2026-12-23,la roche posay,7,NERF (Em queda),-15.6
+2026-12-23,loreal,52,STABLE (Estável),-2.99
+2026-12-23,natura,80,STABLE (Estável),4.76
+2026-12-23,niacinamida,47,STABLE (Estável),-2.84
+2026-12-23,nivea,15,STABLE (Estável),-4.15
+2026-12-23,o boticario,15,BUFF (Em alta),11.04
+2026-12-23,principia,16,STABLE (Estável),-4.62
+2026-12-23,protetor solar com cor,37,STABLE (Estável),-9.96
+2026-12-23,retinol,65,NERF (Em queda),-11.09
+2026-12-23,vitamina c rosto,7,NERF (Em queda),-12.93

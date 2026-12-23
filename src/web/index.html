@@ -22,7 +22,8 @@
       --accent-border: rgba(124, 93, 250, 0.45);
       --wave-rgb: 124, 93, 250;
       --inci-bg: rgba(0, 0, 0, 0.28);
-      --chart-grid: rgba(255, 255, 255, 0.07);
+      --modal-bg: #171226;
+      --tooltip-bg: rgba(17, 13, 28, 0.96);
     }
 
     body.light-mode {
@@ -36,7 +37,8 @@
       --text-main: #0f172a;
       --text-muted: #475569;
       --inci-bg: #f1f5f9;
-      --chart-grid: rgba(15, 23, 42, 0.08);
+      --modal-bg: #ffffff;
+      --tooltip-bg: rgba(15, 23, 42, 0.95);
     }
 
     * {
@@ -89,15 +91,20 @@
     }
 
     .brand {
-      padding-bottom: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 6px 8px 18px;
       border-bottom: 1px solid var(--border-subtle);
     }
 
     .brand-name {
-      font-size: 1.08rem;
+      font-size: 1.12rem;
       font-weight: 700;
       color: var(--text-main);
-      line-height: 1.25;
+      line-height: 1.3;
+      letter-spacing: 0.2px;
     }
 
     .nav-group {
@@ -161,6 +168,13 @@
     .status-row {
       display: flex;
       justify-content: space-between;
+      padding: 2px 4px;
+      border-radius: 4px;
+      cursor: help;
+    }
+
+    .status-row:hover {
+      background-color: var(--accent-soft);
     }
 
     .status-row strong {
@@ -259,6 +273,7 @@
       letter-spacing: 0.4px;
       text-transform: uppercase;
       color: var(--text-main);
+      cursor: help;
     }
 
     .segment-pill.seg-general { border-bottom-color: #0284c7; }
@@ -285,6 +300,12 @@
       border-left: 4px solid transparent;
       background-color: var(--panel-bg);
       min-height: 120px;
+      cursor: help;
+      transition: border-color 0.15s;
+    }
+
+    .tier-label:hover {
+      border-color: var(--border-strong);
     }
 
     .tier-label .tier-name {
@@ -318,6 +339,13 @@
       display: flex;
       flex-direction: column;
       gap: 5px;
+      cursor: pointer;
+      transition: transform 0.12s ease, border-color 0.15s ease;
+    }
+
+    .active-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--accent);
     }
 
     .active-card-top {
@@ -391,6 +419,7 @@
       border-radius: 8px;
       background-color: var(--panel-bg);
       border: 1px solid var(--border-subtle);
+      cursor: help;
     }
 
     .kpi-label {
@@ -534,11 +563,194 @@
       display: inline-block;
     }
 
+    /* Styled Hover Tooltip */
+    #hover-tooltip {
+      position: fixed;
+      z-index: 200;
+      max-width: 270px;
+      padding: 9px 12px;
+      border-radius: 8px;
+      background-color: var(--tooltip-bg);
+      color: #f8fafc;
+      border: 1px solid var(--accent-border);
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.42);
+      font-size: 0.78rem;
+      line-height: 1.4;
+      pointer-events: none;
+      opacity: 0;
+      transform: translateY(4px);
+      transition: opacity 0.14s ease, transform 0.14s ease;
+    }
+
+    #hover-tooltip.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Product List Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 150;
+      background: rgba(8, 6, 14, 0.72);
+      backdrop-filter: blur(6px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-dialog {
+      width: 100%;
+      max-width: 960px;
+      max-height: 85vh;
+      background-color: var(--modal-bg);
+      border: 1px solid var(--border-strong);
+      border-radius: 12px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    .modal-header {
+      padding: 16px 20px;
+      border-bottom: 1px solid var(--border-subtle);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .modal-header h2 {
+      font-size: 1.12rem;
+      color: var(--text-main);
+    }
+
+    .modal-header p {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .modal-close {
+      background: transparent;
+      border: 1px solid var(--border-strong);
+      color: var(--text-main);
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      font-size: 1.1rem;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .modal-close:hover {
+      background-color: var(--accent-soft);
+      border-color: var(--accent);
+    }
+
+    .modal-toolbar {
+      padding: 12px 20px;
+      border-bottom: 1px solid var(--border-subtle);
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .modal-body {
+      padding: 18px 20px;
+      flex: 1;
+      min-height: 0;
+      overflow-y: auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      grid-auto-rows: max-content;
+      align-content: start;
+      gap: 14px;
+    }
+
+    .product-tile {
+      display: flex;
+      flex-direction: column;
+      min-height: 255px;
+      text-decoration: none;
+      background-color: var(--card-bg);
+      border: 1px solid var(--border-subtle);
+      border-radius: 10px;
+      overflow: hidden;
+      transition: transform 0.14s ease, border-color 0.15s ease;
+    }
+
+    .product-tile:hover {
+      transform: translateY(-2px);
+      border-color: var(--accent);
+    }
+
+    .product-thumb {
+      height: 145px;
+      background-color: rgba(255, 255, 255, 0.04);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      padding: 10px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .product-thumb img {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+      border-radius: 6px;
+    }
+
+    .product-thumb-fallback {
+      font-size: 0.76rem;
+      color: var(--text-muted);
+      text-align: center;
+      padding: 8px;
+    }
+
+    .product-info {
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      flex: 1;
+    }
+
+    .product-name {
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--text-main);
+      line-height: 1.3;
+    }
+
+    .product-brand {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+    }
+
+    .product-link-hint {
+      margin-top: auto;
+      padding-top: 6px;
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--accent);
+    }
+
     .toast {
       position: fixed;
       bottom: 20px;
       right: 20px;
-      z-index: 99;
+      z-index: 180;
       padding: 10px 16px;
       border-radius: 8px;
       background-color: var(--panel-bg);
@@ -583,16 +795,16 @@
         </select>
 
         <div class="status-list">
-          <div class="status-row">
+          <div class="status-row" id="tip-stat-products">
             <span id="ui-lbl-products">Produtos</span>
             <strong id="stat-products">0</strong>
           </div>
-          <div class="status-row">
+          <div class="status-row" id="tip-stat-trends">
             <span id="ui-lbl-trends">Séries Trends</span>
             <strong id="stat-trends">0</strong>
           </div>
-          <div class="status-row">
-            <span>Cotação USD/BRL</span>
+          <div class="status-row" id="tip-stat-fx">
+            <span>USD/BRL</span>
             <strong id="stat-fx">-</strong>
           </div>
         </div>
@@ -609,7 +821,11 @@
             <h1 id="ui-matrix-title"></h1>
             <p id="ui-matrix-sub"></p>
           </div>
-          <select id="brand-filter" class="select"></select>
+          <div style="display:flex; gap:8px; flex-wrap:wrap;">
+            <select id="matrix-view-mode" class="select"></select>
+            <select id="matrix-sort" class="select"></select>
+            <select id="brand-filter" class="select"></select>
+          </div>
         </div>
         <div id="matrix-container"></div>
       </section>
@@ -621,11 +837,16 @@
             <h1 id="ui-trends-title"></h1>
             <p id="ui-trends-sub"></p>
           </div>
+          <div style="display:flex; gap:8px; flex-wrap:wrap;">
+            <select id="trends-group-filter" class="select"></select>
+            <select id="trends-term-filter" class="select"></select>
+            <select id="trends-fx-toggle" class="select"></select>
+          </div>
         </div>
 
         <div class="kpi-grid" id="trends-kpis"></div>
         <div class="surface-box">
-          <div id="trends-chart" style="width: 100%; height: 400px;"></div>
+          <div id="trends-chart" style="width: 100%; height: 470px;"></div>
         </div>
         <div class="surface-box">
           <table class="data-table" id="trends-table"></table>
@@ -658,7 +879,7 @@
         </div>
       </section>
 
-      <!-- TAB 4: Settings (Appearance + API & Updates) -->
+      <!-- TAB 4: Settings -->
       <section id="panel-settings" class="section-panel">
         <div class="page-header">
           <div>
@@ -668,7 +889,6 @@
         </div>
 
         <div class="settings-grid">
-          <!-- Appearance Box -->
           <div class="form-box">
             <h3 id="ui-appearance-title"></h3>
             <div>
@@ -697,12 +917,11 @@
             </div>
           </div>
 
-          <!-- Google Trends API Box -->
           <div class="form-box">
             <h3 id="ui-trends-box-title"></h3>
             <div>
               <label id="ui-lbl-kw" for="input-keywords"></label>
-              <input id="input-keywords" class="input" style="width: 100%;" value="niacinamida, retinol, acido hialuronico, protetor solar com cor, vitamina c rosto" />
+              <input id="input-keywords" class="input" style="width: 100%;" value="niacinamida, retinol, acido hialuronico, protetor solar com cor, vitamina c rosto, loreal, cerave, la roche posay, garnier, kerastase, o boticario, natura, nivea, eucerin, principia" />
             </div>
             <div>
               <label id="ui-lbl-geo" for="input-geo"></label>
@@ -724,12 +943,11 @@
             <button id="btn-sync-trends" class="btn"></button>
           </div>
 
-          <!-- Open Beauty Facts API Box -->
           <div class="form-box">
             <h3 id="ui-beauty-box-title"></h3>
             <div>
               <label id="ui-lbl-terms" for="input-terms"></label>
-              <input id="input-terms" class="input" style="width: 100%;" value="skincare, serum, cream, cleanser" />
+              <input id="input-terms" class="input" style="width: 100%;" value="skincare, serum, cream, cleanser, parfum, shampoo, loreal" />
             </div>
             <div>
               <label id="ui-lbl-limit" for="input-limit"></label>
@@ -744,6 +962,27 @@
       </section>
     </main>
   </div>
+
+  <!-- Product Modal -->
+  <div id="product-modal" class="modal-backdrop" role="dialog" aria-modal="true">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <h2 id="modal-title"></h2>
+          <p id="modal-subtitle"></p>
+        </div>
+        <button id="modal-close" class="modal-close" aria-label="Close">×</button>
+      </div>
+      <div class="modal-toolbar">
+        <input id="modal-search" class="input" style="flex: 1;" />
+        <button id="btn-modal-sync" class="btn" type="button" style="white-space: nowrap;"></button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Styled Floating Tooltip -->
+  <div id="hover-tooltip"></div>
 
   <div id="toast" class="toast"></div>
 
@@ -761,7 +1000,9 @@
       color: localStorage.getItem("bma_color") || "purple",
       products: [],
       trends: [],
-      fx: []
+      fx: [],
+      modalActiveCol: null,
+      modalFilteredProducts: []
     };
 
     function applyTheme() {
@@ -819,6 +1060,41 @@
       draw();
     })();
 
+    // Styled Hover Tooltip Controller
+    (function initTooltips() {
+      const tipEl = document.getElementById("hover-tooltip");
+
+      function positionTip(e) {
+        const pad = 14;
+        const rect = tipEl.getBoundingClientRect();
+        let x = e.clientX + pad;
+        let y = e.clientY + pad;
+        if (x + rect.width > window.innerWidth - 10) x = e.clientX - rect.width - pad;
+        if (y + rect.height > window.innerHeight - 10) y = e.clientY - rect.height - pad;
+        tipEl.style.left = x + "px";
+        tipEl.style.top = y + "px";
+      }
+
+      document.addEventListener("mouseover", e => {
+        const target = e.target.closest("[data-tooltip]");
+        if (!target) return;
+        const text = target.getAttribute("data-tooltip");
+        if (!text) return;
+        tipEl.textContent = text;
+        tipEl.classList.add("visible");
+        positionTip(e);
+      });
+
+      document.addEventListener("mousemove", e => {
+        if (tipEl.classList.contains("visible")) positionTip(e);
+      });
+
+      document.addEventListener("mouseout", e => {
+        const target = e.target.closest("[data-tooltip]");
+        if (target) tipEl.classList.remove("visible");
+      });
+    })();
+
     const I18N = {
       "PT-BR": {
         navLabel: "Navegação",
@@ -832,23 +1108,48 @@
         tabComp: "Comparador de Fórmulas",
         tabSettings: "Configurações",
         matrixTitle: "Matriz de Adoção por Segmento de Negócio",
-        matrixSub: "Posicionamento dos ativos por maturidade de mercado e segmento estratégico (Open Beauty Facts).",
+        matrixSub: "Clique em qualquer ativo para ver os produtos com imagens e pesquisar no Google.",
         allBrands: "Todas as Marcas",
+        viewActives: "Visão: Ativos",
+        viewBrands: "Visão: Empresas / Marcas",
+        viewProducts: "Visão: Produtos",
+        sortRelevance: "Ordenar: Relevância (↓)",
+        sortAlpha: "Ordenar: Nome (A-Z)",
+        brandTipHint: "Clique para ver todos os produtos desta marca.",
+        prodTipHint: "Clique para pesquisar este produto no Google.",
+        activesLbl: "ativos",
         segGeneral: "Público Geral",
         segDermo: "Dermatológico",
         segPro: "Profissional",
         segLuxury: "Luxo",
+        segTips: {
+          general: "Público Geral: marcas de grande varejo e consumo de massa (ex: NIVEA, L'Oréal Paris, Dove, Elseve, Niely, Colorama).",
+          dermo: "Dermatológico: dermocosméticos e cuidados de farmácia (ex: CeraVe, Garnier, La Roche-Posay, Vichy, Cetaphil, Neutrogena, Eucerin).",
+          pro: "Profissional: linhas de salão e tratamento profissional (ex: Kérastase, L'Oréal Professionnel, Matrix, Redken, Wella, Olaplex).",
+          luxury: "Luxo: perfumaria seletiva e marcas prestige (ex: Clinique, Clarins, Lancôme, Dior, YSL, Kiehl's, perfumes)."
+        },
         tiers: [
-          { id: "leader", name: "Líder de Mercado", range: "≥ 25% das fórmulas", accent: "#e11d48" },
-          { id: "established", name: "Consolidado", range: "15% – 24.9%", accent: "#ea580c" },
-          { id: "emerging", name: "Em Expansão", range: "8% – 14.9%", accent: "#0284c7" },
-          { id: "niche", name: "Nicho", range: "< 8% das fórmulas", accent: "#6366f1" }
+          { id: "leader", name: "Líder de Mercado", range: "≥ 25% das fórmulas", accent: "#e11d48", tip: "Líder de Mercado: ativo presente em 25% ou mais das fórmulas analisadas. Padrão dominante da categoria." },
+          { id: "established", name: "Consolidado", range: "15% – 24.9%", accent: "#ea580c", tip: "Consolidado: ativo amplamente adotado (15% a 24,9%), com forte aceitação do consumidor." },
+          { id: "emerging", name: "Em Expansão", range: "8% – 14.9%", accent: "#0284c7", tip: "Em Expansão: ativo em crescimento (8% a 14,9%), comum em linhas especializadas." },
+          { id: "niche", name: "Nicho", range: "< 8% das fórmulas", accent: "#6366f1", tip: "Nicho: ativo específico (< 8%), geralmente usado em tratamentos pontuais ou linhas premium." }
         ],
+        cardTipHint: "Clique para abrir os produtos que contêm este ativo.",
+        statTips: {
+          products: "Total de produtos únicos extraídos da Open Beauty Facts com lista de ingredientes.",
+          trends: "Total de pontos diários na série histórica do Google Trends.",
+          fx: "Última cotação do Dólar (USD/BRL) via AwesomeAPI. Indica pressão de custo em insumos importados."
+        },
         trendsTitle: "Tendências de Busca & Pressão Cambial (90 dias)",
         trendsSub: "Média dos últimos 14 dias vs. 14 dias anteriores (Em Alta ≥ +10% | Em Queda ≤ -10% | Estável).",
         topRising: "Maior Crescimento (14d)",
         topFalling: "Maior Retração (14d)",
         fxNow: "Cotação Atual USD/BRL",
+        kpiTips: {
+          rising: "Termo com maior aumento percentual de buscas nos últimos 14 dias frente aos 14 dias anteriores.",
+          falling: "Termo com maior queda percentual de buscas nos últimos 14 dias frente aos 14 dias anteriores.",
+          fx: "Cotação atual do Dólar em Reais e variação diária (impacto em ativos importados)."
+        },
         colTerm: "Termo de Busca",
         colStatus: "Tendência",
         colVar: "Variação 14d",
@@ -868,7 +1169,18 @@
         lblColor: "Cor Principal",
         colors: { purple: "Roxo", red: "Vermelho", green: "Verde", blue: "Azul" },
         trendsBox: "API Google Trends & Câmbio",
-        lblKw: "Termos de busca (separados por vírgula, máx. 5)",
+        lblKw: "Termos de busca (separados por vírgula, máx. 15)",
+        trGroupAll: "Grupo: Todos os Termos",
+        trGroupCompare: "Comparar Grupos (Soma)",
+        trGroupActives: "Ativos / Skincare",
+        trGroupLoreal: "Grupo L'Oréal",
+        trGroupBoticario: "Grupo Boticário",
+        trGroupNatura: "Natura &Co",
+        trGroupBeiersdorf: "Beiersdorf (NIVEA / Eucerin)",
+        trGroupPrincipia: "Principia",
+        trTermAll: "Termo: Todos do Grupo",
+        trFxShow: "Câmbio: Exibir USD/BRL",
+        trFxHide: "Câmbio: Ocultar",
         lblGeo: "Região (Geo)",
         lblTf: "Período",
         btnTrends: "Buscar Tendências & Câmbio",
@@ -876,6 +1188,10 @@
         lblTerms: "Termos de produtos (separados por vírgula)",
         lblLimit: "Produtos por termo",
         btnBeauty: "Atualizar Catálogo",
+        modalSub: "produtos encontrados com este ativo. Clique em um produto para pesquisar no Google.",
+        modalSearchPh: "Filtrar produto por nome ou marca...",
+        noImage: "Sem foto na base",
+        searchGoogle: "Pesquisar no Google ↗",
         statusMap: { "BUFF (Em alta)": "Em Alta", "NERF (Em queda)": "Em Queda", "STABLE (Estável)": "Estável" }
       },
       "EN": {
@@ -890,23 +1206,48 @@
         tabComp: "Formula Comparator",
         tabSettings: "Settings",
         matrixTitle: "Active Adoption Matrix by Business Segment",
-        matrixSub: "Classification of key actives by market maturity and strategic segment (Open Beauty Facts).",
+        matrixSub: "Click any active card to inspect matching products with images and search on Google.",
         allBrands: "All Brands",
+        viewActives: "View: Actives",
+        viewBrands: "View: Companies / Brands",
+        viewProducts: "View: Products",
+        sortRelevance: "Sort: Relevance (↓)",
+        sortAlpha: "Sort: Name (A-Z)",
+        brandTipHint: "Click to view all products from this brand.",
+        prodTipHint: "Click to search this product on Google.",
+        activesLbl: "actives",
         segGeneral: "Mass Market",
         segDermo: "Dermocosmetics",
         segPro: "Professional",
         segLuxury: "Luxury",
+        segTips: {
+          general: "Mass Market: high-volume retail & consumer brands (e.g., NIVEA, L'Oréal Paris, Dove, Elseve, Pantene).",
+          dermo: "Dermocosmetics: pharmacy & dermatological skincare (e.g., CeraVe, Garnier, La Roche-Posay, Vichy, Cetaphil, Neutrogena).",
+          pro: "Professional: salon & professional treatment lines (e.g., Kérastase, L'Oréal Professionnel, Matrix, Redken, Olaplex).",
+          luxury: "Luxury: prestige skincare & fragrances (e.g., Clinique, Clarins, Lancôme, Dior, YSL, perfumes)."
+        },
         tiers: [
-          { id: "leader", name: "Market Leader", range: "≥ 25% of formulas", accent: "#e11d48" },
-          { id: "established", name: "Established", range: "15% – 24.9%", accent: "#ea580c" },
-          { id: "emerging", name: "Emerging", range: "8% – 14.9%", accent: "#0284c7" },
-          { id: "niche", name: "Niche", range: "< 8% of formulas", accent: "#6366f1" }
+          { id: "leader", name: "Market Leader", range: "≥ 25% of formulas", accent: "#e11d48", tip: "Market Leader: active found in 25%+ of analyzed formulas." },
+          { id: "established", name: "Established", range: "15% – 24.9%", accent: "#ea580c", tip: "Established: widely adopted active (15%–24.9%) with strong consumer demand." },
+          { id: "emerging", name: "Emerging", range: "8% – 14.9%", accent: "#0284c7", tip: "Emerging: growing adoption (8%–14.9%), common in targeted lines." },
+          { id: "niche", name: "Niche", range: "< 8% of formulas", accent: "#6366f1", tip: "Niche: specialized active (< 8%), typical of targeted or prestige formulas." }
         ],
+        cardTipHint: "Click to view products containing this active.",
+        statTips: {
+          products: "Unique products extracted from Open Beauty Facts with ingredients list.",
+          trends: "Total daily data points fetched from Google Trends.",
+          fx: "Latest USD/BRL exchange rate via AwesomeAPI (cost pressure on imported actives)."
+        },
         trendsTitle: "Search Trends & Exchange Rate Pressure (90 days)",
         trendsSub: "Last 14 days average vs. previous 14 days (Rising ≥ +10% | Falling ≤ -10% | Stable).",
         topRising: "Top Rising (14d)",
         topFalling: "Top Declining (14d)",
         fxNow: "Current USD/BRL Rate",
+        kpiTips: {
+          rising: "Keyword with the highest 14-day search growth vs. the previous 14 days.",
+          falling: "Keyword with the steepest 14-day search decline vs. the previous 14 days.",
+          fx: "Current USD to BRL rate and daily change."
+        },
         colTerm: "Search Term",
         colStatus: "Trend Status",
         colVar: "14d Change",
@@ -926,7 +1267,18 @@
         lblColor: "Primary Color",
         colors: { purple: "Purple", red: "Red", green: "Green", blue: "Blue" },
         trendsBox: "Google Trends & FX API",
-        lblKw: "Search keywords (comma-separated, max 5)",
+        lblKw: "Search keywords (comma-separated, max 15)",
+        trGroupAll: "Group: All Terms",
+        trGroupCompare: "Compare Groups (Sum)",
+        trGroupActives: "Actives / Skincare",
+        trGroupLoreal: "L'Oréal Group",
+        trGroupBoticario: "Grupo Boticário",
+        trGroupNatura: "Natura &Co",
+        trGroupBeiersdorf: "Beiersdorf (NIVEA / Eucerin)",
+        trGroupPrincipia: "Principia",
+        trTermAll: "Term: All in Group",
+        trFxShow: "FX: Show USD/BRL",
+        trFxHide: "FX: Hide",
         lblGeo: "Region (Geo)",
         lblTf: "Timeframe",
         btnTrends: "Fetch Trends & FX",
@@ -934,6 +1286,10 @@
         lblTerms: "Product search terms (comma-separated)",
         lblLimit: "Products per term",
         btnBeauty: "Refresh Catalog",
+        modalSub: "products found with this active. Click any product to search on Google.",
+        modalSearchPh: "Filter product by name or brand...",
+        noImage: "No image available",
+        searchGoogle: "Search on Google ↗",
         statusMap: { "BUFF (Em alta)": "Rising", "NERF (Em queda)": "Declining", "STABLE (Estável)": "Stable" }
       },
       "ES": {
@@ -948,23 +1304,48 @@
         tabComp: "Comparador de Fórmulas",
         tabSettings: "Configuración",
         matrixTitle: "Matriz de Adopción por Segmento de Negocio",
-        matrixSub: "Clasificación de activos por madurez de mercado y segmento estratégico (Open Beauty Facts).",
+        matrixSub: "Haz clic en cualquier activo para ver los productos con imágenes y buscar en Google.",
         allBrands: "Todas las Marcas",
+        viewActives: "Vista: Activos",
+        viewBrands: "Vista: Empresas / Marcas",
+        viewProducts: "Vista: Productos",
+        sortRelevance: "Ordenar: Relevancia (↓)",
+        sortAlpha: "Ordenar: Nombre (A-Z)",
+        brandTipHint: "Haz clic para ver todos los productos de esta marca.",
+        prodTipHint: "Haz clic para buscar este producto en Google.",
+        activesLbl: "activos",
         segGeneral: "Público General",
         segDermo: "Dermatológico",
         segPro: "Profesional",
         segLuxury: "Lujo",
+        segTips: {
+          general: "Público General: marcas de gran consumo y retail (ej. NIVEA, L'Oréal Paris, Dove, Elseve, Pantene).",
+          dermo: "Dermatológico: dermocosmética y farmacia (ej. CeraVe, Garnier, La Roche-Posay, Vichy, Cetaphil, Neutrogena).",
+          pro: "Profesional: líneas de salón y tratamiento profesional (ej. Kérastase, L'Oréal Professionnel, Matrix, Redken, Olaplex).",
+          luxury: "Lujo: perfumería selectiva y marcas prestige (ej. Clinique, Clarins, Lancôme, Dior, YSL, perfumes)."
+        },
         tiers: [
-          { id: "leader", name: "Líder de Mercado", range: "≥ 25% de fórmulas", accent: "#e11d48" },
-          { id: "established", name: "Consolidado", range: "15% – 24.9%", accent: "#ea580c" },
-          { id: "emerging", name: "En Expansión", range: "8% – 14.9%", accent: "#0284c7" },
-          { id: "niche", name: "Nicho", range: "< 8% de fórmulas", accent: "#6366f1" }
+          { id: "leader", name: "Líder de Mercado", range: "≥ 25% de fórmulas", accent: "#e11d48", tip: "Líder de Mercado: activo presente en 25%+ de las fórmulas." },
+          { id: "established", name: "Consolidado", range: "15% – 24.9%", accent: "#ea580c", tip: "Consolidado: adopción amplia (15%–24,9%)." },
+          { id: "emerging", name: "En Expansión", range: "8% – 14.9%", accent: "#0284c7", tip: "En Expansión: crecimiento sostenido (8%–14,9%)." },
+          { id: "niche", name: "Nicho", range: "< 8% de fórmulas", accent: "#6366f1", tip: "Nicho: uso específico (< 8%), líneas premium o clínicas." }
         ],
+        cardTipHint: "Haz clic para ver los productos con este activo.",
+        statTips: {
+          products: "Total de productos únicos de Open Beauty Facts.",
+          trends: "Total de puntos diarios obtenidos en Google Trends.",
+          fx: "Cotización actual USD/BRL vía AwesomeAPI."
+        },
         trendsTitle: "Tendencias de Búsqueda & Presión Cambiaria (90 días)",
         trendsSub: "Promedio últimos 14 días vs. 14 días anteriores (En Alza ≥ +10% | En Caída ≤ -10% | Estable).",
         topRising: "Mayor Crecimiento (14d)",
         topFalling: "Mayor Caída (14d)",
         fxNow: "Cotización Actual USD/BRL",
+        kpiTips: {
+          rising: "Término con mayor crecimiento porcentual en los últimos 14 días.",
+          falling: "Término con mayor caída porcentual en los últimos 14 días.",
+          fx: "Cotización actual del Dólar en Reales."
+        },
         colTerm: "Término de Búsqueda",
         colStatus: "Tendencia",
         colVar: "Variación 14d",
@@ -984,7 +1365,18 @@
         lblColor: "Color Principal",
         colors: { purple: "Morado", red: "Rojo", green: "Verde", blue: "Azul" },
         trendsBox: "API Google Trends & Cambio",
-        lblKw: "Términos de búsqueda (separados por coma, máx. 5)",
+        lblKw: "Términos de búsqueda (separados por coma, máx. 15)",
+        trGroupAll: "Grupo: Todos los Términos",
+        trGroupCompare: "Comparar Grupos (Suma)",
+        trGroupActives: "Activos / Skincare",
+        trGroupLoreal: "Grupo L'Oréal",
+        trGroupBoticario: "Grupo Boticário",
+        trGroupNatura: "Natura &Co",
+        trGroupBeiersdorf: "Beiersdorf (NIVEA / Eucerin)",
+        trGroupPrincipia: "Principia",
+        trTermAll: "Término: Todos del Grupo",
+        trFxShow: "Cambio: Mostrar USD/BRL",
+        trFxHide: "Cambio: Ocultar",
         lblGeo: "Región (Geo)",
         lblTf: "Período",
         btnTrends: "Buscar Tendencias & Cambio",
@@ -992,6 +1384,10 @@
         lblTerms: "Términos de productos (separados por coma)",
         lblLimit: "Productos por término",
         btnBeauty: "Actualizar Catálogo",
+        modalSub: "productos encontrados con este activo. Haz clic para buscar en Google.",
+        modalSearchPh: "Filtrar producto por nombre o marca...",
+        noImage: "Sin foto disponible",
+        searchGoogle: "Buscar en Google ↗",
         statusMap: { "BUFF (Em alta)": "En Alza", "NERF (Em queda)": "En Caída", "STABLE (Estável)": "Estable" }
       }
     };
@@ -1018,6 +1414,10 @@
       return String(str ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
     }
 
+    function isFlagTrue(val) {
+      return val === true || val === "True" || val === "true";
+    }
+
     function getTierId(pct) {
       if (pct >= 25) return "leader";
       if (pct >= 15) return "established";
@@ -1032,6 +1432,10 @@
       document.getElementById("ui-lbl-products").textContent = t.products;
       document.getElementById("ui-lbl-trends").textContent = t.trends;
       document.getElementById("btn-sync-all").textContent = t.syncAll;
+
+      document.getElementById("tip-stat-products").setAttribute("data-tooltip", t.statTips.products);
+      document.getElementById("tip-stat-trends").setAttribute("data-tooltip", t.statTips.trends);
+      document.getElementById("tip-stat-fx").setAttribute("data-tooltip", t.statTips.fx);
 
       document.getElementById("tab-matrix").textContent = t.tabMatrix;
       document.getElementById("tab-trends").textContent = t.tabTrends;
@@ -1068,6 +1472,47 @@
       document.getElementById("ui-lbl-terms").textContent = t.lblTerms;
       document.getElementById("ui-lbl-limit").textContent = t.lblLimit;
       document.getElementById("btn-sync-beauty").textContent = t.btnBeauty;
+      document.getElementById("modal-search").placeholder = t.modalSearchPh;
+      document.getElementById("btn-modal-sync").textContent = t.syncAll;
+
+      const viewSel = document.getElementById("matrix-view-mode");
+      const prevView = viewSel.value || "actives";
+      viewSel.innerHTML = `
+        <option value="actives">${escapeHtml(t.viewActives)}</option>
+        <option value="brands">${escapeHtml(t.viewBrands)}</option>
+        <option value="products">${escapeHtml(t.viewProducts)}</option>
+      `;
+      viewSel.value = prevView;
+
+      const sortSel = document.getElementById("matrix-sort");
+      const prevSort = sortSel.value || "relevance";
+      sortSel.innerHTML = `
+        <option value="relevance">${escapeHtml(t.sortRelevance)}</option>
+        <option value="alpha">${escapeHtml(t.sortAlpha)}</option>
+      `;
+      sortSel.value = prevSort;
+
+      const tgSel = document.getElementById("trends-group-filter");
+      const prevTg = tgSel.value || "all";
+      tgSel.innerHTML = `
+        <option value="all">${escapeHtml(t.trGroupAll)}</option>
+        <option value="compare_groups">${escapeHtml(t.trGroupCompare)}</option>
+        <option value="loreal">${escapeHtml(t.trGroupLoreal)}</option>
+        <option value="boticario">${escapeHtml(t.trGroupBoticario)}</option>
+        <option value="natura">${escapeHtml(t.trGroupNatura)}</option>
+        <option value="beiersdorf">${escapeHtml(t.trGroupBeiersdorf)}</option>
+        <option value="principia">${escapeHtml(t.trGroupPrincipia)}</option>
+        <option value="actives">${escapeHtml(t.trGroupActives)}</option>
+      `;
+      tgSel.value = prevTg;
+
+      const fxSel = document.getElementById("trends-fx-toggle");
+      const prevFx = fxSel.value || "show";
+      fxSel.innerHTML = `
+        <option value="show">${escapeHtml(t.trFxShow)}</option>
+        <option value="hide">${escapeHtml(t.trFxHide)}</option>
+      `;
+      fxSel.value = prevFx;
     }
 
     function renderStatus() {
@@ -1087,42 +1532,222 @@
       if (brands.includes(current)) sel.value = current;
     }
 
+    function openActiveModal(col) {
+      const t = I18N[state.lang];
+      const meta = ACTIVES_META.find(m => m.col === col);
+      if (!meta) return;
+
+      const selectedBrand = document.getElementById("brand-filter").value;
+      const base = selectedBrand ? state.products.filter(p => p.brands === selectedBrand) : state.products;
+      const matching = base.filter(p => isFlagTrue(p[col]));
+
+      state.modalActiveCol = col;
+      state.modalFilteredProducts = matching;
+
+      document.getElementById("modal-title").textContent = `${meta.names[state.lang]} (${meta.code})`;
+      document.getElementById("modal-subtitle").textContent = `${matching.length} ${t.modalSub}`;
+      document.getElementById("modal-search").value = "";
+      renderModalProducts(matching);
+      document.getElementById("product-modal").classList.add("open");
+    }
+
+    function renderModalProducts(list) {
+      const t = I18N[state.lang];
+      const body = document.getElementById("modal-body");
+      if (!list.length) {
+        body.innerHTML = `<p style="color:var(--text-muted);">${escapeHtml(t.noActives)}</p>`;
+        return;
+      }
+
+      body.innerHTML = list.map(p => {
+        const query = encodeURIComponent(`${p.product_name} ${p.brands || ""}`.trim());
+        const googleUrl = `https://www.google.com/search?q=${query}`;
+        const imgUrl = (p.image_url || "").trim();
+        const thumbHtml = imgUrl
+          ? `<img src="${escapeHtml(imgUrl)}" alt="${escapeHtml(p.product_name)}" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" /><div class="product-thumb-fallback" style="display:none;">${escapeHtml(t.noImage)}</div>`
+          : `<div class="product-thumb-fallback">${escapeHtml(t.noImage)}</div>`;
+
+        return `
+          <a class="product-tile" href="${googleUrl}" target="_blank" rel="noopener noreferrer">
+            <div class="product-thumb">${thumbHtml}</div>
+            <div class="product-info">
+              <div class="product-name">${escapeHtml(p.product_name)}</div>
+              <div class="product-brand">${escapeHtml(p.brands || "—")}</div>
+              <div class="product-link-hint">${escapeHtml(t.searchGoogle)}</div>
+            </div>
+          </a>
+        `;
+      }).join("");
+    }
+
+    function openBrandModal(brandName) {
+      const t = I18N[state.lang];
+      const matching = state.products.filter(p => p.brands === brandName);
+      state.modalActiveCol = null;
+      state.modalFilteredProducts = matching;
+
+      document.getElementById("modal-title").textContent = brandName;
+      document.getElementById("modal-subtitle").textContent = `${matching.length} ${t.modalSub}`;
+      document.getElementById("modal-search").value = "";
+      renderModalProducts(matching);
+      document.getElementById("product-modal").classList.add("open");
+    }
+
+    const SEGMENT_BRANDS = {
+      luxury: ["clinique", "clarins", "lancome", "lancôme", "kiehl", "biotherm", "dior", "chanel", "ysl", "saint laurent", "armani", "prada", "estee lauder", "shiseido", "caudalie", "drunk elephant", "paula's choice", "elemis", "sunday riley", "sisley", "la mer", "givenchy", "guerlain"],
+      pro: ["kerastase", "kérastase", "loreal professionnel", "l'oreal professionnel", "l'oréal professionnel", "matrix", "redken", "wella", "schwarzkopf", "olaplex", "truss", "joico", "paul mitchell", "moroccanoil", "sebastian", "tigi", "alfaparf", "cadiveu"],
+      dermo: ["cerave", "garnier", "la roche", "laroche", "vichy", "neutrogena", "cetaphil", "avene", "avène", "eucerin", "bioderma", "derma co", "beauty of joseon", "skin1004", "purito", "dr. althea", "torriden", "the ordinary", "cosrx", "mixa", "uriage", "svr", "a-derma", "ducray", "sallve", "principia", "bepantol", "simple", "bioderma"],
+      general: ["nivea", "loreal paris", "l'oreal paris", "l'oréal paris", "elseve", "niely", "colorama", "dove", "vaseline", "deliplus", "cien", "diadermine", "clean & clear", "aveeno", "le petit marseillais", "pantene", "essence", "maybelline", "ruby rose", "vult", "balea", "byphasse", "cosmia", "disaar", "cantu"]
+    };
+
+    function classifyProductSegment(p) {
+      const brand = (p.brands || "").toLowerCase();
+      const name = (p.product_name || "").toLowerCase();
+      const cat = (p.categories || "").toLowerCase();
+      const combined = `${brand} ${name} ${cat}`;
+
+      // 1. Check explicit luxury signals (prestige brands or perfumes/fragrances)
+      if (SEGMENT_BRANDS.luxury.some(b => brand.includes(b)) || /\b(parfum|perfume|eau de|fragrance|cologne)\b/.test(combined)) {
+        return "luxury";
+      }
+      // 2. Check professional salon lines
+      if (SEGMENT_BRANDS.pro.some(b => combined.includes(b)) || /\b(professionnel|professional|salon|salão)\b/.test(combined)) {
+        return "pro";
+      }
+      // 3. Check dermatological / pharmacy brands & lines
+      if (SEGMENT_BRANDS.dermo.some(b => brand.includes(b)) || /\b(dermo|dermatolog|acne|atopic|eczema)\b/.test(combined)) {
+        return "dermo";
+      }
+      // 4. Mass-market consumer brands & default fallback
+      return "general";
+    }
+
     function renderMatrix() {
       const t = I18N[state.lang];
+      const viewMode = document.getElementById("matrix-view-mode").value || "actives";
+      const sortMode = document.getElementById("matrix-sort").value || "relevance";
       const selectedBrand = document.getElementById("brand-filter").value;
       const filtered = selectedBrand ? state.products.filter(p => p.brands === selectedBrand) : state.products;
       const total = filtered.length || 1;
 
-      const enriched = ACTIVES_META.map(meta => {
-        const count = filtered.filter(p => p[meta.col] === true || p[meta.col] === "True" || p[meta.col] === "true").length;
-        const pct = Math.round((count / total) * 1000) / 10;
-        return { ...meta, count, pct, tierId: getTierId(pct) };
-      });
+      let cards = [];
+
+      if (viewMode === "actives") {
+        cards = ACTIVES_META.map(meta => {
+          const count = filtered.filter(p => isFlagTrue(p[meta.col])).length;
+          const pct = Math.round((count / total) * 1000) / 10;
+          return {
+            kind: "active",
+            key: meta.col,
+            title: meta.names[state.lang],
+            badge: meta.code,
+            color: meta.color,
+            scoreText: `${pct.toFixed(1)}%`,
+            scoreNum: pct,
+            subtitle: `${count} / ${filtered.length} ${t.products.toLowerCase()}`,
+            tags: meta.tags,
+            segment: meta.segment,
+            tierId: getTierId(pct),
+            tooltip: `${meta.names[state.lang]}: ${pct.toFixed(1)}% (${count}/${filtered.length}). ${t.cardTipHint}`
+          };
+        });
+      } else if (viewMode === "brands") {
+        const brandMap = new Map();
+        for (const p of filtered) {
+          const b = p.brands || "Unknown";
+          if (!brandMap.has(b)) brandMap.set(b, []);
+          brandMap.get(b).push(p);
+        }
+        cards = [...brandMap.entries()].map(([brand, prods]) => {
+          const count = prods.length;
+          const segCounts = { general: 0, dermo: 0, pro: 0, luxury: 0 };
+          let activesSum = 0;
+          for (const p of prods) {
+            segCounts[classifyProductSegment(p)]++;
+            activesSum += Number(p.actives_count || 0);
+          }
+          const topSeg = Object.entries(segCounts).sort((a, b) => b[1] - a[1])[0][0];
+          const avgAct = (activesSum / count).toFixed(1);
+          let tierId = "niche";
+          if (count >= 8) tierId = "leader";
+          else if (count >= 4) tierId = "established";
+          else if (count >= 2) tierId = "emerging";
+          return {
+            kind: "brand",
+            key: brand,
+            title: brand,
+            badge: `${count} ${t.products.toLowerCase()}`,
+            color: "var(--accent)",
+            scoreText: `Ø ${avgAct}`,
+            scoreNum: count,
+            subtitle: `${count} / ${filtered.length} (${((count / total) * 100).toFixed(1)}%)`,
+            tags: [{ text: `${t.activesCount}: Ø ${avgAct}`, type: "pos" }],
+            segment: topSeg,
+            tierId,
+            tooltip: `${brand}: ${count} ${t.products.toLowerCase()}. ${t.brandTipHint}`
+          };
+        });
+      } else {
+        cards = filtered.map(p => {
+          const actCount = Number(p.actives_count || 0);
+          let tierId = "niche";
+          if (actCount >= 3) tierId = "leader";
+          else if (actCount === 2) tierId = "established";
+          else if (actCount === 1) tierId = "emerging";
+          const presentTags = ACTIVES_META
+            .filter(m => isFlagTrue(p[m.col]))
+            .slice(0, 3)
+            .map(m => ({ text: m.names[state.lang], type: "pos" }));
+          const query = encodeURIComponent(`${p.product_name} ${p.brands || ""}`.trim());
+          return {
+            kind: "product",
+            key: `https://www.google.com/search?q=${query}`,
+            title: p.product_name,
+            badge: p.brands || "—",
+            color: "var(--accent)",
+            scoreText: `${actCount} ${t.activesLbl}`,
+            scoreNum: actCount,
+            subtitle: p.categories || "Skincare",
+            imageUrl: (p.image_url || "").trim(),
+            tags: presentTags,
+            segment: classifyProductSegment(p),
+            tierId,
+            tooltip: `${p.product_name} (${p.brands}). ${t.prodTipHint}`
+          };
+        });
+      }
+
+      if (sortMode === "alpha") {
+        cards.sort((a, b) => a.title.localeCompare(b.title));
+      } else {
+        cards.sort((a, b) => b.scoreNum - a.scoreNum || a.title.localeCompare(b.title));
+      }
 
       let html = `
         <div class="segment-headers">
           <div></div>
-          <div class="segment-pill seg-general">${escapeHtml(t.segGeneral)}</div>
-          <div class="segment-pill seg-dermo">${escapeHtml(t.segDermo)}</div>
-          <div class="segment-pill seg-pro">${escapeHtml(t.segPro)}</div>
-          <div class="segment-pill seg-luxury">${escapeHtml(t.segLuxury)}</div>
+          <div class="segment-pill seg-general" data-tooltip="${escapeHtml(t.segTips.general)}">${escapeHtml(t.segGeneral)}</div>
+          <div class="segment-pill seg-dermo" data-tooltip="${escapeHtml(t.segTips.dermo)}">${escapeHtml(t.segDermo)}</div>
+          <div class="segment-pill seg-pro" data-tooltip="${escapeHtml(t.segTips.pro)}">${escapeHtml(t.segPro)}</div>
+          <div class="segment-pill seg-luxury" data-tooltip="${escapeHtml(t.segTips.luxury)}">${escapeHtml(t.segLuxury)}</div>
         </div>
       `;
 
       for (const tier of t.tiers) {
-        const rowItems = enriched.filter(i => i.tierId === tier.id);
+        const rowItems = cards.filter(i => i.tierId === tier.id);
         if (!rowItems.length) continue;
 
         const renderSeg = seg => rowItems
           .filter(i => i.segment === seg)
           .map(i => `
-            <div class="active-card">
+            <div class="active-card" data-card-kind="${i.kind}" data-card-key="${escapeHtml(i.key)}" data-tooltip="${escapeHtml(i.tooltip)}">
               <div class="active-card-top">
-                <span class="active-badge" style="color:${i.color};">${i.code}</span>
-                <span class="active-pct">${i.pct.toFixed(1)}%</span>
+                <span class="active-badge" style="color:${i.color};">${escapeHtml(i.badge)}</span>
+                <span class="active-pct">${escapeHtml(i.scoreText)}</span>
               </div>
-              <div class="active-title">${escapeHtml(i.names[state.lang])}</div>
-              <div class="active-meta">${i.count} / ${filtered.length} ${escapeHtml(t.products.toLowerCase())}</div>
+              ${i.imageUrl ? `<div style="height:76px; display:flex; align-items:center; justify-content:center; margin:4px 0;"><img src="${escapeHtml(i.imageUrl)}" alt="${escapeHtml(i.title)}" loading="lazy" style="max-height:100%; max-width:100%; object-fit:contain; border-radius:4px;" onerror="this.parentElement.style.display='none';" /></div>` : ""}
+              <div class="active-title">${escapeHtml(i.title)}</div>
+              <div class="active-meta">${escapeHtml(i.subtitle)}</div>
               <div class="tag-row">
                 ${i.tags.map(tg => `<span class="tag-chip ${tg.type === 'pos' ? 'tag-pos' : 'tag-warn'}">${escapeHtml(tg.text)}</span>`).join("")}
               </div>
@@ -1131,7 +1756,7 @@
 
         html += `
           <div class="tier-row">
-            <div class="tier-label" style="border-left-color:${tier.accent};">
+            <div class="tier-label" style="border-left-color:${tier.accent};" data-tooltip="${escapeHtml(tier.tip)}">
               <div class="tier-name">${escapeHtml(tier.name)}</div>
               <div class="tier-range">${escapeHtml(tier.range)}</div>
             </div>
@@ -1143,45 +1768,147 @@
         `;
       }
 
-      document.getElementById("matrix-container").innerHTML = html;
+      const container = document.getElementById("matrix-container");
+      container.innerHTML = html;
+      container.querySelectorAll("[data-card-kind]").forEach(card => {
+        card.addEventListener("click", () => {
+          const kind = card.dataset.cardKind;
+          const key = card.dataset.cardKey;
+          if (kind === "active") openActiveModal(key);
+          else if (kind === "brand") openBrandModal(key);
+          else if (kind === "product") window.open(key, "_blank", "noopener,noreferrer");
+        });
+      });
+    }
+
+    const TREND_GROUP_MAP = {
+      loreal: new Set(["loreal", "cerave", "la roche posay", "garnier", "kerastase", "vichy", "lancome"]),
+      boticario: new Set(["o boticario", "boticario"]),
+      natura: new Set(["natura"]),
+      beiersdorf: new Set(["nivea", "eucerin"]),
+      principia: new Set(["principia"])
+    };
+
+    function classifyTrendGroup(kw) {
+      const low = (kw || "").toLowerCase().trim();
+      for (const [groupId, kwSet] of Object.entries(TREND_GROUP_MAP)) {
+        if (kwSet.has(low)) return groupId;
+      }
+      return "actives";
+    }
+
+    function populateTrendsTermFilter(allKws) {
+      const t = I18N[state.lang];
+      const sel = document.getElementById("trends-term-filter");
+      const prev = sel.value || "";
+      sel.innerHTML = `<option value="">${escapeHtml(t.trTermAll)}</option>` +
+        allKws.map(k => `<option value="${escapeHtml(k)}">${escapeHtml(k)}</option>`).join("");
+      if (allKws.includes(prev)) sel.value = prev;
+    }
+
+    function compute14dVariation(seriesPoints) {
+      if (!seriesPoints.length) return 0;
+      const sorted = [...seriesPoints].sort((a, b) => a.date.localeCompare(b.date));
+      const n = sorted.length;
+      const recent = sorted.slice(Math.max(0, n - 14));
+      const prev = sorted.slice(Math.max(0, n - 28), Math.max(0, n - 14));
+      const avgRecent = recent.reduce((s, p) => s + p.val, 0) / (recent.length || 1);
+      const avgPrev = prev.length ? prev.reduce((s, p) => s + p.val, 0) / prev.length : 0;
+      if (avgPrev > 0) return Math.round(((avgRecent - avgPrev) / avgPrev) * 10000) / 100;
+      return avgRecent > 0 ? 100 : 0;
     }
 
     function renderTrends() {
       const t = I18N[state.lang];
-      const byKw = new Map();
+      const groupFilter = document.getElementById("trends-group-filter").value || "all";
+      const fxToggle = document.getElementById("trends-fx-toggle").value || "show";
+
+      const byKwAll = new Map();
       for (const row of state.trends) {
-        if (!byKw.has(row.keyword)) byKw.set(row.keyword, row);
+        if (!byKwAll.has(row.keyword)) byKwAll.set(row.keyword, row);
       }
-      const summary = [...byKw.values()].sort((a, b) => Number(b.variation_pct) - Number(a.variation_pct));
+
+      let summary = [];
+      let traces = [];
+
+      if (groupFilter === "compare_groups") {
+        const groupDefs = [
+          { id: "loreal", label: t.trGroupLoreal, color: "#7c5dfa" },
+          { id: "boticario", label: t.trGroupBoticario, color: "#10b981" },
+          { id: "natura", label: t.trGroupNatura, color: "#f59e0b" },
+          { id: "beiersdorf", label: t.trGroupBeiersdorf, color: "#3b82f6" },
+          { id: "principia", label: t.trGroupPrincipia, color: "#ec4899" },
+          { id: "actives", label: t.trGroupActives, color: "#38bdf8" }
+        ];
+        populateTrendsTermFilter([]);
+        const dateSet = [...new Set(state.trends.map(r => r.date))].sort();
+
+        for (const g of groupDefs) {
+          const hasAny = state.trends.some(r => classifyTrendGroup(r.keyword) === g.id);
+          if (!hasAny) continue;
+          const pts = dateSet.map(d => {
+            const sumVal = state.trends
+              .filter(r => r.date === d && classifyTrendGroup(r.keyword) === g.id)
+              .reduce((acc, r) => acc + Number(r.interest || 0), 0);
+            return { date: d, val: sumVal };
+          });
+          const varPct = compute14dVariation(pts);
+          const status = varPct >= 10 ? "BUFF (Em alta)" : (varPct <= -10 ? "NERF (Em queda)" : "STABLE (Estável)");
+          summary.push({ keyword: g.label, patch_status: status, variation_pct: varPct });
+          traces.push({
+            x: pts.map(p => p.date),
+            y: pts.map(p => p.val),
+            name: g.label,
+            type: "scatter",
+            mode: "lines",
+            line: { width: 2.4, color: g.color }
+          });
+        }
+        summary.sort((a, b) => Number(b.variation_pct) - Number(a.variation_pct));
+      } else {
+        let groupKws = [...byKwAll.keys()];
+        if (groupFilter !== "all") {
+          groupKws = groupKws.filter(k => classifyTrendGroup(k) === groupFilter);
+        }
+
+        populateTrendsTermFilter(groupKws);
+        const selectedTerm = document.getElementById("trends-term-filter").value || "";
+        const activeKws = selectedTerm && groupKws.includes(selectedTerm) ? [selectedTerm] : groupKws;
+
+        summary = activeKws
+          .map(k => byKwAll.get(k))
+          .filter(Boolean)
+          .sort((a, b) => Number(b.variation_pct) - Number(a.variation_pct));
+
+        traces = activeKws.map(kw => {
+          const rows = state.trends.filter(r => r.keyword === kw);
+          return { x: rows.map(r => r.date), y: rows.map(r => Number(r.interest)), name: kw, type: "scatter", mode: "lines" };
+        });
+      }
+
       const topRising = summary[0];
       const topFalling = summary[summary.length - 1];
       const lastFx = state.fx.length ? state.fx[state.fx.length - 1] : null;
 
       document.getElementById("trends-kpis").innerHTML = `
-        <div class="kpi-card">
+        <div class="kpi-card" data-tooltip="${escapeHtml(t.kpiTips.rising)}">
           <div class="kpi-label">${escapeHtml(t.topRising)}</div>
           <div class="kpi-val">${topRising ? escapeHtml(topRising.keyword) : "-"}</div>
           <div class="kpi-delta" style="color:#10b981;">${topRising ? (Number(topRising.variation_pct) >= 0 ? "+" : "") + Number(topRising.variation_pct).toFixed(2) + "%" : ""}</div>
         </div>
-        <div class="kpi-card">
+        <div class="kpi-card" data-tooltip="${escapeHtml(t.kpiTips.falling)}">
           <div class="kpi-label">${escapeHtml(t.topFalling)}</div>
           <div class="kpi-val">${topFalling ? escapeHtml(topFalling.keyword) : "-"}</div>
           <div class="kpi-delta" style="color:#f43f5e;">${topFalling ? (Number(topFalling.variation_pct) >= 0 ? "+" : "") + Number(topFalling.variation_pct).toFixed(2) + "%" : ""}</div>
         </div>
-        <div class="kpi-card">
+        <div class="kpi-card" data-tooltip="${escapeHtml(t.kpiTips.fx)}">
           <div class="kpi-label">${escapeHtml(t.fxNow)}</div>
           <div class="kpi-val">${lastFx ? "R$ " + Number(lastFx.bid).toFixed(4) : "-"}</div>
           <div class="kpi-delta" style="color:#d97706;">${lastFx ? (Number(lastFx.pct_change) >= 0 ? "+" : "") + Number(lastFx.pct_change).toFixed(2) + "%" : ""}</div>
         </div>
       `;
 
-      const kws = [...byKw.keys()];
-      const traces = kws.map(kw => {
-        const rows = state.trends.filter(r => r.keyword === kw);
-        return { x: rows.map(r => r.date), y: rows.map(r => Number(r.interest)), name: kw, type: "scatter", mode: "lines" };
-      });
-
-      if (state.fx.length) {
+      if (fxToggle === "show" && state.fx.length) {
         traces.push({
           x: state.fx.map(r => r.date),
           y: state.fx.map(r => Number(r.bid)),
@@ -1195,15 +1922,16 @@
 
       const fontColor = state.mode === "light" ? "#0f172a" : "#e2e8f0";
       const gridColor = state.mode === "light" ? "rgba(15,23,42,0.08)" : "rgba(255,255,255,0.07)";
+      const yTitle = groupFilter === "compare_groups" ? "Soma de Interesse (Google Trends)" : "Google Trends (0–100)";
 
       Plotly.newPlot("trends-chart", traces, {
         paper_bgcolor: "rgba(0,0,0,0)",
         plot_bgcolor: "rgba(0,0,0,0)",
         font: { color: fontColor },
-        margin: { t: 28, r: 60, b: 40, l: 50 },
+        margin: { t: 20, r: 65, b: 105, l: 55 },
         hovermode: "x unified",
-        legend: { orientation: "h", y: 1.12 },
-        yaxis: { title: "Google Trends (0–100)", gridcolor: gridColor },
+        legend: { orientation: "h", y: -0.24, yanchor: "top", x: 0.5, xanchor: "center" },
+        yaxis: { title: yTitle, gridcolor: gridColor },
         yaxis2: { title: "USD/BRL (R$)", overlaying: "y", side: "right", showgrid: false }
       }, { responsive: true });
 
@@ -1250,7 +1978,7 @@
 
       const renderCard = (prod, targetId) => {
         const present = ACTIVES_META
-          .filter(m => prod[m.col] === true || prod[m.col] === "True" || prod[m.col] === "true")
+          .filter(m => isFlagTrue(prod[m.col]))
           .map(m => `<span class="tag-chip tag-pos">${escapeHtml(m.names[state.lang])}</span>`)
           .join("");
         document.getElementById(targetId).innerHTML = `
@@ -1276,8 +2004,8 @@
         </thead>
         <tbody>
           ${ACTIVES_META.map(m => {
-            const hasA = prodA[m.col] === true || prodA[m.col] === "True" || prodA[m.col] === "true";
-            const hasB = prodB[m.col] === true || prodB[m.col] === "True" || prodB[m.col] === "true";
+            const hasA = isFlagTrue(prodA[m.col]);
+            const hasB = isFlagTrue(prodB[m.col]);
             return `<tr>
               <td>${escapeHtml(m.names[state.lang])}</td>
               <td>${hasA ? "✅" : "—"}</td>
@@ -1340,9 +2068,52 @@
       renderAll();
     });
 
+    document.getElementById("matrix-view-mode").addEventListener("change", renderMatrix);
+    document.getElementById("matrix-sort").addEventListener("change", renderMatrix);
     document.getElementById("brand-filter").addEventListener("change", renderMatrix);
+    document.getElementById("trends-group-filter").addEventListener("change", () => {
+      document.getElementById("trends-term-filter").value = "";
+      renderTrends();
+    });
+    document.getElementById("trends-term-filter").addEventListener("change", renderTrends);
+    document.getElementById("trends-fx-toggle").addEventListener("change", renderTrends);
     document.getElementById("select-prod-a").addEventListener("change", renderComparator);
     document.getElementById("select-prod-b").addEventListener("change", renderComparator);
+
+    // Modal controls
+    document.getElementById("modal-close").addEventListener("click", () => {
+      document.getElementById("product-modal").classList.remove("open");
+    });
+    document.getElementById("product-modal").addEventListener("click", e => {
+      if (e.target.id === "product-modal") document.getElementById("product-modal").classList.remove("open");
+    });
+    document.addEventListener("keydown", e => {
+      if (e.key === "Escape") document.getElementById("product-modal").classList.remove("open");
+    });
+    document.getElementById("modal-search").addEventListener("input", e => {
+      const q = e.target.value.trim().toLowerCase();
+      const filtered = state.modalFilteredProducts.filter(p =>
+        (p.product_name || "").toLowerCase().includes(q) || (p.brands || "").toLowerCase().includes(q)
+      );
+      renderModalProducts(filtered);
+    });
+
+    document.getElementById("btn-modal-sync").addEventListener("click", async e => {
+      const btn = e.currentTarget;
+      btn.disabled = true;
+      showToast(I18N[state.lang].syncing);
+      const res = await fetch("/api/sync/beauty", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({})
+      });
+      const data = await res.json();
+      state.products = data.products || [];
+      renderAll();
+      if (state.modalActiveCol) openActiveModal(state.modalActiveCol);
+      btn.disabled = false;
+      showToast(I18N[state.lang].syncDone);
+    });
 
     document.getElementById("btn-sync-all").addEventListener("click", async e => {
       const btn = e.currentTarget;
